@@ -113,6 +113,27 @@ const ALL_CATS = [
 const PREVIEW = !!process.env.PREVIEW_PRIVATE;
 const OUT = (p) => new URL((PREVIEW ? './_preview/' : './') + p.replace(/^\.\//, ''), import.meta.url);
 if (PREVIEW) mkdirSync(OUT('./'), { recursive: true });
+// A newly published Actor can take days to reach the Store list. Its own endpoint answers
+// without a token only once it is public, so listed names that answer public go on the site now.
+{
+  const now = Date.now();
+  const late = ALL_CATS.flatMap(([, , names]) => names).filter((n) => !byName.has(n));
+  await Promise.all(
+    late.map(async (name) => {
+      const d = await getJson(`https://api.apify.com/v2/acts/${USER}~${name}`);
+      if (!d?.isPublic || d.isDeprecated) return;
+      const pricing = (d.pricingInfos || []).filter((p) => !p.startedAt || Date.parse(p.startedAt) <= now).at(-1);
+      byName.set(name, {
+        id: d.id, name, username: USER, title: d.title, description: scrub(d.description),
+        pictureUrl: d.pictureUrl, categories: d.categories || [], notice: d.notice || 'NONE',
+        readmeSummary: d.readmeSummary, currentPricingInfo: pricing, stats: d.stats || {},
+        url: `https://apify.com/${USER}/${name}`,
+      });
+      const bid = d.taggedBuilds?.latest?.buildId;
+      DETAIL.set(name, { act: d, build: bid ? await getJson(`https://api.apify.com/v2/actor-builds/${bid}`) : null });
+    }),
+  );
+}
 if (PREVIEW) {
   const want = ALL_CATS.flatMap(([, , names]) => names).filter((n) => !byName.has(n));
   const cli = (path) => {
