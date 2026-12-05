@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "c58a0d2ed50c6ed0",
+  "hash": "fccc15735705777d",
   "date": "2026-12-05"
  },
  "/about.html": {
@@ -420,7 +420,7 @@
   "date": "2026-12-05"
  },
  "/tools/app-stores/": {
-  "hash": "6e6dde00848a2223",
+  "hash": "f8fd9a2d4a33016f",
   "date": "2026-12-05"
  },
  "/tools/arbeitsagentur-jobs-scraper/": {
@@ -464,7 +464,7 @@
   "date": "2026-12-05"
  },
  "/tools/china-sourcing/": {
-  "hash": "383a9e3e02feb84a",
+  "hash": "3edc3e690d31166d",
   "date": "2026-12-05"
  },
  "/tools/clinical-trials-scraper/": {
@@ -488,7 +488,7 @@
   "date": "2026-12-05"
  },
  "/tools/copart-auctions/": {
-  "hash": "3ddfc6b9b5d09f9f",
+  "hash": "0e47630ea1bbf4b1",
   "date": "2026-12-05"
  },
  "/tools/creator-finder/": {
@@ -496,7 +496,7 @@
   "date": "2026-12-05"
  },
  "/tools/cve-feed/": {
-  "hash": "ca13493aafca6fd1",
+  "hash": "24098771974e2837",
   "date": "2026-12-05"
  },
  "/tools/dice-jobs-scraper/": {
@@ -532,7 +532,7 @@
   "date": "2026-12-05"
  },
  "/tools/fda-device-clearances/": {
-  "hash": "f5b6aeae644cdd3e",
+  "hash": "8f84a0b0ee9fe205",
   "date": "2026-12-05"
  },
  "/tools/finance/": {
@@ -540,7 +540,7 @@
   "date": "2026-12-05"
  },
  "/tools/football-scores-stats/": {
-  "hash": "f3fec5a25eb06201",
+  "hash": "da7b91854f9c1600",
   "date": "2026-12-05"
  },
  "/tools/glassdoor-jobs-scraper/": {
@@ -568,7 +568,7 @@
   "date": "2026-12-05"
  },
  "/tools/google-trends/": {
-  "hash": "5d8b643ed01453c4",
+  "hash": "f57f7edec413c866",
   "date": "2026-12-05"
  },
  "/tools/gov-radar/": {
@@ -588,7 +588,7 @@
   "date": "2026-12-05"
  },
  "/tools/greenhouse-jobs-scraper/": {
-  "hash": "eefe51e7760c224c",
+  "hash": "d164047624598753",
   "date": "2026-12-05"
  },
  "/tools/health/": {
@@ -612,7 +612,7 @@
   "date": "2026-12-05"
  },
  "/tools/indeed-jobs/": {
-  "hash": "cb582c4f41ec74bc",
+  "hash": "417bb976bbb16629",
   "date": "2026-12-05"
  },
  "/tools/india-district-notices/": {
@@ -660,7 +660,7 @@
   "date": "2026-12-05"
  },
  "/tools/levels-fyi-salaries/": {
-  "hash": "87030e225cbfcc54",
+  "hash": "e6fe7f0eb9cce6c9",
   "date": "2026-12-05"
  },
  "/tools/lever-jobs-scraper/": {
@@ -684,7 +684,7 @@
   "date": "2026-12-05"
  },
  "/tools/liquor-licenses-scraper/": {
-  "hash": "5c658301aee6e207",
+  "hash": "895f98c189ee468d",
   "date": "2026-12-05"
  },
  "/tools/lottery-results/": {
@@ -692,7 +692,7 @@
   "date": "2026-12-05"
  },
  "/tools/luma-events-scraper/": {
-  "hash": "0aea9589ecf44efb",
+  "hash": "c370e61a6c59443e",
   "date": "2026-12-05"
  },
  "/tools/map-your-show-exhibitor-scraper/": {
@@ -712,7 +712,7 @@
   "date": "2026-12-05"
  },
  "/tools/meetup-events-scraper/": {
-  "hash": "0e28aa4f1d3accc2",
+  "hash": "060b78e692502b6a",
   "date": "2026-12-05"
  },
  "/tools/messe-duesseldorf-exhibitor-scraper/": {
@@ -732,7 +732,7 @@
   "date": "2026-12-05"
  },
  "/tools/nba-scores-stats/": {
-  "hash": "d4c1f508274b2171",
+  "hash": "eea3b19a690a2548",
   "date": "2026-12-05"
  },
  "/tools/nfl-scores-stats/": {
@@ -740,7 +740,7 @@
   "date": "2026-12-05"
  },
  "/tools/npi-providers/": {
-  "hash": "9fa3602ac1ca3c2c",
+  "hash": "a395f28d99f20547",
   "date": "2026-12-05"
  },
  "/tools/nuernbergmesse-exhibitor-scraper/": {
@@ -764,7 +764,7 @@
   "date": "2026-12-05"
  },
  "/tools/polymarket-markets/": {
-  "hash": "c30cb0e55d9a6716",
+  "hash": "cb52be821e790955",
   "date": "2026-12-05"
  },
  "/tools/pracuj-jobs-scraper/": {
@@ -776,11 +776,11 @@
   "date": "2026-12-05"
  },
  "/tools/property-listings/": {
-  "hash": "c2deafe159f66136",
+  "hash": "db30487f25809d30",
   "date": "2026-12-05"
  },
  "/tools/propertyfinder-scraper/": {
-  "hash": "d28a99fd2aa28455",
+  "hash": "5e6390eeae2abe96",
   "date": "2026-12-05"
  },
  "/tools/pubmed-scraper/": {
@@ -796,11 +796,11 @@
   "date": "2026-12-05"
  },
  "/tools/recalls-radar/": {
-  "hash": "3ec253790f0f5e28",
+  "hash": "fcd607358cebf754",
   "date": "2026-12-05"
  },
  "/tools/recruitee-jobs-scraper/": {
-  "hash": "8f53cb2dc6b2da74",
+  "hash": "d4e52ba81446c4d4",
   "date": "2026-12-05"
  },
  "/tools/reed-jobs-scraper/": {
@@ -808,7 +808,7 @@
   "date": "2026-12-05"
  },
  "/tools/remote-jobs-scraper/": {
-  "hash": "e3a23136de74032e",
+  "hash": "ead0c7a79cecd28e",
   "date": "2026-12-05"
  },
  "/tools/research-radar/": {
@@ -824,7 +824,7 @@
   "date": "2026-12-05"
  },
  "/tools/rightmove-scraper/": {
-  "hash": "9d6e7724faae3289",
+  "hash": "65831df8359008ab",
   "date": "2026-12-05"
  },
  "/tools/rx-exhibitor-scraper/": {
@@ -832,7 +832,7 @@
   "date": "2026-12-05"
  },
  "/tools/salary-data-jobs-scraper/": {
-  "hash": "255304f79a2d89c8",
+  "hash": "a7dd3e789bf0dab5",
   "date": "2026-12-05"
  },
  "/tools/sanctions-screener/": {
@@ -852,7 +852,7 @@
   "date": "2026-12-05"
  },
  "/tools/shopify-store-analyzer/": {
-  "hash": "23cf6d1d0f0f06df",
+  "hash": "1cb420c7bd09d6bd",
   "date": "2026-12-05"
  },
  "/tools/short-interest/": {
@@ -912,11 +912,11 @@
   "date": "2026-12-05"
  },
  "/tools/tenders-radar/": {
-  "hash": "d7ad9cb17ef6cd6f",
+  "hash": "eadaf9d2ffcc185e",
   "date": "2026-12-05"
  },
  "/tools/tennis-scores-rankings/": {
-  "hash": "4aaa35aa867e1c3f",
+  "hash": "63a6513d0018d16c",
   "date": "2026-12-05"
  },
  "/tools/threads-scraper/": {
@@ -928,7 +928,7 @@
   "date": "2026-12-05"
  },
  "/tools/tiktok-scraper/": {
-  "hash": "5197ddc4a041d0f1",
+  "hash": "b840b8b6d26e3db2",
   "date": "2026-12-05"
  },
  "/tools/transit-timetables/": {
@@ -948,7 +948,7 @@
   "date": "2026-12-05"
  },
  "/tools/us-import-records/": {
-  "hash": "9f0bafa8c78f7859",
+  "hash": "0126f3d4c7a6550c",
   "date": "2026-12-05"
  },
  "/tools/vimeo-scraper/": {
@@ -956,15 +956,15 @@
   "date": "2026-12-05"
  },
  "/tools/walmart-products/": {
-  "hash": "1df59f671bd373be",
+  "hash": "1614c10d5ec54ba9",
   "date": "2026-12-05"
  },
  "/tools/website-markdown/": {
-  "hash": "f740232aa393df08",
+  "hash": "8a5e477d999f0f3c",
   "date": "2026-12-05"
  },
  "/tools/wellfound-jobs-scraper/": {
-  "hash": "a13fcd30b39a2dcc",
+  "hash": "990a632845c8432e",
   "date": "2026-12-05"
  },
  "/tools/workday-jobs-scraper/": {
@@ -984,7 +984,7 @@
   "date": "2026-12-05"
  },
  "/tools/youtube-transcripts/": {
-  "hash": "b4ba668728c85c23",
+  "hash": "2929e1b76efa7a9b",
   "date": "2026-12-05"
  },
  "/tools/zillow-scraper/": {
