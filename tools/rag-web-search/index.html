@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAG Web Search: Top Results as Clean Markdown | tacps126</title>
 <meta name="description" content="Search the web and get top result pages as clean Markdown for AI agents, RAG and LLM apps: rank, title, snippet and each page's main content without menus or.">
-<meta name="keywords" content="Reviews, news, research and social">
+<meta name="keywords" content="RAG web search API, AI search markdown, web search for LLM context, Reviews, news, research and social">
 <link rel="canonical" href="https://tacps126.github.io/tools/rag-web-search/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="color-scheme" content="light dark">
@@ -31,9 +31,9 @@
 <meta name="twitter:image" content="https://tacps126.github.io/og/rag-web-search.jpg?v=3662ce52ca">
 <link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
-<link rel="stylesheet" href="/style.css?v=b743fdae68">
+<link rel="stylesheet" href="/style.css?v=5898195aee">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RAG Web Search","alternateName":"rag-web-search","applicationCategory":"DeveloperApplication","applicationSubCategory":"Reviews, news, research and social","operatingSystem":"Web, API (Apify)","url":"https://tacps126.github.io/tools/rag-web-search/","sameAs":"https://apify.com/tacps126/rag-web-search","installUrl":"https://apify.com/tacps126/rag-web-search","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-SavumacI1xSDRcjWq-8GfuVfqCpC-rag-web-search.png","screenshot":"https://tacps126.github.io/og/rag-web-search.jpg?v=3662ce52ca","description":"Search the web and get the top result pages as clean Markdown for AI agents, RAG and LLM apps: rank, title, snippet and each page's main content without menus or ads.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.001","priceCurrency":"USD","url":"https://apify.com/tacps126/rag-web-search","description":"$1 per 1,000, pay per page"},"featureList":["query: Search","rank: Rank","url: Page","title: Title","wordCount: Words","searchSnippet: Snippet","markdown: Markdown"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RAG Web Search","alternateName":"rag-web-search","applicationCategory":"DeveloperApplication","applicationSubCategory":"Reviews, news, research and social","operatingSystem":"Web, API (Apify)","keywords":"RAG web search API, AI search markdown, web search for LLM context","url":"https://tacps126.github.io/tools/rag-web-search/","sameAs":"https://apify.com/tacps126/rag-web-search","installUrl":"https://apify.com/tacps126/rag-web-search","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-SavumacI1xSDRcjWq-8GfuVfqCpC-rag-web-search.png","screenshot":"https://tacps126.github.io/og/rag-web-search.jpg?v=3662ce52ca","description":"Search the web and get the top result pages as clean Markdown for AI agents, RAG and LLM apps: rank, title, snippet and each page's main content without menus or ads.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.001","priceCurrency":"USD","url":"https://apify.com/tacps126/rag-web-search","description":"$1 per 1,000, pay per page"},"featureList":["query: Search","rank: Rank","url: Page","title: Title","wordCount: Words","searchSnippet: Snippet","markdown: Markdown"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Reviews, news, research and social","item":"https://tacps126.github.io/tools/reviews/"},{"@type":"ListItem","position":4,"name":"RAG Web Search","item":"https://tacps126.github.io/tools/rag-web-search/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which search engine?","acceptedAnswer":{"@type":"Answer","text":"A major web search engine's public results page, in the language and country you set."}},{"@type":"Question","name":"What about pages that need JavaScript?","acceptedAnswer":{"@type":"Answer","text":"Those come back thin; set a minimum word count to skip them."}},{"@type":"Question","name":"Can I crawl a whole site?","acceptedAnswer":{"@type":"Answer","text":"Use Website to Markdown Crawler."}},{"@type":"Question","name":"How much does RAG Web Search cost?","acceptedAnswer":{"@type":"Answer","text":"$1 per 1,000, charged only for pages returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does RAG Web Search return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including query, rank, url, title, wordCount, searchSnippet, markdown. Download as JSON, CSV, Excel or XML."}},{"@type":"Question","name":"Can an AI agent use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. The webdata-tools-mcp server exposes it to Claude, Cursor and other MCP clients as search_web_for_rag."}}]}</script>
 </head>
@@ -42,7 +42,7 @@
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
-    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 142 tools</span><kbd>⌘K</kbd></button>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 143 tools</span><kbd>⌘K</kbd></button>
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/" aria-current="page">Tools</a>
@@ -73,6 +73,7 @@
       <a class="btn primary" href="https://apify.com/tacps126/rag-web-search" rel="noopener">Run it on Apify</a>
       <a class="btn" href="#try">Build the input</a>
       <a class="btn ghost" href="#output">See the output</a>
+      
       
       
       
@@ -208,6 +209,18 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
 </section>
 
 
+<section class="alt" id="uses" data-label="Use cases">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Use cases</span><h2>What people use RAG Web Search for</h2></div>
+    <div class="uses-grid">
+      <ul class="uses"><li>Search the web and fetch top pages as clean Markdown in one call</li><li>Ground AI agents and chatbots with fresh web context</li><li>Replace custom search plus scraping glue code</li></ul>
+      <div>
+        <h3 class="terms-h">Also searched as</h3><p class="terms"><a class="xchip" href="/tools/?q=RAG%20web%20search%20API">RAG web search API</a> <a class="xchip" href="/tools/?q=AI%20search%20markdown">AI search markdown</a> <a class="xchip" href="/tools/?q=web%20search%20for%20LLM%20context">web search for LLM context</a></p>
+        <h3 class="terms-h">Categories</h3><p class="terms"><a class="xchip" href="/tools/reviews/">Reviews, news, research and social</a> <span class="xchip">Ai</span> <span class="xchip">Developer tools</span></p>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 <footer>
   <div class="wrap">
@@ -256,7 +269,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     </div>
   </div>
 </footer>
-<script src="/app.js?v=67b9cb25e8" defer></script>
+<script src="/app.js?v=d4432e2a77" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>

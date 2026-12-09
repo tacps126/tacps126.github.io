@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Building Permits Scraper: US City Permits and Contractors</title>
 <meta name="description" content="Scrape new building permits from 12 US cities or any city open-data permits table: work description, address, value, contractor.">
-<meta name="keywords" content="Government, compliance, tenders, grants, regulation and alerts">
+<meta name="keywords" content="building permits scraper, construction leads API, US city permit data, new construction permits, Government, compliance, tenders, grants, regulation and alerts">
 <link rel="canonical" href="https://tacps126.github.io/tools/building-permits/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="color-scheme" content="light dark">
@@ -31,9 +31,9 @@
 <meta name="twitter:image" content="https://tacps126.github.io/og/building-permits.jpg?v=32cdfa41c7">
 <link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
-<link rel="stylesheet" href="/style.css?v=b743fdae68">
+<link rel="stylesheet" href="/style.css?v=5898195aee">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Building Permits Scraper: New Construction Leads by City","alternateName":"building-permits","applicationCategory":"DeveloperApplication","applicationSubCategory":"Government, compliance, tenders, grants, regulation and alerts","operatingSystem":"Web, API (Apify)","url":"https://tacps126.github.io/tools/building-permits/","sameAs":"https://apify.com/tacps126/building-permits","installUrl":"https://apify.com/tacps126/building-permits","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-n8e9IaP9y12BhJnaU-AfmhcLr3uq-building-permits.png","screenshot":"https://tacps126.github.io/og/building-permits.jpg?v=32cdfa41c7","description":"New building permits from US cities (Chicago, New York, Los Angeles, Austin, Seattle and more) in one format: work description, address, estimated value, contractor and dates. Filter by keyword and value; get only new permits on a schedule.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.002","priceCurrency":"USD","url":"https://apify.com/tacps126/building-permits","description":"$2 per 1,000, pay per permit"},"featureList":["city: City","issuedDate: Issued","permitType: Type","description: Work","address: Address","estimatedValue: Value (USD)","contractorName: Contractor","permitNumber: Permit","source: Source"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Building Permits Scraper: New Construction Leads by City","alternateName":"building-permits","applicationCategory":"DeveloperApplication","applicationSubCategory":"Government, compliance, tenders, grants, regulation and alerts","operatingSystem":"Web, API (Apify)","keywords":"building permits scraper, construction leads API, US city permit data, new construction permits","url":"https://tacps126.github.io/tools/building-permits/","sameAs":"https://apify.com/tacps126/building-permits","installUrl":"https://apify.com/tacps126/building-permits","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-n8e9IaP9y12BhJnaU-AfmhcLr3uq-building-permits.png","screenshot":"https://tacps126.github.io/og/building-permits.jpg?v=32cdfa41c7","description":"New building permits from US cities (Chicago, New York, Los Angeles, Austin, Seattle and more) in one format: work description, address, estimated value, contractor and dates. Filter by keyword and value; get only new permits on a schedule.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.002","priceCurrency":"USD","url":"https://apify.com/tacps126/building-permits","description":"$2 per 1,000, pay per permit"},"featureList":["city: City","issuedDate: Issued","permitType: Type","description: Work","address: Address","estimatedValue: Value (USD)","contractorName: Contractor","permitNumber: Permit","source: Source"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Government, compliance, tenders, grants, regulation and alerts","item":"https://tacps126.github.io/tools/gov/"},{"@type":"ListItem","position":4,"name":"Building Permits Scraper: New Construction Leads by City","item":"https://tacps126.github.io/tools/building-permits/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How fresh is the data?","acceptedAnswer":{"@type":"Answer","text":"As fresh as the city's own table, usually updated daily."}},{"@type":"Question","name":"Why do some permits have no contractor or value?","acceptedAnswer":{"@type":"Answer","text":"The city did not record one for that permit."}},{"@type":"Question","name":"Is this personal data?","acceptedAnswer":{"@type":"Answer","text":"Permits are public records. Some name an owner or applicant; use them within the law that applies to you."}},{"@type":"Question","name":"How much does Building Permits Scraper cost?","acceptedAnswer":{"@type":"Answer","text":"$2 per 1,000, charged only for permits returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does Building Permits Scraper return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including city, issuedDate, permitType, description, address, estimatedValue, contractorName, permitNumber. Download as JSON, CSV, Excel or XML."}},{"@type":"Question","name":"Can it run on a schedule and return only new results?","acceptedAnswer":{"@type":"Answer","text":"Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input."}}]}</script>
 </head>
@@ -42,7 +42,7 @@
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
-    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 142 tools</span><kbd>⌘K</kbd></button>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 143 tools</span><kbd>⌘K</kbd></button>
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/" aria-current="page">Tools</a>
@@ -73,6 +73,7 @@
       <a class="btn primary" href="https://apify.com/tacps126/building-permits" rel="noopener">Run it on Apify</a>
       <a class="btn" href="#try">Build the input</a>
       <a class="btn ghost" href="#output">See the output</a>
+      
       
       
       
@@ -214,9 +215,9 @@ https://mcp.apify.com?tools=tacps126/building-permits</pre>
 </section>
 <section id="pairs" data-label="Pairs well">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2></div>
+    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2><p>Tools whose rows feed this one, or that take its rows further.</p></div>
     <div class="grid">
-
+      <a class="card link" href="/tools/company-registry/"><span class="why">Send its contractor names into</span><h3>Company Registry: New Companies, Insolvencies &amp; Search</h3><p>Official company registers: new companies in France (BODACC), Norway, Finland and Estonia daily, French...</p></a>
       <a class="card link" href="/tools/sanctions-screener/"><span class="why">Also in government</span><h3>Sanctions Screener: OFAC, UN, EU, UK &amp; Canada Lists</h3><p>Screen names against the official OFAC SDN and consolidated, UN, EU, UK, Canada and Switzerland sanctions...</p></a>
       <a class="card link" href="/tools/recalls-radar/"><span class="why">Also in government</span><h3>Recalls Radar: FDA, CPSC, Canada, UK &amp; EU Safety Gate</h3><p>Product recalls and safety alerts in one feed: US FDA (food, drugs, devices), CPSC, NHTSA vehicle recalls,...</p></a>
       <a class="card link" href="/tools/tenders-radar/"><span class="why">Also in government</span><h3>Tenders Radar: Public Tenders &amp; Contract Awards</h3><p>Public tenders and awards from 17 official portals in one schema: US SAM.gov and USAspending, EU TED and EU...</p></a>
@@ -225,6 +226,18 @@ https://mcp.apify.com?tools=tacps126/building-permits</pre>
 </section>
 
 
+<section class="alt" id="uses" data-label="Use cases">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Use cases</span><h2>What people use Building Permits Scraper for</h2></div>
+    <div class="uses-grid">
+      <ul class="uses"><li>Find contractors and active construction projects by city and value</li><li>Track new commercial and residential permit filings</li><li>Feed construction leads into outbound sales</li></ul>
+      <div>
+        <h3 class="terms-h">Also searched as</h3><p class="terms"><a class="xchip" href="/tools/?q=building%20permits%20scraper">building permits scraper</a> <a class="xchip" href="/tools/?q=construction%20leads%20API">construction leads API</a> <a class="xchip" href="/tools/?q=US%20city%20permit%20data">US city permit data</a> <a class="xchip" href="/tools/?q=new%20construction%20permits">new construction permits</a></p>
+        <h3 class="terms-h">Categories</h3><p class="terms"><a class="xchip" href="/tools/gov/">Government, compliance, tenders, grants, regulation and alerts</a> <span class="xchip">Lead generation</span> <span class="xchip">Real estate</span> <span class="xchip">Business</span></p>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 <footer>
   <div class="wrap">
@@ -273,7 +286,7 @@ https://mcp.apify.com?tools=tacps126/building-permits</pre>
     </div>
   </div>
 </footer>
-<script src="/app.js?v=67b9cb25e8" defer></script>
+<script src="/app.js?v=d4432e2a77" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>

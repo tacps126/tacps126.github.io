@@ -1,9 +1,9 @@
 # tacps126
 
-> Fast, low-cost web data tools published on Apify: jobs and hiring data, contact details, trade-show exhibitors and events, research papers and technology trends, reviews, news, real estate and Shopify. Pay per result (about $1 per 1,000). Also an MCP server for AI agents.
+> Fast, low-cost web data tools published on Apify: jobs and hiring data, leads and contacts, trade shows and events, tenders, laws and compliance, e-commerce (Amazon, Walmart, Home Depot, MercadoLibre, Coles, Alibaba/1688), stocks and smart money, research papers and technology trends, reviews, news, real estate and travel. Pay per result (about $1 per 1,000). Also an MCP server for AI agents.
 
 - [Integrations](https://tacps126.github.io/integrations.html): Clay recipes, AI agents over MCP, Hugging Face datasets, code recipes, n8n, Make, Zapier, Slack, webhooks and the REST API
-- [MCP server (webdata-tools-mcp)](https://tacps126.github.io/mcp.html): 67 tools for AI agents, MIT licensed, on npm and the official MCP Registry
+- [MCP server (webdata-tools-mcp)](https://tacps126.github.io/mcp.html): 69 tools for AI agents, MIT licensed, on npm and the official MCP Registry
 - [All tools on Apify](https://apify.com/tacps126)
 - [Code recipes](https://github.com/tacps126/apify-data-recipes)
 - Contact: tacps126@gmail.com
@@ -128,6 +128,7 @@
 ## [E-commerce, vehicles and real estate](https://tacps126.github.io/tools/commerce/)
 - [Shopify Products Scraper](https://tacps126.github.io/tools/shopify-products/): Scrape products from any Shopify store: prices, sale prices, discounts, stock, variants, SKUs, images. Filter by sale,... (From $0.40 per 1,000 products). Run: https://apify.com/tacps126/shopify-products
 - [Walmart Scraper: Products, Prices, Stock & Sellers](https://tacps126.github.io/tools/walmart-products/): Walmart.com search results, category listings and product pages: price, was-price, rating, reviews, seller, stock,.... Run: https://apify.com/tacps126/walmart-products
+- [Home Depot Scraper: Prices, Store Stock & Reviews](https://tacps126.github.io/tools/home-depot-products/): Home Depot products with price, was-price and stock at any store, specifications, reviews, store list, and installation.... Run: https://apify.com/tacps126/home-depot-products
 - [Amazon Product Scraper](https://tacps126.github.io/tools/amazon-products/): Scrape Amazon products by search term or link on 14 marketplaces: price, list price, rating, ratings count, bought last... (From $1 per 1,000 results). Run: https://apify.com/tacps126/amazon-products
 - [MercadoLibre Scraper: Products, Prices, Sellers & Reviews](https://tacps126.github.io/tools/mercadolibre-scraper/): MercadoLibre and Mercado Livre products from any search, category, store or product link in 18 countries: price,.... Run: https://apify.com/tacps126/mercadolibre-scraper
 - [Coles Scraper: Products, Prices, Specials & Nutrition](https://tacps126.github.io/tools/coles-products/): Coles.com.au products from any search, category, specials page or product link: price, was-price, special type, unit.... Run: https://apify.com/tacps126/coles-products

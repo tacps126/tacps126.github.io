@@ -282,6 +282,11 @@ table.kv td { font-size:.84rem; overflow-wrap:anywhere; } .url { color:var(--ink
 .map-top button { border:0; background:none; padding:0; color:var(--accent); cursor:pointer; text-align:left; }
 .map-top span { color:var(--muted); font-variant-numeric:tabular-nums; }
 .ww { margin:0; font-size:.82rem; line-height:1.9; color:var(--muted); }
+.ww-more { margin-top:8px; font-size:.82rem; }
+.ww-more summary { cursor:pointer; color:var(--accent); font-weight:600; list-style:none; }
+.ww-more summary::-webkit-details-marker { display:none; }
+.ww-more[open] summary { margin-bottom:6px; }
+.map-pick { width:100%; margin-top:2px; padding:8px 10px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font:inherit; font-size:.86rem; }
 .mp-group { display:flex; flex-direction:column; gap:3px; margin-bottom:12px; font-size:.86rem; }
 .mp-group .tag { margin-bottom:2px; }
 @media (max-width:900px) { .map-grid { grid-template-columns:minmax(0,1fr); } }

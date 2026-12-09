@@ -31,7 +31,7 @@
 <meta name="twitter:image" content="https://tacps126.github.io/og/company-registry.jpg?v=96a5acdd70">
 <link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
-<link rel="stylesheet" href="/style.css?v=b743fdae68">
+<link rel="stylesheet" href="/style.css?v=5898195aee">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Company Registry: New Companies, Insolvencies & Search","alternateName":"company-registry","applicationCategory":"DeveloperApplication","applicationSubCategory":"Leads, events and contacts","operatingSystem":"Web, API (Apify)","keywords":"company registry API, new company registrations, business registry data, BODACC scraper, insolvency data, newly incorporated companies list, company formation leads, Brønnøysund register, Finnish trade register","url":"https://tacps126.github.io/tools/company-registry/","sameAs":"https://apify.com/tacps126/company-registry","installUrl":"https://apify.com/tacps126/company-registry","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-ILds4F640zr5D5QMZ-Xqa0g7Twni-company-registry.png","screenshot":"https://tacps126.github.io/og/company-registry.jpg?v=96a5acdd70","description":"Official company registers: new companies in France (BODACC), Norway, Finland and Estonia daily, French insolvencies, deregistrations and sales, and company search with officers, plus the worldwide LEI index. From $2.50 per 1,000.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.0025","priceCurrency":"USD","url":"https://apify.com/tacps126/company-registry","description":"$2.50 per 1,000, pay per company"},"featureList":["name, registryId, country: Pinpoint Oy, 3456789-1, FI","event, eventDate, eventDetail: insolvency, 2026-10-25, Jugement de conversion en liquidation judiciaire","legalForm, status, registeredOn: SAS, active, 2026-10-21","industryCode, industry: 49.410, Godstransport på vei","address: street, postcode, city, region, country","employees, capital, officers, management: 10-19, 8820.00 EUR, directors, registered agents and roles as published","email, website: where the register publishes them (Connecticut: business email; Norway, Finland: website)","url: the company's page on the official register"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Leads, events and contacts","item":"https://tacps126.github.io/tools/leads/"},{"@type":"ListItem","position":4,"name":"Company Registry: New Companies, Insolvencies & Search","item":"https://tacps126.github.io/tools/company-registry/"}]}</script>
@@ -42,7 +42,7 @@
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
-    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 142 tools</span><kbd>⌘K</kbd></button>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 143 tools</span><kbd>⌘K</kbd></button>
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/" aria-current="page">Tools</a>
@@ -76,6 +76,7 @@
       <a class="btn ghost" href="https://api.apify.com/v2/key-value-stores/R9Y0tpyE7uMWvhJJk/records/company-registry.csv?signature=iJtGR02Tjf75W79jznd7" rel="noopener" download>Download sample data (CSV)</a>
       <a class="btn ghost" href="https://huggingface.co/datasets/tacps126/new-company-registrations" rel="noopener">Free weekly dataset</a>
       <a class="btn ghost" href="/clay.html#company-registry">Use it in Clay</a>
+      <a class="btn ghost" href="https://github.com/tacps126/apify-data-recipes/blob/main/recipes/new_companies.py" rel="noopener">Code recipe</a>
     </div>
   </div>
 </section>
@@ -224,6 +225,8 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
       <a class="card link" href="/tools/sanctions-screener/"><span class="why">Send its company names into</span><h3>Sanctions Screener: OFAC, UN, EU, UK &amp; Canada Lists</h3><p>Screen names against the official OFAC SDN and consolidated, UN, EU, UK, Canada and Switzerland sanctions...</p></a>
       <a class="card link" href="/tools/tenders-radar/"><span class="why">Send its company names into</span><h3>Tenders Radar: Public Tenders &amp; Contract Awards</h3><p>Public tenders and awards from 17 official portals in one schema: US SAM.gov and USAspending, EU TED and EU...</p></a>
       <a class="card link" href="/tools/tenders-radar/"><span class="why">Feeds winning suppliers into this tool</span><h3>Tenders Radar: Public Tenders &amp; Contract Awards</h3><p>Public tenders and awards from 17 official portals in one schema: US SAM.gov and USAspending, EU TED and EU...</p></a>
+      <a class="card link" href="/tools/building-permits/"><span class="why">Feeds contractor names into this tool</span><h3>Building Permits Scraper: New Construction Leads by City</h3><p>New building permits from US cities (Chicago, New York, Los Angeles, Austin, Seattle and more) in one format:...</p></a>
+      <a class="card link" href="/tools/business-licenses-scraper/"><span class="why">Feeds business names into this tool</span><h3>Business Licenses Scraper: New Business Leads by City</h3><p>New business licenses and registrations from US cities (Chicago, New York, Los Angeles, San Francisco, New...</p></a>
       <a class="card link" href="/tools/contact-details/"><span class="why">Also in leads</span><h3>Website Email Finder &amp; Contact Details Scraper</h3><p>Website email finder: get emails, phone numbers and LinkedIn, X, Facebook, Instagram and YouTube links from...</p></a>
       <a class="card link" href="/tools/shopify-store-analyzer/"><span class="why">Also in leads</span><h3>Shopify Store Analyzer: Contacts, Location &amp; Catalog</h3><p>Analyze Shopify stores: location, currency, product count, price range, top brands, newest product, plus...</p></a>
       <a class="card link" href="/tools/exhibition-scraper/"><span class="why">Also in leads</span><h3>Trade Show Exhibitor List Scraper - Emails &amp; Booths</h3><p>Exhibitor lists from 91 trade shows (MEDICA, SEMA, NAB, IMTS, WTM, Automechanika, ISH, World Health Expo..)...</p></a>
@@ -292,7 +295,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     </div>
   </div>
 </footer>
-<script src="/app.js?v=67b9cb25e8" defer></script>
+<script src="/app.js?v=d4432e2a77" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>

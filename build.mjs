@@ -9,12 +9,7 @@ const SITE = 'https://tacps126.github.io';
 const EMAIL = 'tacps126@gmail.com';
 const OWNER = 'Tapaswai Choudhary';
 // Listings added in the last few weeks get a "New" badge.
-const NEW = new Set(['mercadolibre-scraper', 'coles-products', 'meta-ad-library-scraper', 'x-trends-scraper', 'twitter-profile-scraper', 'asia-pacific-jobs-scraper', 'government-job-boards-scraper', 'eures-jobs-scraper', 'jobs-ch-scraper', 'pracuj-jobs-scraper', 'reed-jobs-scraper', 'infojobs-scraper', 'hellowork-jobs-scraper', 'arbeitsagentur-jobs-scraper', 'europe-jobs-scraper', 'market-data', 'stock-analyzer', 'market-pulse', 'smart-money', 'brand-monitor', 'creator-finder', 'media-profiles', 'spotify-scraper', 'soundcloud-scraper', 'vimeo-scraper', 'instagram-scraper', 'app-stores', 'website-markdown', 'rag-web-search', 'realtor-scraper', 'google-maps-places', 'youtube-scraper', 'tiktok-scraper', 'google-trends', 'zillow-scraper', 'airbnb-listings', 'linkedin-companies', 'amazon-products', 'facebook-pages', 'threads-scraper', 'pinterest-scraper', 'google-hotels', 'walmart-products', 'company-registry', 'sanctions-screener', 'recalls-radar', 'legislation-radar', 'india-district-notices', 'grants-radar', 'alerts-radar', 'tenders-radar', 'gov-radar', 'property-listings', 'remote-jobs-scraper', 'startup-jobs-scraper', 'salary-data-jobs-scraper', 'wellfound-jobs-scraper',
-  'dice-jobs-scraper', 'builtin-jobs-scraper', 'shopify-store-analyzer', 'naukri-jobs-scraper',
-  'events-scraper', 'luma-events-scraper', 'eventbrite-events-scraper', 'meetup-events-scraper', 'research-radar', 'innovation-radar', 'youtube-transcripts',
-  'sports-data', 'nba-scores-stats', 'nfl-scores-stats', 'football-scores-stats', 'tennis-scores-rankings', 'sports-betting-odds', 'lottery-results',
-  'prediction-markets', 'polymarket-markets', 'kalshi-markets', 'startup-funding', 'clinical-trials', 'fda-device-clearances', 'npi-providers',
-  'podcasts', 'cve-feed', 'auctions-radar', 'us-import-records']);
+const NEW = new Set(['home-depot-products', 'mercadolibre-scraper', 'coles-products', 'china-sourcing', 'meta-ad-library-scraper', 'x-trends-scraper', 'twitter-profile-scraper', 'asia-pacific-jobs-scraper', 'government-job-boards-scraper', 'eures-jobs-scraper', 'jobs-ch-scraper', 'pracuj-jobs-scraper', 'reed-jobs-scraper', 'infojobs-scraper', 'hellowork-jobs-scraper', 'arbeitsagentur-jobs-scraper', 'europe-jobs-scraper', 'market-data', 'stock-analyzer', 'market-pulse', 'smart-money', 'brand-monitor']);
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Plain typing in everything the site writes (Store text included): no em or en dashes, ellipsis
@@ -102,7 +97,7 @@ const ALL_CATS = [
   ['gov', 'Government, compliance, tenders, grants, regulation and alerts', ['sanctions-screener', 'recalls-radar', 'tenders-radar', 'grants-radar', 'legislation-radar', 'gov-radar', 'india-district-notices', 'alerts-radar', 'cve-feed',
     'building-permits', 'business-licenses-scraper', 'restaurant-inspections-scraper', 'liquor-licenses-scraper']],
   ['health', 'Health and life sciences', ['clinical-trials', 'clinical-trials-scraper', 'fda-device-clearances', 'npi-providers']],
-  ['commerce', 'E-commerce, vehicles and real estate', ['shopify-products', 'walmart-products', 'amazon-products', 'mercadolibre-scraper', 'coles-products', 'china-sourcing', 'copart-auctions', 'auctions-radar', 'property-listings', 'zillow-scraper', 'realtor-scraper', 'immobilienscout24-scraper', 'rightmove-scraper', 'propertyfinder-scraper']],
+  ['commerce', 'E-commerce, vehicles and real estate', ['shopify-products', 'walmart-products', 'home-depot-products', 'amazon-products', 'mercadolibre-scraper', 'coles-products', 'china-sourcing', 'copart-auctions', 'auctions-radar', 'property-listings', 'zillow-scraper', 'realtor-scraper', 'immobilienscout24-scraper', 'rightmove-scraper', 'propertyfinder-scraper']],
   ['finance', 'Finance and markets', ['market-data', 'stock-analyzer', 'market-pulse', 'smart-money', 'short-interest', 'sec-filings', 'prediction-markets', 'polymarket-markets', 'kalshi-markets', 'startup-funding']],
   ['sports', 'Sports, odds and lotteries', ['sports-data', 'nba-scores-stats', 'nfl-scores-stats', 'football-scores-stats', 'tennis-scores-rankings', 'sports-betting-odds', 'lottery-results']],
   ['travel', 'Travel and transit', ['google-hotels', 'google-flights', 'airbnb-listings', 'transit-timetables']],
@@ -172,15 +167,15 @@ const MCP_TOOLS = [
   ['find_creators', 'YouTube, Instagram, TikTok and Vimeo creators: followers, average views, engagement rate, last post, socials, emails, lead score', 'creator-finder', '$2 / 1,000 creators'],
   ['get_youtube_transcripts', 'Full transcripts of YouTube videos, playlists, channels or searches, with timed captions', 'youtube-transcripts', '$2.50 / 1,000 transcripts'],
   ['search_research', 'Papers, preprints and patents from OpenAlex, arXiv, PubMed, Europe PMC and the European Patent Office (worldwide); newest or most influential first', 'research-radar', '$3 / 1,000 results'],
-  ['analyze_field', "A technology field's opportunity score with reasons, growth, top companies, rising topics, patent trend and possibly free-to-use patents; several fields ranked", 'innovation-radar', '$0.03 / field'],
-  ['validate_idea', 'How new or crowded an idea is, who is working on it, and the closest prior work', 'innovation-radar', '$0.03 / idea'],
+  ['analyze_field', "A technology field's opportunity score with reasons, growth, top companies, rising topics, patent trend and possibly free-to-use patents; several fields ranked", 'innovation-radar', '$0.10 / field'],
+  ['validate_idea', 'How new or crowded an idea is, who is working on it, and the closest prior work', 'innovation-radar', '$0.10 / idea'],
   ['find_hiring_companies', 'Which companies are hiring for the roles you sell to', 'hiring-signals', '1¢ per company with a signal'],
   ['get_company_jobs', 'Every open job from company career pages or just company names (13 job-board systems)', 'jobs-harvester', '$1.50 / 1,000 jobs'],
   ['find_remote_jobs', 'Remote jobs from company career sites and remote-job feeds', 'remote-jobs-scraper', '$2 / 1,000 jobs'],
   ['search_startup_jobs', 'Startup jobs on Wellfound with salary and equity', 'wellfound-jobs-scraper', '$2 / 1,000 jobs'],
   ['search_tech_jobs', 'US tech jobs on Dice', 'dice-jobs-scraper', '$0.55 / 1,000 jobs'],
-  ['search_indeed_jobs', 'Indeed listings in 9 countries', 'indeed-jobs', '$1.50 / 1,000 jobs (back to $3 on 6 Dec 2026)'],
-  ['search_naukri_jobs', 'Naukri.com jobs (India) with full description and salary', 'naukri-jobs-scraper', '$1.50 / 1,000 jobs'],
+  ['search_indeed_jobs', 'Indeed listings in 9 countries', 'indeed-jobs', '$3 / 1,000 jobs'],
+  ['search_naukri_jobs', 'Naukri.com jobs (India) with full description and salary', 'naukri-jobs-scraper', '$2 / 1,000 jobs'],
   ['search_europe_jobs', 'Jobs from Europe\'s main job boards, optional AI job match', 'europe-jobs-scraper', '$1 / 1,000 jobs'],
   ['search_asia_pacific_jobs', 'Jobs from Asia-Pacific job boards, optional AI job match', 'asia-pacific-jobs-scraper', '$0.80 / 1,000 jobs'],
   ['get_trustpilot_reviews', 'Trustpilot reviews, TrustScore and company profile', 'trustpilot-reviews', '$0.28 / 1,000 reviews'],
@@ -192,6 +187,8 @@ const MCP_TOOLS = [
   ['get_walmart_products', 'Walmart products with price, rating, seller and stock; optional full details', 'walmart-products', '$3 / 1,000 products'],
   ['get_coles_products', 'Coles groceries: price, specials, unit price, stock; optional barcode and nutrition', 'coles-products', '$1.50 / 1,000 products'],
   ['get_mercadolibre_products', 'MercadoLibre products in 18 countries: price, discount, shipping, seller, sold count; optional specs', 'mercadolibre-scraper', '$2.50 / 1,000 products'],
+  ['get_home_depot_products', 'Home Depot (US) products with store price and stock, specs, reviews, Q&A, stores and installation guides', 'home-depot-products', '$1 / 1,000 products'],
+  ['search_china_wholesale', 'Alibaba.com and AliExpress search plus Alibaba and 1688 product pages: price tiers, MOQ, supplier, variants', 'china-sourcing', '$2.50 / 1,000 search results, $4 / 1,000 full products'],
   ['get_amazon_products', 'Amazon products on 14 marketplaces: price, rating, bought last month; optional full details', 'amazon-products', '$1 / 1,000 results'],
   ['get_facebook_pages', 'Facebook Page details: e-mail, phone, address, websites, followers, rating, services', 'facebook-pages', '$3 / 1,000 pages'],
   ['get_threads_posts', 'Threads profiles, posts and replies: followers, text, media, likes, reposts', 'threads-scraper', '$1.50 / 1,000 posts'],
@@ -205,7 +202,7 @@ const MCP_TOOLS = [
   ['search_web_for_rag', 'Web search that reads the top results as Markdown, ready for a prompt', 'rag-web-search', '$1 / 1,000 pages'],
   ['search_us_property_listings', 'US homes to rent or buy by city or ZIP: price, beds, baths, status, agent', 'realtor-scraper', '$1 / 1,000 listings'],
   ['search_google_hotels', 'Google Hotels for a place and dates: class, rating, nightly and total price, deal vs usual', 'google-hotels', '$2 / 1,000 hotels'],
-  ['analyze_shopify_stores', 'Shopify store location, catalog and contacts, filtered and sorted', 'shopify-store-analyzer', '$4 / 1,000 stores'],
+  ['analyze_shopify_stores', 'Shopify store location, catalog and contacts, filtered and sorted', 'shopify-store-analyzer', '$7.35 / 1,000 stores'],
   ['get_trade_show_exhibitors', 'Trade-show exhibitors with booths and contacts (91 shows or any supported link)', 'exhibition-scraper', '$1 / 1,000 exhibitors'],
   ['find_events', 'Upcoming events from Luma, Eventbrite and Meetup with organisers and tickets', 'events-scraper', '$1 / 1,000 events'],
   ['get_prediction_markets', 'Kalshi, Polymarket, Manifold and PredictIt odds: probability, change, volume, result, daily history', 'prediction-markets', '$3 / 1,000 markets'],
@@ -216,7 +213,7 @@ const MCP_TOOLS = [
   ['search_fda_device_clearances', 'FDA 510(k) clearances and PMA approvals with applicant, device and review time', 'fda-device-clearances', '$4 / 1,000 decisions'],
   ['search_healthcare_providers', 'US doctors, dentists and clinics from the NPI Registry by specialty and place', 'npi-providers', '$3 / 1,000 providers'],
   ['search_podcasts', 'Apple Podcasts search and charts with owner email and activity', 'podcasts', '$4 / 1,000 podcasts'],
-  ['find_property_auctions', 'Court, bank and government auctions in Germany, Spain, Italy and India, scored against similar lots and your budget', 'auctions-radar', '$15 / 1,000 lots'],
+  ['find_property_auctions', 'Court, bank and government auctions in Germany, Spain, Italy and India, scored against similar lots and your budget', 'auctions-radar', '$5 / 1,000 lots, $10 / 1,000 details'],
   ['search_import_records', 'US import records for an importer or supplier: shipment trend, suppliers, HS codes, bills of lading, lookalike importers', 'us-import-records', '$4 / 1,000 profiles, $1 / 1,000 suppliers'],
   ['search_startup_funding', 'New startup raises from SEC Form D with founders and amounts', 'startup-funding', '$5 / 1,000 filings'],
 ].filter(([, , actor]) => byName.has(actor)); // tools whose Actor is not public yet stay off the site
@@ -459,18 +456,21 @@ const labelOf = Object.fromEntries(CATS.map(([k, l]) => [k, l]));
 // "What people use them for": one card per live topic. `parts` are [listing, phrase]; a phrase
 // appears only once its listing is public, so cards never name an unreleased tool.
 const USES = [
-  ['jobs', 'briefcase', 'Recruiting and job boards', 'Every open role from company career pages (13 systems, or just type a company name), LinkedIn, Indeed, Glassdoor, Wellfound, Dice and remote-job feeds in one format, with only-new mode for daily feeds.'],
-  ['leads', 'target', 'Sales and lead generation', 'Hiring signals show who is hiring for the roles you sell to. Contact details builds local lead lists by category and city and adds emails, phones and socials to any list; the Shopify Store Analyzer does the same for stores. US Import Records shows who an importer buys from and which other brands use the same factories.'],
-  ['reviews', 'star', 'Brand and reputation', 'Trustpilot and app-store reviews and Google News with real publisher links, with alerts on new items only.'],
+  ['jobs', 'briefcase', 'Recruiting and job boards', 'Every open role from company career pages (13 ATS systems, or just type a company name), LinkedIn, Indeed, Glassdoor, Wellfound, Dice, Naukri, Europe and Asia-Pacific boards, with pay benchmarks and only-new mode.'],
+  ['leads', 'target', 'Sales, leads and ads', 'Hiring signals, company registries, Google Maps places, website emails and phones, Shopify Store Analyzer, trade-show exhibitors, US customs import records and competitor ads across Google, Meta, LinkedIn, TikTok and Pinterest.'],
+  ['reviews', 'star', 'Reviews, research, social and news', 'Google News, Trustpilot and app reviews, scholarly papers and patents, field trends, brand monitoring, YouTube, X, Instagram, TikTok, Threads, Bluesky, Telegram, creator discovery and RAG Markdown crawlers.'],
+  ['gov', 'shield', 'Government, tenders and compliance', 'Public tenders and contract awards (US, EU, UK, India, Brazil and more), grants, new laws, regulator updates, Indian district notices, sanctions screening, product recalls, weather alerts, CVEs, building permits and business licenses.'],
   ['health', 'pulse', 'Health and life sciences', [
     ['clinical-trials', 'Clinical trials by condition, drug, sponsor and phase with sites and contacts'],
     ['fda-device-clearances', 'FDA 510(k) and PMA device clearances with the applicant and review time'],
     ['npi-providers', 'US doctors, dentists and clinics from the NPI Registry by specialty and place'],
   ]],
-  ['commerce', 'chart', 'Market, vehicle and property data', 'Shopify prices, discounts and stock, Copart salvage and used car auctions with bids and damage, court and bank auctions in Germany, Spain, Italy and India scored against similar lots, and property listings in Germany, Austria, the UK and the Gulf with coordinates and price per square metre.'],
-  ['finance', 'trend', 'Markets, odds and funding', [
-    ['short-interest', 'Official short interest for every US stock with days to cover and daily short-sale volume'],
-    ['prediction-markets', 'Kalshi, Polymarket, Manifold and PredictIt odds with history and move alerts'],
+  ['commerce', 'chart', 'E-commerce, sourcing and property', 'Amazon, Walmart, Home Depot, MercadoLibre, Coles, Shopify and China wholesale (Alibaba, 1688, AliExpress), Copart vehicle auctions, property auctions in Germany, Spain, Italy and India, plus US, UK, DACH and Gulf real estate.'],
+  ['finance', 'trend', 'Stocks, smart money and markets', [
+    ['stock-analyzer', 'Stock technical verdicts, indicators, support/resistance and watchlist pulse'],
+    ['smart-money', '13F fund holdings, insider clusters, US Congress trades, options, COT and India FII/DII'],
+    ['short-interest', 'SEC EDGAR filings, Form 4 insider trades and FINRA short interest'],
+    ['prediction-markets', 'Kalshi, Polymarket, Manifold and PredictIt odds with history'],
     ['startup-funding', 'new startup raises from SEC Form D with the founders behind them'],
   ]],
   ['sports', 'ball', 'Sports, odds and lotteries', [
@@ -479,7 +479,7 @@ const USES = [
     ['sports-betting-odds', 'opening, closing and settled betting lines'],
     ['lottery-results', 'Powerball, Mega Millions and state lotto results with jackpots and hot and cold numbers'],
   ]],
-  ['travel', 'train', 'Transit and travel', 'Journeys, next departures, stops and routes from the official timetables of ~2,900 cities and operators, with bus and metro planned in one journey.'],
+  ['travel', 'train', 'Travel, stays and transit', 'Google Flights airfares, Google Hotels rates and deals, Airbnb stays with nightly totals and ratings, plus official GTFS public transit timetables and journey planning for ~2,900 cities.'],
 ];
 const liveCats = new Set(CATS.map(([k]) => k));
 const sentence = (phrases) => {
@@ -515,7 +515,7 @@ const PRICE_MOST = q(0.25) === q(0.75) ? usd(q(0.5)) : `${usd(q(0.25))}-${usd(q(
 // (scripts/og.py, needs Pillow); without Pillow the last image stays.
 if (!PREVIEW) writeFileSync(new URL('./data/og.json', import.meta.url), JSON.stringify({
   name: OWNER,
-  topics: 'jobs, news, reviews and leads.',
+  topics: 'jobs, leads, commerce, finance, research and gov.',
   tools: used,
   okShare,
   mcpTools: N,
@@ -576,7 +576,7 @@ const mcpBody = `
   <div class="wrap">
     <span class="eyebrow">MCP server</span>
     <h1>Web data tools for <span class="grad">your AI agent</span></h1>
-    <p class="lead">webdata-tools-mcp gives Claude, Cursor and any MCP client ${nWord} typed tools for jobs, hiring signals, news, research papers and patents, field trends and idea validation, reviews, contacts, property, Shopify, trade shows and events, plus two analyst prompts. They run ready-made Apify Actors on your own Apify account and return clean, short results.</p>
+    <p class="lead">webdata-tools-mcp gives Claude, Cursor and any MCP client ${nWord} typed tools for jobs, hiring signals, news, tenders, compliance, research papers and patents, stocks and smart money, reviews, contacts, real estate, e-commerce (Amazon, Walmart, Home Depot, MercadoLibre, Coles, Alibaba/1688), trade shows and events, plus two analyst prompts. They run ready-made Apify Actors on your own Apify account and return clean, short results.</p>
     <div class="cta-row">
       <a class="btn primary" href="#install">Install</a>
       <a class="btn" href="https://github.com/${USER}/webdata-tools-mcp" rel="noopener">View on GitHub</a>
@@ -993,16 +993,65 @@ const OURS = [
   ['Hugging Face', '/datasets.html', 'chart', `${Object.keys(HF_DATA).length} weekly datasets`, 'Free weekly datasets and sample files from recent runs. Open them in a browser, a spreadsheet, pandas or any notebook.', 'Browse the datasets'],
   ['Python and JavaScript', `https://github.com/${USER}/apify-data-recipes`, 'target', 'Ready scripts on GitHub', 'Short recipes that run a tool, page through the results and chain one tool into the next. Every tool page also writes its API call in curl, Python or JavaScript.', 'See the code recipes'],
 ];
+const N8N_WORKFLOWS = [
+  ['exhibitors-to-google-sheets.json', 'Trade show exhibitors to Google Sheets'],
+  ['weekly-hiring-signals-to-google-sheets.json', 'Weekly hiring signals to Google Sheets'],
+  ['weekly-auction-deals-to-google-sheets.json', 'Weekly property auction deals to Google Sheets'],
+  ['daily-new-companies-to-google-sheets.json', 'Daily new company registrations to Google Sheets'],
+  ['weekly-sanctions-screening-to-google-sheets.json', 'Weekly sanctions screening to Google Sheets'],
+  ['weekly-channel-transcripts-to-google-sheets.json', 'Weekly YouTube channel transcripts to Google Sheets'],
+];
 const PLATFORM = [
-  ['n8n', `${DOCS}/n8n`, 'Run a tool from a workflow and pass its rows to the next node.'],
-  ['Make', `${DOCS}/make`, 'Start a run from a scenario and map each result into your apps.'],
-  ['Zapier', `${DOCS}/zapier`, 'Trigger a Zap when a run finishes, or start a run from a Zap.'],
+  ['n8n', `https://github.com/${USER}/apify-data-recipes/tree/main/integrations#n8n`, `Import one of ${N8N_WORKFLOWS.length} ready n8n workflows (or call any tool over HTTP Request).`],
+  ['Make', `https://github.com/${USER}/apify-data-recipes/tree/main/integrations#make`, 'Start a run from a Make scenario and map each result into your apps.'],
+  ['Zapier', `https://github.com/${USER}/apify-data-recipes/tree/main/integrations#zapier`, 'Trigger a Zap when a run finishes, or start a run from a Zap.'],
   ['Slack', `${DOCS}/slack`, 'Post a message to a channel when a scheduled run finds something.'],
   ['LangChain', `${DOCS}/langchain`, 'Load results as documents into a retrieval or agent pipeline.'],
   ['Webhooks', `${DOCS}/webhooks`, 'Call any URL when a run succeeds or fails, with the run details.'],
   ['REST API', 'https://docs.apify.com/api/v2', 'Start runs, read results as JSON, CSV or Excel, and schedule them from any language.'],
   ['Google Sheets, email and more', DOCS, 'Export a run to a spreadsheet or have it emailed; the full list of connectors is on Apify.'],
 ];
+const RECIPES = {
+  'amazon-products': 'amazon_best_sellers.py',
+  'asia-pacific-jobs-scraper': 'asia_pacific_jobs.py',
+  'auctions-radar': 'auction_deals.py',
+  'china-sourcing': 'china_wholesale_sourcing.py',
+  'clinical-trials': 'trial_sites.py',
+  'coles-products': 'coles_specials.py',
+  'company-registry': 'new_companies.py',
+  'contact-details': 'contacts_from_websites.py',
+  'creator-finder': 'creator_outreach.py',
+  'cve-feed': 'cve_alerts.py',
+  'europe-jobs-scraper': 'europe_job_match.py',
+  'exhibition-scraper': 'exhibitor_leads.py',
+  'facebook-pages': 'facebook_page_contacts.py',
+  'google-hotels': 'hotel_rates.py',
+  'google-news': 'news_alerts.py',
+  'hiring-signals': 'hiring_signals.py',
+  'home-depot-products': 'home_depot_prices.py',
+  'innovation-radar': 'compare_fields.py',
+  'jobs-harvester': 'jobs_feed.py',
+  'media-profiles': 'music_artist_leads.py',
+  'mercadolibre-scraper': 'mercadolibre_prices.py',
+  'meta-ad-library-scraper': 'competitor_meta_ads.py',
+  'npi-providers': 'new_practices.py',
+  'podcasts': 'podcast_outreach.py',
+  'prediction-markets': 'market_movers.py',
+  'recalls-radar': 'recall_alerts.py',
+  'remote-jobs-scraper': 'remote_jobs_feed.py',
+  'research-radar': 'research_alerts.py',
+  'sanctions-screener': 'sanctions_check.py',
+  'shopify-products': 'shopify_best_deals.py',
+  'shopify-store-analyzer': 'shopify_store_leads.py',
+  'sports-data': 'closing_lines.py',
+  'startup-funding': 'funding_leads.py',
+  'stock-analyzer': 'stock_screener.py',
+  'threads-scraper': 'threads_mentions.py',
+  'trustpilot-reviews': 'negative_reviews.sh',
+  'us-import-records': 'importer_lookalikes.py',
+  'x-trends-scraper': 'x_trends.py',
+  'youtube-transcripts': 'youtube_transcripts.py',
+};
 const integrationsBody = `
 <section class="hero" style="padding-bottom:36px">
   <div class="wrap">
@@ -1025,6 +1074,7 @@ ${OURS.map(([name, href, icon, kick, text, cta]) => `      <a class="card" href=
     <div class="table-wrap"><table class="rtable"><thead><tr><th>Connector</th><th>What it does</th></tr></thead><tbody>
 ${PLATFORM.map(([name, href, text]) => `<tr><td data-th="Connector"><a href="${esc(href)}" rel="noopener">${esc(name)}</a></td><td data-th="What it does">${esc(text)}</td></tr>`).join('\n')}
     </tbody></table></div>
+    <p class="muted">Ready-made n8n workflows to import: ${N8N_WORKFLOWS.map(([f, label]) => `<a href="https://github.com/${USER}/apify-data-recipes/blob/main/integrations/n8n/${f}" rel="noopener">${esc(label)}</a>`).join(' · ')}</p>
     <p class="muted">Missing the one you use? <a href="mailto:${EMAIL}?subject=Integration%20request">Tell us</a> and we will write the guide.</p>
   </div>
 </section>`;
@@ -1358,6 +1408,13 @@ const CHAINS = [
   ['startup-funding', 'hiring-signals', 'funded companies', 'companies', 'r.get("company")'],
   ['shopify-store-analyzer', 'shopify-products', 'store links', 'startUrls', 'r.get("url")'],
   ['trustpilot-reviews', 'contact-details', 'company websites', 'startUrls', 'r.get("websiteUrl")', { includeCompanyDetails: true }],
+  ['google-maps-places', 'contact-details', 'place websites', 'startUrls', 'r.get("website")'],
+  ['linkedin-companies', 'contact-details', 'company websites', 'startUrls', 'r.get("website")'],
+  ['linkedin-companies', 'hiring-signals', 'companies', 'companies', 'r.get("name")'],
+  ['building-permits', 'company-registry', 'contractor names', 'names', 'r.get("contractorName")'],
+  ['business-licenses-scraper', 'company-registry', 'business names', 'names', 'r.get("businessName")'],
+  ['china-sourcing', 'us-import-records', 'supplier names', 'suppliers', 'r.get("supplierName")'],
+  ['china-sourcing', 'sanctions-screener', 'supplier names', 'names', 'r.get("supplierName")'],
 ].filter(([a, b]) => byName.has(a) && byName.has(b));
 
 // Icons: the Store's own image (it changes when the Actor's icon does), with a small local copy
@@ -1482,6 +1539,7 @@ for (const { a, k } of allTools) {
       ${SAMPLES[name]?.csv ? `<a class="btn ghost" href="${esc(SAMPLES[name].csv)}" rel="noopener" download>Download sample data (CSV)</a>` : ''}
       ${HF_DATA[name] ? `<a class="btn ghost" href="${esc(HF_DATA[name])}" rel="noopener">Free weekly dataset</a>` : ''}
       ${CLAY_TOOLS.has(name) ? `<a class="btn ghost" href="/clay.html#${esc(name)}">Use it in Clay</a>` : ''}
+      ${RECIPES[name] ? `<a class="btn ghost" href="https://github.com/${USER}/apify-data-recipes/blob/main/recipes/${esc(RECIPES[name])}" rel="noopener">Code recipe</a>` : ''}
     </div>
   </div>
 </section>
@@ -1672,12 +1730,18 @@ const COVERAGE = {
   'recalls-radar': ['US', 'CA', 'GB', ...EU27],
   'sanctions-screener': ['US', 'GB', 'CA', 'CH', ...EU27],
   'alerts-radar': ['US', 'IN', 'BR', ...METEOALARM],
-  'company-registry': ['FR', 'NO', 'FI', 'EE', 'CZ', 'US', 'DE', 'GB', 'ES', 'IT', 'NL', 'SE', 'DK', 'IE', 'CH', 'IN', 'SG', 'AE'],
+  'company-registry': ['FR', 'NO', 'FI', 'EE', 'CZ', 'US'],
   'india-district-notices': ['IN'],
+  'building-permits': ['US'],
+  'business-licenses-scraper': ['US'],
+  'liquor-licenses-scraper': ['US'],
+  'restaurant-inspections-scraper': ['US'],
   'property-listings': ['DE', 'AT', 'GB', 'AE', 'SA', 'QA', 'BH', 'EG'],
   'immobilienscout24-scraper': ['DE', 'AT'],
   'rightmove-scraper': ['GB'],
   'propertyfinder-scraper': ['AE', 'SA', 'QA', 'BH', 'EG'],
+  'zillow-scraper': ['US'],
+  'realtor-scraper': ['US'],
   'indeed-jobs': ['US', 'GB', 'CA', 'AU', 'IE', 'DE', 'FR', 'NL', 'SG'],
   'naukri-jobs-scraper': ['IN'],
   'reed-jobs-scraper': ['GB'],
@@ -1692,6 +1756,17 @@ const COVERAGE = {
   'government-job-boards-scraper': [...EU27, 'CH', 'NO', 'IS', 'LI', 'CA', 'SG', 'AU'],
   'dice-jobs-scraper': ['US'],
   'builtin-jobs-scraper': ['US'],
+  'amazon-products': ['US', 'GB', 'DE', 'FR', 'IT', 'ES', 'CA', 'IN', 'JP', 'AU', 'MX', 'BR', 'NL', 'AE'],
+  'walmart-products': ['US'],
+  'home-depot-products': ['US'],
+  'coles-products': ['AU'],
+  'mercadolibre-scraper': ['AR', 'BR', 'MX', 'CO', 'CL', 'PE', 'UY', 'EC', 'VE', 'BO', 'PY', 'CR', 'DO', 'GT', 'HN', 'NI', 'PA', 'SV'],
+  'china-sourcing': ['CN'],
+  'us-import-records': ['US'],
+  'tiktok-ad-library-scraper': [...EU27, 'GB', 'CH', 'TR', 'BR'],
+  'pinterest-ad-library-scraper': [...EU27],
+  'smart-money': ['US', 'IN'],
+  'sec-filings': ['US'],
   'short-interest': ['US'],
   'copart-auctions': ['US'],
   'auctions-radar': ['DE', 'ES', 'IT', 'IN'],
@@ -1700,9 +1775,32 @@ const COVERAGE = {
   'fda-device-clearances': ['US'],
   'kalshi-markets': ['US'],
   'lottery-results': ['US'],
+  'nba-scores-stats': ['US', 'CA'],
+  'nfl-scores-stats': ['US'],
 };
-const WORLDWIDE = ['jobs-harvester', 'linkedin-jobs-scraper', 'glassdoor-jobs-scraper', 'remote-jobs-scraper', 'google-news', 'contact-details', 'exhibition-scraper', 'events-scraper', 'trustpilot-reviews', 'app-reviews', 'research-radar', 'innovation-radar', 'youtube-transcripts', 'transit-timetables', 'clinical-trials', 'cve-feed', 'sports-data', 'prediction-markets', 'shopify-products', 'podcasts']
-  .filter((n) => byName.has(n));
+const WORLDWIDE = [
+  'jobs-harvester', 'hiring-signals', 'remote-jobs-scraper', 'startup-jobs-scraper', 'salary-data-jobs-scraper',
+  'wellfound-jobs-scraper', 'linkedin-jobs-scraper', 'glassdoor-jobs-scraper', 'levels-fyi-salaries',
+  'greenhouse-jobs-scraper', 'lever-jobs-scraper', 'ashby-jobs-scraper', 'workday-jobs-scraper',
+  'smartrecruiters-jobs-scraper', 'recruitee-jobs-scraper', 'personio-jobs-scraper', 'teamtailor-jobs-scraper',
+  'himalayas-remote-jobs-scraper', 'ai-training-jobs-scraper', 'linkedin-profile-scraper', 'linkedin-companies',
+  'contact-details', 'shopify-store-analyzer', 'exhibition-scraper', 'map-your-show-exhibitor-scraper',
+  'messe-frankfurt-exhibitor-scraper', 'messe-duesseldorf-exhibitor-scraper', 'rx-exhibitor-scraper',
+  'a2z-exhibitor-scraper', 'koelnmesse-exhibitor-scraper', 'nuernbergmesse-exhibitor-scraper',
+  'swapcard-exhibitor-scraper', 'expoplatform-exhibitor-scraper', 'google-maps-places',
+  'google-ads-transparency-scraper', 'meta-ad-library-scraper', 'linkedin-ad-library-scraper',
+  'events-scraper', 'luma-events-scraper', 'eventbrite-events-scraper', 'meetup-events-scraper',
+  'trustpilot-reviews', 'app-reviews', 'app-stores', 'google-news', 'youtube-transcripts', 'youtube-comments',
+  'youtube-scraper', 'podcasts', 'research-radar', 'innovation-radar', 'scholarly-papers-search',
+  'arxiv-scraper', 'pubmed-scraper', 'facebook-pages', 'instagram-scraper', 'threads-scraper',
+  'pinterest-scraper', 'brand-monitor', 'tiktok-scraper', 'creator-finder', 'media-profiles',
+  'spotify-scraper', 'soundcloud-scraper', 'vimeo-scraper', 'bluesky-scraper', 'twitter-profile-scraper',
+  'x-trends-scraper', 'telegram-scraper', 'google-trends', 'website-markdown', 'rag-web-search',
+  'cve-feed', 'clinical-trials', 'clinical-trials-scraper', 'shopify-products',
+  'market-data', 'stock-analyzer', 'market-pulse', 'prediction-markets', 'polymarket-markets',
+  'sports-data', 'football-scores-stats', 'tennis-scores-rankings', 'sports-betting-odds',
+  'google-hotels', 'google-flights', 'airbnb-listings', 'transit-timetables',
+].filter((n) => byName.has(n));
 const WORLD = JSON.parse(readFileSync(new URL('./data/world.json', import.meta.url), 'utf8'));
 // Small countries the simplified outline leaves out get a dot instead: [lon, lat].
 const DOTS = { SG: [103.8, 1.35], BH: [50.55, 26.07], MT: [14.4, 35.9], LU: [6.13, 49.6], LI: [9.55, 47.15], CY: [33.2, 35.0] };
@@ -1712,7 +1810,7 @@ for (const [n, cs] of Object.entries(COVERAGE)) {
   for (const c of new Set(cs)) (byCountry[c] ||= []).push(n);
 }
 const covered = Object.keys(byCountry);
-const level = (c) => { const n = byCountry[c]?.length || 0; return n >= 8 ? 4 : n >= 5 ? 3 : n >= 2 ? 2 : n ? 1 : 0; };
+const level = (c) => { const n = byCountry[c]?.length || 0; return n >= 15 ? 4 : n >= 6 ? 3 : n >= 2 ? 2 : n ? 1 : 0; };
 const mapX = ([lon, lat]) => [((lon + 180) / 360) * WORLD.w, ((84 - lat) / 142) * WORLD.h];
 const mapSvg = `<svg class="world" viewBox="0 0 ${WORLD.w} ${WORLD.h}" role="img" aria-label="World map: countries shaded by how many tools cover them">
 ${Object.entries(WORLD.paths).map(([c, d]) => `<path d="${d}" data-c="${c}" class="l${level(c)}"${byCountry[c] ? ` tabindex="0" role="button" aria-label="${esc(WORLD.names[c] || c)}: ${byCountry[c].length} tools"` : ''}><title>${esc(WORLD.names[c] || c)}</title></path>`).join('')}
@@ -1860,14 +1958,17 @@ ${popular.map(({ a, k }) => toolCard(a, k)).join('\n')}
     <div class="map-grid">
       <div class="map-col">
         <div class="map-box">${mapSvg}
-          <div class="map-key" aria-hidden="true"><span class="l1">1</span><span class="l2">2-4</span><span class="l3">5-7</span><span class="l4">8+</span> tools</div>
+          <div class="map-key" aria-hidden="true"><span class="l1">1</span><span class="l2">2-5</span><span class="l3">6-14</span><span class="l4">15+</span> tools</div>
         </div>
         <div class="ww-box"><p class="t-kick">Worldwide: ${WORLDWIDE.length} tools that work for any country</p>
-          <p class="ww">${WORLDWIDE.map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p></div>
+          <p class="ww">${WORLDWIDE.slice(0, 16).map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p>
+          ${WORLDWIDE.length > 16 ? `<details class="ww-more"><summary>All ${WORLDWIDE.length} worldwide tools</summary><p class="ww">${WORLDWIDE.map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p></details>` : ''}</div>
       </div>
       <div class="map-panel" id="map-panel" aria-live="polite">
         <p class="t-kick">Most covered</p>
         <ul class="map-top">${topCountries.slice(0, 10).map((c) => `<li><button type="button" data-goto="${c}">${esc(WORLD.names[c] || c)}</button><span>${byCountry[c].length}</span></li>`).join('')}</ul>
+        <label class="t-kick" for="map-pick">Jump to a country</label>
+        <select class="map-pick" id="map-pick"><option value="">Choose from ${covered.length} countries...</option>${covered.slice().sort((a, b) => (WORLD.names[a] || a).localeCompare(WORLD.names[b] || b)).map((c) => `<option value="${c}">${esc(WORLD.names[c] || c)} (${byCountry[c].length})</option>`).join('')}</select>
       </div>
     </div>
     <script type="application/json" id="cov-data">${JSON.stringify(covData).replace(/</g, '\\u003c')}</script>
@@ -1984,7 +2085,7 @@ writeFileSync(
   OUT('./llms.txt'),
   `# tacps126
 
-> Fast, low-cost web data tools published on Apify: jobs and hiring data, contact details, trade-show exhibitors and events, research papers and technology trends, reviews, news, real estate and Shopify. Pay per result (about $1 per 1,000). Also an MCP server for AI agents.
+> Fast, low-cost web data tools published on Apify: jobs and hiring data, leads and contacts, trade shows and events, tenders, laws and compliance, e-commerce (Amazon, Walmart, Home Depot, MercadoLibre, Coles, Alibaba/1688), stocks and smart money, research papers and technology trends, reviews, news, real estate and travel. Pay per result (about $1 per 1,000). Also an MCP server for AI agents.
 
 - [Integrations](${SITE}/integrations.html): Clay recipes, AI agents over MCP, Hugging Face datasets, code recipes, n8n, Make, Zapier, Slack, webhooks and the REST API
 - [MCP server (webdata-tools-mcp)](${SITE}/mcp.html): ${nWord} tools for AI agents, MIT licensed, on npm and the official MCP Registry

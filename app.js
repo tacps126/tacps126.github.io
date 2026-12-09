@@ -150,7 +150,20 @@
     youtube: 'youtube-transcripts', transcript: 'youtube-transcripts', transcripts: 'youtube-transcripts', comments: 'youtube-comments', podcast: 'podcasts', podcasts: 'podcasts',
     trial: 'clinical-trials', trials: 'clinical-trials', clinical: 'clinical-trials', cve: 'cve-feed', vulnerabilities: 'cve-feed', vulnerability: 'cve-feed',
     doctor: 'npi-providers', doctors: 'npi-providers', dentist: 'npi-providers', dentists: 'npi-providers', clinics: 'npi-providers', physicians: 'npi-providers',
-        funding: 'startup-funding', raised: 'startup-funding', raises: 'startup-funding', district: 'india-district-notices', regulator: 'gov-radar', regulators: 'gov-radar', circulars: 'gov-radar',
+    funding: 'startup-funding', raised: 'startup-funding', raises: 'startup-funding', district: 'india-district-notices', regulator: 'gov-radar', regulators: 'gov-radar', circulars: 'gov-radar',
+    homedepot: 'home-depot-products', depot: 'home-depot-products', hardware: 'home-depot-products', lumber: 'home-depot-products', drill: 'home-depot-products',
+    alibaba: 'china-sourcing', aliexpress: 'china-sourcing', '1688': 'china-sourcing', wholesale: 'china-sourcing', sourcing: 'china-sourcing', moq: 'china-sourcing', supplier: 'china-sourcing', suppliers: 'china-sourcing',
+    amazon: 'amazon-products', asin: 'amazon-products', walmart: 'walmart-products', coles: 'coles-products', grocery: 'coles-products', groceries: 'coles-products', mercadolibre: 'mercadolibre-scraper', mercadolivre: 'mercadolibre-scraper',
+    zillow: 'zillow-scraper', zestimate: 'zillow-scraper', realtor: 'realtor-scraper', airbnb: 'airbnb-listings', stay: 'airbnb-listings', stays: 'airbnb-listings',
+    hotel: 'google-hotels', hotels: 'google-hotels', flight: 'google-flights', flights: 'google-flights', airfare: 'google-flights', maps: 'google-maps-places', places: 'google-maps-places',
+    stock: 'stock-analyzer', stocks: 'stock-analyzer', ticker: 'stock-analyzer', indicators: 'market-data', rsi: 'market-data', watchlist: 'market-pulse',
+    '13f': 'smart-money', hedge: 'smart-money', insider: 'smart-money', insiders: 'smart-money', congress: 'smart-money', sec: 'sec-filings', edgar: 'sec-filings',
+    import: 'us-import-records', imports: 'us-import-records', customs: 'us-import-records', lading: 'us-import-records', importers: 'us-import-records',
+    permit: 'building-permits', permits: 'building-permits', construction: 'building-permits', license: 'business-licenses-scraper', licenses: 'business-licenses-scraper', inspection: 'restaurant-inspections-scraper', inspections: 'restaurant-inspections-scraper', liquor: 'liquor-licenses-scraper',
+    brand: 'brand-monitor', mentions: 'brand-monitor', ads: 'meta-ad-library-scraper', instagram: 'instagram-scraper', tiktok: 'tiktok-scraper', threads: 'threads-scraper', facebook: 'facebook-pages', pinterest: 'pinterest-scraper', bluesky: 'bluesky-scraper', telegram: 'telegram-scraper',
+    twitter: 'twitter-profile-scraper', tweets: 'twitter-profile-scraper', trending: 'x-trends-scraper', trends: 'google-trends',
+    creator: 'creator-finder', creators: 'creator-finder', influencer: 'creator-finder', spotify: 'media-profiles', soundcloud: 'media-profiles', artist: 'media-profiles', artists: 'media-profiles',
+    markdown: 'website-markdown', crawl: 'website-markdown', crawler: 'website-markdown', rag: 'rag-web-search', linkedin: 'linkedin-companies'
   };
   var FILLER = /^(find|show|get|list|me|all|in|at|of|to|near|about|on|by|from|for|the|a|an|with|top|best|every|latest|new|recent|data|scrape|scraper|i|need|want|who|what|which|are|is|and|or|my|our|some|any|please|give|lookup|look|up|selling|sell|sells|sold|check|posts|results|people|someone|via|using|how|much|many|does|cost)$/;
   function wordsOf(s) { return s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean); }
@@ -383,7 +396,11 @@
       }).catch(function () {});
     };
     var pin = function (c) { pinned = c; show(c); openZoom(c); };
-    var wireGoto = function () { $$('[data-goto]', mapPanel).forEach(function (b) { b.addEventListener('click', function () { pin(b.dataset.goto); }); }); };
+    var wireGoto = function () {
+      $$('[data-goto]', mapPanel).forEach(function (b) { b.addEventListener('click', function () { pin(b.dataset.goto); }); });
+      var pick = $('#map-pick', mapPanel);
+      if (pick) pick.addEventListener('change', function () { if (pick.value) pin(pick.value); });
+    };
     wireGoto();
     var codeAt = function (e) { return e.target.getAttribute && e.target.getAttribute('data-c'); };
     svg.addEventListener('mouseover', function (e) { var c = codeAt(e); if (c && C.tools[c] && !pinned) show(c); });

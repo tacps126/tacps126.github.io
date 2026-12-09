@@ -31,7 +31,7 @@
 <meta name="twitter:image" content="https://tacps126.github.io/og/us-import-records.jpg?v=a94413170f">
 <link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
-<link rel="stylesheet" href="/style.css?v=b743fdae68">
+<link rel="stylesheet" href="/style.css?v=5898195aee">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"US Import Records: Importers, Suppliers & Bills of Lading","alternateName":"us-import-records","applicationCategory":"DeveloperApplication","applicationSubCategory":"Leads, events and contacts","operatingSystem":"Web, API (Apify)","keywords":"importyeti alternative, US customs import data, bill of lading lookup, find a company's suppliers, importer database, panjiva alternative, who makes products for a brand","url":"https://tacps126.github.io/tools/us-import-records/","sameAs":"https://apify.com/tacps126/us-import-records","installUrl":"https://apify.com/tacps126/us-import-records","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-EsaiMrEq0uOGYV7le-97Takc0BSD-us-import-records.png","screenshot":"https://tacps126.github.io/og/us-import-records.jpg?v=a94413170f","description":"US customs import records for any importer or overseas supplier: totals, 12-month trend, suppliers or US customers, products (HS codes), countries, ports, carriers, recent bills of lading, and lookalike importers that share suppliers.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.004","priceCurrency":"USD","url":"https://apify.com/tacps126/us-import-records","description":"$4 per 1,000, pay per company or supplier profile"},"featureList":["profile (role: importer or supplier): name, address, city, state, country, website, alsoKnownAs, totalShipments, shipments12m, shipmentsPrior12m, shipmentGrowthPct, firstShipment, lastShipment, estShippingCostUsd, fullContainerSharePct, topCountries, topSuppliers / topCustomers, partnerCount, products (HS codes), topLanes (port to port), topCarriers, uflpaListed, confidentialSince, dataUpdated, url","supplier / customer row: of (the company), name, country, address, shipments, shipments12m, weightKg, teu, hsCodes, products, firstQuarter, lastQuarter, url","shipment row: date, billOfLading, masterBillOfLading, partner, partnerCountry, description, weightKg, containers, quantity, estShippingCostUsd, route","lookalike row: of, name, sharedSuppliers, suppliers, shipments12mFromShared, shipmentsFromShared"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Leads, events and contacts","item":"https://tacps126.github.io/tools/leads/"},{"@type":"ListItem","position":4,"name":"US Import Records: Importers, Suppliers & Bills of Lading","item":"https://tacps126.github.io/tools/us-import-records/"}]}</script>
@@ -42,7 +42,7 @@
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
-    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 142 tools</span><kbd>⌘K</kbd></button>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 143 tools</span><kbd>⌘K</kbd></button>
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/" aria-current="page">Tools</a>
@@ -76,6 +76,7 @@
       
       
       <a class="btn ghost" href="/clay.html#us-import-records">Use it in Clay</a>
+      <a class="btn ghost" href="https://github.com/tacps126/apify-data-recipes/blob/main/recipes/importer_lookalikes.py" rel="noopener">Code recipe</a>
     </div>
   </div>
 </section>
@@ -191,9 +192,9 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
 </section>
 <section id="pairs" data-label="Pairs well">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2></div>
+    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2><p>Tools whose rows feed this one, or that take its rows further.</p></div>
     <div class="grid">
-
+      <a class="card link" href="/tools/china-sourcing/"><span class="why">Feeds supplier names into this tool</span><h3>China Wholesale Scraper: Alibaba, 1688 &amp; AliExpress</h3><p>Search Alibaba and AliExpress by keyword and read Alibaba and 1688 product pages: price tiers, MOQ, supplier,...</p></a>
       <a class="card link" href="/tools/company-registry/"><span class="why">Also in leads</span><h3>Company Registry: New Companies, Insolvencies &amp; Search</h3><p>Official company registers: new companies in France (BODACC), Norway, Finland and Estonia daily, French...</p></a>
       <a class="card link" href="/tools/contact-details/"><span class="why">Also in leads</span><h3>Website Email Finder &amp; Contact Details Scraper</h3><p>Website email finder: get emails, phone numbers and LinkedIn, X, Facebook, Instagram and YouTube links from...</p></a>
       <a class="card link" href="/tools/shopify-store-analyzer/"><span class="why">Also in leads</span><h3>Shopify Store Analyzer: Contacts, Location &amp; Catalog</h3><p>Analyze Shopify stores: location, currency, product count, price range, top brands, newest product, plus...</p></a>
@@ -262,7 +263,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     </div>
   </div>
 </footer>
-<script src="/app.js?v=67b9cb25e8" defer></script>
+<script src="/app.js?v=d4432e2a77" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>

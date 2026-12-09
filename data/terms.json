@@ -279,5 +279,181 @@
   "npi-providers": {
     "aka": ["NPI Registry scraper", "NPPES lookup", "doctor list by specialty", "dentist leads", "healthcare provider database"],
     "uses": ["Lead lists of dentists, doctors or clinics by city or state", "New practices from recently issued NPIs", "Verify a provider's NPI, license and address"]
+  },
+  "home-depot-products": {
+    "aka": ["Home Depot scraper", "Home Depot API", "Home Depot price tracker", "Home Depot store stock", "Home Depot reviews scraper", "homedepot.com data", "hardware store prices", "building materials prices"],
+    "uses": ["Track Home Depot prices and local store stock by ZIP code", "Monitor price drops and promotions on tools and appliances", "Export product specs, manuals, reviews and Q&A", "Compare installation service cost guides"]
+  },
+  "china-sourcing": {
+    "aka": ["Alibaba scraper", "AliExpress scraper", "1688 scraper", "1688 API", "China wholesale scraper", "Alibaba supplier data", "MOQ price tiers scraper", "product sourcing API"],
+    "uses": ["Compare wholesale prices and MOQ across Alibaba and AliExpress", "Pull full 1688 and Alibaba product specs, variants and quantity breaks", "Screen supplier ratings, years on platform and on-time delivery"]
+  },
+  "amazon-products": {
+    "aka": ["Amazon scraper", "Amazon product API", "ASIN scraper", "Amazon price tracker", "Amazon BSR data", "bought in past month data"],
+    "uses": ["Track Amazon prices, discounts and ratings across 14 marketplaces", "Rank best sellers by monthly units bought and review count", "Monitor competitor listings and Buy Box sellers"]
+  },
+  "walmart-products": {
+    "aka": ["Walmart scraper", "Walmart API", "Walmart price tracker", "Walmart store stock", "Walmart marketplace sellers"],
+    "uses": ["Track Walmart.com prices, rollback discounts and store pickup stock", "Monitor third-party marketplace sellers and ratings", "Export product specs, UPCs and reviews"]
+  },
+  "coles-products": {
+    "aka": ["Coles scraper", "Coles.com.au API", "Australia grocery prices", "Coles specials tracker", "supermarket unit price data"],
+    "uses": ["Track Coles weekly specials and unit prices in Australia", "Monitor grocery price inflation by category", "Export barcodes, ingredients, allergens and nutrition panels"]
+  },
+  "mercadolibre-scraper": {
+    "aka": ["MercadoLibre scraper", "Mercado Livre scraper", "MercadoLibre API", "LATAM ecommerce data", "MercadoLibre price tracker"],
+    "uses": ["Compare prices, discounts and installments across 18 Latin American countries", "Track seller reputation, FULL fulfillment and units sold", "Monitor price changes and new listings in a category"]
+  },
+  "zillow-scraper": {
+    "aka": ["Zillow scraper", "Zillow API", "Zestimate data", "US homes for sale", "US rental listings data"],
+    "uses": ["Collect US homes for sale and rentals with Zestimate and price history", "Track price cuts and days on market by ZIP code", "Feed real estate comps into underwriting spreadsheets"]
+  },
+  "realtor-scraper": {
+    "aka": ["Realtor.com scraper", "Realtor API", "US MLS listings", "US home prices data", "real estate agent leads"],
+    "uses": ["Export US homes for sale and rent by city or ZIP code", "Find listing agents and brokerages with active inventory", "Track new listings and price drops"]
+  },
+  "airbnb-listings": {
+    "aka": ["Airbnb scraper", "Airbnb API", "short term rental data", "Airbnb pricing data", "vacation rental comps"],
+    "uses": ["Benchmark nightly and total Airbnb prices for any city and dates", "Analyze Superhost badges, ratings, beds and baths", "Monitor new short-term rental listings in an area"]
+  },
+  "google-maps-places": {
+    "aka": ["Google Maps scraper", "Google Maps API", "local business scraper", "Google Places leads", "business phone and website extractor"],
+    "uses": ["Build local B2B lead lists by category and city", "Export addresses, phones, websites, ratings and opening hours", "Spot newly opened businesses in an area"]
+  },
+  "google-hotels": {
+    "aka": ["Google Hotels scraper", "hotel rates API", "hotel price comparison", "hospitality rate shopping"],
+    "uses": ["Compare nightly and total hotel rates with and without taxes", "Track deals vs usual prices across check-in dates", "Export hotel class, ratings and coordinates"]
+  },
+  "google-flights": {
+    "aka": ["Google Flights scraper", "airfare API", "flight price tracker", "airline routes and fares"],
+    "uses": ["Track one-way and round-trip airfares by route and cabin", "Compare airlines, stops, layovers, aircraft and CO2", "Monitor fare drops across travel dates"]
+  },
+  "google-trends": {
+    "aka": ["Google Trends scraper", "Google Trends API", "search interest over time", "trending searches data", "keyword demand data"],
+    "uses": ["Track search interest over time and by region", "Pull rising related queries and topic comparisons", "Capture daily Trending Now searches with volume"]
+  },
+  "smart-money": {
+    "aka": ["13F filings scraper", "hedge fund holdings API", "insider buying tracker", "US Congress stock trades", "CFTC COT data", "India FII DII flows"],
+    "uses": ["Follow 13F institutional holdings and quarterly position changes", "Track 13D/13G activist stakes and insider buying clusters", "Monitor US House trades, unusual options, COT and FII/DII flows"]
+  },
+  "market-data": {
+    "aka": ["stock market API", "technical analysis API", "stock indicators RSI MACD", "support and resistance levels", "TradingView alternative"],
+    "uses": ["Compute 25+ technical indicators, pivots and ratings per ticker", "Screen US, European and Japanese stocks with backtested signals", "Combine technicals with fundamentals, news and sentiment"]
+  },
+  "stock-analyzer": {
+    "aka": ["stock verdict API", "bullish bearish stock screener", "stock rule backtester", "ETF crypto analyzer"],
+    "uses": ["Get a bullish, neutral or bearish read with supporting reasons", "Test custom indicator rules against historical hit rates", "Screen watchlists with support, resistance and 5-day ranges"]
+  },
+  "market-pulse": {
+    "aka": ["watchlist stock alerts", "why did my stock move", "unusual volume scanner", "earnings and insider alerts"],
+    "uses": ["Daily summary of what moved on your watchlist and why", "Combine price gaps, signals, SEC filings, short interest and sentiment", "Send scored watchlist digests to Slack or a webhook"]
+  },
+  "sec-filings": {
+    "aka": ["SEC EDGAR scraper", "Form 4 insider trading API", "10-K 10-Q 8-K filings feed", "SEC filings alerts"],
+    "uses": ["Monitor new 10-K, 10-Q, 8-K and Form 4 filings by ticker", "Track executive insider buys and sells with share counts and values", "Build automated regulatory filing alerts"]
+  },
+  "brand-monitor": {
+    "aka": ["brand monitoring tool", "social listening API", "competitor mention tracker", "review and social sentiment"],
+    "uses": ["Track brand mentions across news, X, Instagram, TikTok, Threads, Bluesky, YouTube and reviews", "Group positive and negative sentiment in one digest", "Alert on spikes in competitor or brand mentions"]
+  },
+  "meta-ad-library-scraper": {
+    "aka": ["Meta Ad Library scraper", "Facebook Ad Library API", "Instagram ads scraper", "competitor Meta ads"],
+    "uses": ["Inspect active Facebook, Instagram, Messenger and Threads ads by brand", "Export ad copy, creatives, CTAs, landing pages and EU reach", "Monitor new competitor ad campaigns"]
+  },
+  "google-ads-transparency-scraper": {
+    "aka": ["Google Ads Transparency scraper", "Google Ads library API", "competitor Search and YouTube ads"],
+    "uses": ["See every ad a brand runs on Google Search, YouTube, Display and Shopping", "Export ad creatives, landing pages, dates and regional reach", "Monitor new competitor ad launches"]
+  },
+  "linkedin-ad-library-scraper": {
+    "aka": ["LinkedIn Ad Library scraper", "LinkedIn B2B ads API", "competitor LinkedIn ads"],
+    "uses": ["Collect B2B ads by company, domain or keyword from LinkedIn", "Analyze ad copy, landing pages, targeting and impression ranges", "Track competitor B2B ad messaging"]
+  },
+  "tiktok-ad-library-scraper": {
+    "aka": ["TikTok Ad Library scraper", "TikTok ads API", "TikTok creative center data"],
+    "uses": ["Search TikTok ads across Europe, UK, Switzerland, Turkey and Brazil", "Export video creatives, captions, run duration and reach ranges", "Monitor competitor ad tests on TikTok"]
+  },
+  "pinterest-ad-library-scraper": {
+    "aka": ["Pinterest Ad Library scraper", "Pinterest Ads Repository API", "EU Pinterest ads"],
+    "uses": ["Export Pinterest ads shown in the EU by advertiser or website", "Track ad creatives, landing pages, run dates and reach", "Benchmark ecommerce ad activity on Pinterest"]
+  },
+  "building-permits": {
+    "aka": ["building permits scraper", "construction leads API", "US city permit data", "new construction permits"],
+    "uses": ["Find contractors and active construction projects by city and value", "Track new commercial and residential permit filings", "Feed construction leads into outbound sales"]
+  },
+  "business-licenses-scraper": {
+    "aka": ["business licenses scraper", "new business leads US", "city business registrations"],
+    "uses": ["Get newly issued business licenses from major US cities", "Prospect newly opened local shops, restaurants and contractors", "Monitor new business formations by category"]
+  },
+  "restaurant-inspections-scraper": {
+    "aka": ["restaurant health inspections scraper", "food inspection scores API", "hospitality compliance leads"],
+    "uses": ["Track restaurant inspection scores, grades and violations across US cities", "Identify hospitality accounts needing food-safety or cleaning services", "Monitor local dining compliance records"]
+  },
+  "liquor-licenses-scraper": {
+    "aka": ["liquor license scraper", "bar and restaurant leads", "new alcohol license applications"],
+    "uses": ["Catch new bar, restaurant and venue openings from liquor license filings", "Prospect hospitality businesses in Texas, New York State and Chicago", "Track license approvals and status changes"]
+  },
+  "linkedin-companies": {
+    "aka": ["LinkedIn company scraper", "LinkedIn profile scraper", "B2B firmographics API", "company headcount and HQ data"],
+    "uses": ["Enrich accounts with industry, headcount, HQ, specialties and websites", "Export public LinkedIn profile experience, education and posts", "Feed company websites into contact enrichment or hiring signals"]
+  },
+  "creator-finder": {
+    "aka": ["influencer discovery API", "YouTube Instagram TikTok creator leads", "creator email finder"],
+    "uses": ["Find creators by niche across YouTube, Instagram, TikTok and Vimeo", "Score creators by engagement rate, average views and recency", "Export creator contact emails and social profiles for outreach"]
+  },
+  "media-profiles": {
+    "aka": ["music artist scraper", "Spotify SoundCloud artist leads", "independent musician emails"],
+    "uses": ["Discover independent or signed artists on Spotify and SoundCloud", "Export monthly listeners, releases, concerts and booking emails", "Build A&R, sync and music marketing outreach lists"]
+  },
+  "website-markdown": {
+    "aka": ["website to markdown", "Firecrawl alternative", "LLM web crawler", "RAG website scraper"],
+    "uses": ["Turn documentation or any website into clean Markdown for LLMs", "Strip menus, ads and boilerplate for RAG pipelines", "Extract titles, language and internal links"]
+  },
+  "rag-web-search": {
+    "aka": ["RAG web search API", "AI search markdown", "web search for LLM context"],
+    "uses": ["Search the web and fetch top pages as clean Markdown in one call", "Ground AI agents and chatbots with fresh web context", "Replace custom search plus scraping glue code"]
+  },
+  "scholarly-papers-search": {
+    "aka": ["Google Scholar alternative", "academic papers API", "OpenAlex Crossref search", "scientific literature scraper"],
+    "uses": ["Search 250M+ academic papers with abstracts, DOIs, PDFs and citations", "Deduplicate results across OpenAlex, Crossref and DOAJ", "Build literature review and citation pipelines"]
+  },
+  "app-stores": {
+    "aka": ["App Store scraper", "Google Play scraper", "ASO app data API", "mobile app charts and installs"],
+    "uses": ["Search Apple App Store and Google Play in one unified schema", "Track app ratings, installs, pricing, release dates and developer emails", "Monitor category top charts"]
+  },
+  "x-trends-scraper": {
+    "aka": ["X trends scraper", "Twitter trending topics API", "trending hashtags by city and country"],
+    "uses": ["Track X (Twitter) trends across ~470 countries and cities", "Spot breaking news and viral hashtags with post volumes", "Compare regional trends side by side"]
+  },
+  "twitter-profile-scraper": {
+    "aka": ["X profile scraper", "Twitter posts scraper", "X posts API"],
+    "uses": ["Track X profiles and latest posts without logging in", "Export follower counts, bios, likes, reposts and view counts", "Monitor accounts for only-new posts"]
+  },
+  "instagram-scraper": {
+    "aka": ["Instagram scraper", "Instagram reels and posts API", "Instagram profile data"],
+    "uses": ["Export Instagram profiles, posts, reels and comments", "Track captions, hashtags, likes and engagement metrics", "Monitor competitor or creator accounts"]
+  },
+  "tiktok-scraper": {
+    "aka": ["TikTok scraper", "TikTok videos and comments API", "TikTok profile stats"],
+    "uses": ["Export TikTok profiles, video stats, music, hashtags and comments", "Track follower counts, views, saves and shares", "Monitor new TikTok uploads by account"]
+  },
+  "threads-scraper": {
+    "aka": ["Threads scraper", "Meta Threads API", "Threads posts and replies"],
+    "uses": ["Export Threads profiles, posts and reply threads", "Search keyword mentions on Threads", "Monitor brand or creator discussions"]
+  },
+  "facebook-pages": {
+    "aka": ["Facebook Pages scraper", "Facebook business contacts API", "Facebook page details"],
+    "uses": ["Extract emails, phones, addresses, websites and categories from Facebook Pages", "Export follower counts, ratings and price ranges", "Enrich local business lead lists"]
+  },
+  "pinterest-scraper": {
+    "aka": ["Pinterest scraper", "Pinterest pins and boards API", "ecommerce visual trends"],
+    "uses": ["Export Pinterest pins, boards and profiles with outbound links and prices", "Track saves and reactions for product or design trends", "Source visual inspiration and product ideas"]
+  },
+  "bluesky-scraper": {
+    "aka": ["Bluesky scraper", "Bluesky ATProto API", "Bluesky posts and threads"],
+    "uses": ["Monitor Bluesky keywords, profiles and conversation threads", "Export likes, reposts, replies and embedded links", "Run only-new alerts for topics on Bluesky"]
+  },
+  "telegram-scraper": {
+    "aka": ["Telegram channel scraper", "Telegram posts API", "public Telegram monitor"],
+    "uses": ["Export posts, views, reactions and forwards from public Telegram channels", "Search keywords inside channels or discover channels by topic", "Monitor crypto, news or community channels"]
   }
 }
