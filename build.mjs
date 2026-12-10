@@ -55,14 +55,29 @@ const byName = new Map(items.map((i) => [i.name, i]));
 // Its latest public build adds what the tool pages show: the input form (input schema),
 // the example input, the README (fields and sample row) and the dataset views.
 const DETAIL = new Map();
+// A few requests at a time: all at once gets rate limited, and a tool without its
+// record would lose its form and guide. A request that never succeeds stops the
+// build, so the published pages stay as they were.
+const MAX_REQUESTS = 6;
+let active = 0;
+const waiting = [];
 const getJson = async (url) => {
-  for (let i = 0; i < 3; i++) {
-    const r = await fetch(url).catch(() => null);
-    if (r?.ok) return (await r.json()).data;
-    if (r && r.status < 500 && r.status !== 429) return null;
-    await new Promise((ok) => setTimeout(ok, 800 * (i + 1)));
+  if (active >= MAX_REQUESTS) await new Promise((ok) => waiting.push(ok));
+  else active++;
+  try {
+    let last = 'network error';
+    for (let i = 0; i < 7; i++) {
+      const r = await fetch(url).catch(() => null);
+      if (r?.ok) return (await r.json()).data;
+      if (r && r.status < 500 && r.status !== 429) return null;
+      if (r) last = `HTTP ${r.status}`;
+      await new Promise((ok) => setTimeout(ok, Math.min(1000 * 2 ** i, 20000)));
+    }
+    throw new Error(`${url}: ${last} after 7 tries`);
+  } finally {
+    if (waiting.length) waiting.shift()();
+    else active--;
   }
-  return null;
 };
 await Promise.all(
   [...byName.keys()].map(async (name) => {
@@ -436,6 +451,12 @@ const JSON_CFG = `{
 // ---------------------------------------------------------------- shared numbers
 // Honest live numbers from the Store: runs by the public in the last 30 days
 // and how many succeeded. Shown only once there is enough to mean something.
+// The Store list stopped carrying the 30-day run counts (2026-11-24); each
+// Actor's own record still has them.
+for (const i of [...items, ...byName.values()]) {
+  const s30 = DETAIL.get(i.name)?.act?.stats?.publicActorRunStats30Days;
+  if (s30) i.stats = { ...i.stats, publicActorRunStats30Days: s30 };
+}
 const runs30 = items.reduce((a, i) => {
   const r = i.stats?.publicActorRunStats30Days || {};
   return { total: a.total + (r.TOTAL || 0), ok: a.ok + (r.SUCCEEDED || 0) };
@@ -1919,8 +1940,8 @@ const homeBody = `
       <li>from <b>${PRICE_FROM}</b> per 1,000 results</li>
       <li><b>${N}</b> tools for AI agents</li>
     </ul>
-    <div class="topic-bar" aria-hidden="true">${topicRuns.filter(([, r]) => r).map(([k, r]) => `<i data-k="${k}" style="flex:${r}" title="${esc(CAT_SHORT[k] || k)}: ${fmt(r)} runs in 30 days"></i>`).join('')}</div>
-    <p class="topic-cap">Public runs in the last 30 days, by topic: ${topicRuns.filter(([, r]) => r).sort((x, y) => y[1] - x[1]).slice(0, 4).map(([k, r]) => `${esc((CAT_SHORT[k] || k).toLowerCase())} ${Math.round((100 * r) / topicTotal)}%`).join(', ')}.</p>
+    ${topicRuns.some(([, r]) => r) ? `<div class="topic-bar" aria-hidden="true">${topicRuns.filter(([, r]) => r).map(([k, r]) => `<i data-k="${k}" style="flex:${r}" title="${esc(CAT_SHORT[k] || k)}: ${fmt(r)} runs in 30 days"></i>`).join('')}</div>
+    <p class="topic-cap">Public runs in the last 30 days, by topic: ${topicRuns.filter(([, r]) => r).sort((x, y) => y[1] - x[1]).slice(0, 4).map(([k, r]) => `${esc((CAT_SHORT[k] || k).toLowerCase())} ${Math.round((100 * r) / topicTotal)}%`).join(', ')}.</p>` : ''}
   </div>
 </section>
 
