@@ -1,11 +1,11 @@
 {
  "/": {
-  "hash": "546ea19087c02a21",
-  "date": "2026-12-11"
+  "hash": "a75b80329c5b14bf",
+  "date": "2026-12-12"
  },
  "/about.html": {
-  "hash": "cac07ab0fddeb5ce",
-  "date": "2026-12-11"
+  "hash": "abb3e05ac116563d",
+  "date": "2026-12-12"
  },
  "/blog/": {
   "hash": "0bdcbcbfaf1e6b4e",
@@ -388,20 +388,20 @@
   "date": "2026-12-10"
  },
  "/pricing.html": {
-  "hash": "179dedd248cc4760",
-  "date": "2026-12-11"
+  "hash": "361cb47d91ce5083",
+  "date": "2026-12-12"
  },
  "/tools/": {
-  "hash": "c271cdfebc79cb02",
-  "date": "2026-12-11"
+  "hash": "59da2b138bdbbaa2",
+  "date": "2026-12-12"
  },
  "/tools/a2z-exhibitor-scraper/": {
   "hash": "9ac444317cbfffe4",
   "date": "2026-12-10"
  },
  "/tools/ai-training-jobs-scraper/": {
-  "hash": "fc4397ad227cd735",
-  "date": "2026-12-11"
+  "hash": "d03d754c51a5d4a0",
+  "date": "2026-12-12"
  },
  "/tools/airbnb-listings/": {
   "hash": "7216152afb918921",
@@ -424,8 +424,8 @@
   "date": "2026-12-10"
  },
  "/tools/arbeitsagentur-jobs-scraper/": {
-  "hash": "c6a3c0da3f08b52e",
-  "date": "2026-12-10"
+  "hash": "99f5c1b21866cd9a",
+  "date": "2026-12-12"
  },
  "/tools/arxiv-scraper/": {
   "hash": "7e97896557b70ca2",
@@ -436,8 +436,8 @@
   "date": "2026-12-10"
  },
  "/tools/asia-pacific-jobs-scraper/": {
-  "hash": "8d5e039ba8745ad1",
-  "date": "2026-12-10"
+  "hash": "31dd1268578211c3",
+  "date": "2026-12-12"
  },
  "/tools/auctions-radar/": {
   "hash": "c638477539ecefa8",
@@ -456,8 +456,8 @@
   "date": "2026-12-10"
  },
  "/tools/builtin-jobs-scraper/": {
-  "hash": "83045e2dac00dace",
-  "date": "2026-12-10"
+  "hash": "74b089e60698eeb3",
+  "date": "2026-12-12"
  },
  "/tools/business-licenses-scraper/": {
   "hash": "49003b3571f77092",
@@ -492,8 +492,8 @@
   "date": "2026-12-10"
  },
  "/tools/copart-auctions/": {
-  "hash": "f00827e9850b18af",
-  "date": "2026-12-10"
+  "hash": "99949ff7c0148be0",
+  "date": "2026-12-12"
  },
  "/tools/creator-finder/": {
   "hash": "ab6f904e994d6871",
@@ -504,16 +504,16 @@
   "date": "2026-12-10"
  },
  "/tools/dice-jobs-scraper/": {
-  "hash": "3cea512d2f673511",
-  "date": "2026-12-10"
+  "hash": "b5ccd0cfcb74224f",
+  "date": "2026-12-12"
  },
  "/tools/eures-jobs-scraper/": {
-  "hash": "cb318feaccac002c",
-  "date": "2026-12-10"
+  "hash": "97a096552172e361",
+  "date": "2026-12-12"
  },
  "/tools/europe-jobs-scraper/": {
-  "hash": "29ec318034497591",
-  "date": "2026-12-10"
+  "hash": "05b8fed397c56694",
+  "date": "2026-12-12"
  },
  "/tools/eventbrite-events-scraper/": {
   "hash": "4e8927f5b36e38f6",
@@ -524,8 +524,8 @@
   "date": "2026-12-10"
  },
  "/tools/exhibition-scraper/": {
-  "hash": "ac8d8eb9b87641f3",
-  "date": "2026-12-11"
+  "hash": "c3ff528cfad1486c",
+  "date": "2026-12-12"
  },
  "/tools/expoplatform-exhibitor-scraper/": {
   "hash": "925d1f2e029111ba",
@@ -548,8 +548,8 @@
   "date": "2026-12-10"
  },
  "/tools/glassdoor-jobs-scraper/": {
-  "hash": "23a211781f9f68f3",
-  "date": "2026-12-10"
+  "hash": "7da399bdbf906d78",
+  "date": "2026-12-12"
  },
  "/tools/google-ads-transparency-scraper/": {
   "hash": "e6af740c50fa7687",
@@ -584,32 +584,32 @@
   "date": "2026-12-10"
  },
  "/tools/government-job-boards-scraper/": {
-  "hash": "f27613fef4c21d1b",
-  "date": "2026-12-10"
+  "hash": "dd83c48e27821147",
+  "date": "2026-12-12"
  },
  "/tools/grants-radar/": {
   "hash": "c5f966823bf2aee3",
   "date": "2026-12-10"
  },
  "/tools/greenhouse-jobs-scraper/": {
-  "hash": "d93d2596631bd440",
-  "date": "2026-12-10"
+  "hash": "79d64e96f482fc5c",
+  "date": "2026-12-12"
  },
  "/tools/health/": {
   "hash": "83351bcd408f7d37",
   "date": "2026-12-10"
  },
  "/tools/hellowork-jobs-scraper/": {
-  "hash": "ee97858c2ac146e0",
-  "date": "2026-12-10"
+  "hash": "c61072e35e9f1a74",
+  "date": "2026-12-12"
  },
  "/tools/himalayas-remote-jobs-scraper/": {
-  "hash": "31a1963974f16b97",
-  "date": "2026-12-10"
+  "hash": "d0c97de539f93b5f",
+  "date": "2026-12-12"
  },
  "/tools/hiring-signals/": {
-  "hash": "4f2cc79351e6515e",
-  "date": "2026-12-10"
+  "hash": "1a676162ad800cc9",
+  "date": "2026-12-12"
  },
  "/tools/home-depot-products/": {
   "hash": "1f0a6d303a626856",
@@ -620,16 +620,16 @@
   "date": "2026-12-10"
  },
  "/tools/indeed-jobs/": {
-  "hash": "040076f297ba5e29",
-  "date": "2026-12-10"
+  "hash": "0471198586693e2d",
+  "date": "2026-12-12"
  },
  "/tools/india-district-notices/": {
   "hash": "40f2519db5c7d6fc",
   "date": "2026-12-10"
  },
  "/tools/infojobs-scraper/": {
-  "hash": "a11533a1e5386644",
-  "date": "2026-12-10"
+  "hash": "1916f56cad980b5d",
+  "date": "2026-12-12"
  },
  "/tools/innovation-radar/": {
   "hash": "10deaa45f8544deb",
@@ -640,16 +640,16 @@
   "date": "2026-12-10"
  },
  "/tools/jobs-ch-scraper/": {
-  "hash": "08d7e997461c4267",
-  "date": "2026-12-10"
+  "hash": "b1295fb19a8db6c1",
+  "date": "2026-12-12"
  },
  "/tools/jobs-harvester/": {
-  "hash": "df0b0f7794e369a7",
-  "date": "2026-12-10"
+  "hash": "7e498f5f7b5c847a",
+  "date": "2026-12-12"
  },
  "/tools/jobs/": {
-  "hash": "266ef5a63224cc73",
-  "date": "2026-12-11"
+  "hash": "17fca618bb7b8678",
+  "date": "2026-12-12"
  },
  "/tools/kalshi-markets/": {
   "hash": "da2d63e6a5f903f9",
@@ -660,20 +660,20 @@
   "date": "2026-12-10"
  },
  "/tools/leads/": {
-  "hash": "a03cd00d7d62ebfa",
-  "date": "2026-12-11"
+  "hash": "18066ba96a5b070c",
+  "date": "2026-12-12"
  },
  "/tools/legislation-radar/": {
   "hash": "ecd089b005c3fd02",
   "date": "2026-12-10"
  },
  "/tools/levels-fyi-salaries/": {
-  "hash": "edf46d9f8cc9208f",
-  "date": "2026-12-10"
+  "hash": "5cc70c72cd9f642a",
+  "date": "2026-12-12"
  },
  "/tools/lever-jobs-scraper/": {
-  "hash": "13330c229c9c92e6",
-  "date": "2026-12-10"
+  "hash": "fd47b7b0fd82cd11",
+  "date": "2026-12-12"
  },
  "/tools/linkedin-ad-library-scraper/": {
   "hash": "b68c31c085f54bf5",
@@ -684,12 +684,12 @@
   "date": "2026-12-10"
  },
  "/tools/linkedin-jobs-scraper/": {
-  "hash": "cdbad2be60ca2921",
-  "date": "2026-12-11"
+  "hash": "a391183f296a32f1",
+  "date": "2026-12-12"
  },
  "/tools/linkedin-profile-scraper/": {
-  "hash": "78ff700fa59540c7",
-  "date": "2026-12-10"
+  "hash": "082db577226b906c",
+  "date": "2026-12-12"
  },
  "/tools/liquor-licenses-scraper/": {
   "hash": "889af31b0d07388c",
@@ -740,12 +740,12 @@
   "date": "2026-12-10"
  },
  "/tools/naukri-jobs-scraper/": {
-  "hash": "02380601ec342580",
-  "date": "2026-12-11"
+  "hash": "4714d05ec09591c7",
+  "date": "2026-12-12"
  },
  "/tools/nba-scores-stats/": {
-  "hash": "1b676468481e49b2",
-  "date": "2026-12-11"
+  "hash": "6ff2e9fc622d228e",
+  "date": "2026-12-12"
  },
  "/tools/nfl-scores-stats/": {
   "hash": "db74f46b24050644",
@@ -760,8 +760,8 @@
   "date": "2026-12-10"
  },
  "/tools/personio-jobs-scraper/": {
-  "hash": "6bcbad856ecd427f",
-  "date": "2026-12-10"
+  "hash": "e9bfc88214a848f5",
+  "date": "2026-12-12"
  },
  "/tools/pinterest-ad-library-scraper/": {
   "hash": "e65f60d11ae1f456",
@@ -780,8 +780,8 @@
   "date": "2026-12-10"
  },
  "/tools/pracuj-jobs-scraper/": {
-  "hash": "bd43dba76ee3f286",
-  "date": "2026-12-10"
+  "hash": "083f5f9b1ef3f6aa",
+  "date": "2026-12-12"
  },
  "/tools/prediction-markets/": {
   "hash": "8e3dd7aef7c08b8d",
@@ -812,16 +812,16 @@
   "date": "2026-12-10"
  },
  "/tools/recruitee-jobs-scraper/": {
-  "hash": "bc44490b2e7058ef",
-  "date": "2026-12-10"
+  "hash": "f5f45718c7e41f74",
+  "date": "2026-12-12"
  },
  "/tools/reed-jobs-scraper/": {
-  "hash": "8baf49b1f4f58db8",
-  "date": "2026-12-10"
+  "hash": "5e660e2fb7fd2a32",
+  "date": "2026-12-12"
  },
  "/tools/remote-jobs-scraper/": {
-  "hash": "58d3f3c90a28a881",
-  "date": "2026-12-10"
+  "hash": "c69a8bcd62b1b0d2",
+  "date": "2026-12-12"
  },
  "/tools/research-radar/": {
   "hash": "a80bab2444dbdc36",
@@ -844,8 +844,8 @@
   "date": "2026-12-10"
  },
  "/tools/salary-data-jobs-scraper/": {
-  "hash": "3c5354e5ed4a6a6a",
-  "date": "2026-12-10"
+  "hash": "1d4b313ac7ac1816",
+  "date": "2026-12-12"
  },
  "/tools/sanctions-screener/": {
   "hash": "d82c288cb07474b6",
@@ -860,12 +860,12 @@
   "date": "2026-12-10"
  },
  "/tools/shopify-products/": {
-  "hash": "59206b5e4cc85de0",
-  "date": "2026-12-10"
+  "hash": "32591892300d440a",
+  "date": "2026-12-12"
  },
  "/tools/shopify-store-analyzer/": {
-  "hash": "bc2cedf0a3a2efcc",
-  "date": "2026-12-11"
+  "hash": "fe3420ce7477f91c",
+  "date": "2026-12-12"
  },
  "/tools/short-interest/": {
   "hash": "f7af9f8c7d98dae2",
@@ -876,8 +876,8 @@
   "date": "2026-12-10"
  },
  "/tools/smartrecruiters-jobs-scraper/": {
-  "hash": "daff5e26f5d3db88",
-  "date": "2026-12-10"
+  "hash": "191560ef1dfa67b1",
+  "date": "2026-12-12"
  },
  "/tools/soundcloud-scraper/": {
   "hash": "81825f59cba2bcf8",
@@ -892,8 +892,8 @@
   "date": "2026-12-10"
  },
  "/tools/sports/": {
-  "hash": "128455406996abf7",
-  "date": "2026-12-11"
+  "hash": "622908236038bb38",
+  "date": "2026-12-12"
  },
  "/tools/spotify-scraper/": {
   "hash": "25588aa2fe9b83f5",
@@ -904,8 +904,8 @@
   "date": "2026-12-10"
  },
  "/tools/startup-jobs-scraper/": {
-  "hash": "0cf76197d77b5b95",
-  "date": "2026-12-10"
+  "hash": "38bd0483227c4fd9",
+  "date": "2026-12-12"
  },
  "/tools/stock-analyzer/": {
   "hash": "8628d02fff84cb8b",
@@ -916,8 +916,8 @@
   "date": "2026-12-10"
  },
  "/tools/teamtailor-jobs-scraper/": {
-  "hash": "70e39e7b59deecda",
-  "date": "2026-12-10"
+  "hash": "ec05c6973c078b0f",
+  "date": "2026-12-12"
  },
  "/tools/telegram-scraper/": {
   "hash": "4cadd83d3f086b09",
@@ -976,12 +976,12 @@
   "date": "2026-12-10"
  },
  "/tools/wellfound-jobs-scraper/": {
-  "hash": "3352ef9fbf2dd237",
-  "date": "2026-12-10"
+  "hash": "c969483bb56bf3f4",
+  "date": "2026-12-12"
  },
  "/tools/workday-jobs-scraper/": {
-  "hash": "1531c7df5729a4e1",
-  "date": "2026-12-10"
+  "hash": "f09a071c3f807b2c",
+  "date": "2026-12-12"
  },
  "/tools/x-trends-scraper/": {
   "hash": "144d51f9a62daf07",
