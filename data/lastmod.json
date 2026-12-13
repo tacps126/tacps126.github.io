@@ -1,11 +1,11 @@
 {
  "/": {
-  "hash": "a75b80329c5b14bf",
-  "date": "2026-12-12"
+  "hash": "1f5ff96d09859b89",
+  "date": "2026-12-13"
  },
  "/about.html": {
-  "hash": "abb3e05ac116563d",
-  "date": "2026-12-12"
+  "hash": "a29e8d4a98fc7200",
+  "date": "2026-12-13"
  },
  "/blog/": {
   "hash": "0bdcbcbfaf1e6b4e",
@@ -388,12 +388,12 @@
   "date": "2026-12-10"
  },
  "/pricing.html": {
-  "hash": "361cb47d91ce5083",
-  "date": "2026-12-12"
+  "hash": "65b0922fa01e349a",
+  "date": "2026-12-13"
  },
  "/tools/": {
-  "hash": "59da2b138bdbbaa2",
-  "date": "2026-12-12"
+  "hash": "ac9dffd9fa0d413c",
+  "date": "2026-12-13"
  },
  "/tools/a2z-exhibitor-scraper/": {
   "hash": "9ac444317cbfffe4",
@@ -480,8 +480,8 @@
   "date": "2026-12-10"
  },
  "/tools/commerce/": {
-  "hash": "a8fcaed1d88e6947",
-  "date": "2026-12-10"
+  "hash": "ee0e7d9a7c61dbf5",
+  "date": "2026-12-13"
  },
  "/tools/company-registry/": {
   "hash": "4599482279c56808",
@@ -492,8 +492,8 @@
   "date": "2026-12-10"
  },
  "/tools/copart-auctions/": {
-  "hash": "99949ff7c0148be0",
-  "date": "2026-12-12"
+  "hash": "a6f13b7edae3d681",
+  "date": "2026-12-13"
  },
  "/tools/creator-finder/": {
   "hash": "ab6f904e994d6871",
@@ -636,8 +636,8 @@
   "date": "2026-12-10"
  },
  "/tools/instagram-scraper/": {
-  "hash": "86e745fc366d53c6",
-  "date": "2026-12-10"
+  "hash": "7d54a9b86b4af949",
+  "date": "2026-12-13"
  },
  "/tools/jobs-ch-scraper/": {
   "hash": "b1295fb19a8db6c1",
@@ -648,8 +648,8 @@
   "date": "2026-12-12"
  },
  "/tools/jobs/": {
-  "hash": "17fca618bb7b8678",
-  "date": "2026-12-12"
+  "hash": "e05cff3d5a681705",
+  "date": "2026-12-13"
  },
  "/tools/kalshi-markets/": {
   "hash": "da2d63e6a5f903f9",
@@ -684,8 +684,8 @@
   "date": "2026-12-10"
  },
  "/tools/linkedin-jobs-scraper/": {
-  "hash": "a391183f296a32f1",
-  "date": "2026-12-12"
+  "hash": "0c917c057584764c",
+  "date": "2026-12-13"
  },
  "/tools/linkedin-profile-scraper/": {
   "hash": "082db577226b906c",
@@ -740,12 +740,12 @@
   "date": "2026-12-10"
  },
  "/tools/naukri-jobs-scraper/": {
-  "hash": "4714d05ec09591c7",
-  "date": "2026-12-12"
+  "hash": "aa79466b967bfb67",
+  "date": "2026-12-13"
  },
  "/tools/nba-scores-stats/": {
-  "hash": "6ff2e9fc622d228e",
-  "date": "2026-12-12"
+  "hash": "ac6baff78ccfe2b5",
+  "date": "2026-12-13"
  },
  "/tools/nfl-scores-stats/": {
   "hash": "db74f46b24050644",
@@ -832,8 +832,8 @@
   "date": "2026-12-10"
  },
  "/tools/reviews/": {
-  "hash": "d7ede661d32c8d92",
-  "date": "2026-12-10"
+  "hash": "46ea0295f70c47d3",
+  "date": "2026-12-13"
  },
  "/tools/rightmove-scraper/": {
   "hash": "50aab6560419bbea",
@@ -892,8 +892,8 @@
   "date": "2026-12-10"
  },
  "/tools/sports/": {
-  "hash": "622908236038bb38",
-  "date": "2026-12-12"
+  "hash": "0effea813e1011f7",
+  "date": "2026-12-13"
  },
  "/tools/spotify-scraper/": {
   "hash": "25588aa2fe9b83f5",
