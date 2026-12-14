@@ -1,1090 +1,1114 @@
 {
  "/": {
-  "hash": "18f534c6bd5b8f37",
+  "hash": "4added25db304102",
   "date": "2026-12-14"
  },
  "/about.html": {
-  "hash": "866f2fbf5631632a",
+  "hash": "231c46469cbac3d1",
   "date": "2026-12-14"
  },
  "/blog/": {
-  "hash": "aea33e9d419e4221",
+  "hash": "540624e83b5d10e7",
   "date": "2026-12-14"
  },
  "/blog/automechanika-dubai-exhibitor-list.html": {
-  "hash": "61b9b3b424740678",
+  "hash": "772fa97e34c1ce58",
   "date": "2026-12-14"
  },
  "/blog/best-immobilienscout24-scrapers-2026.html": {
-  "hash": "76f3c7c6fd1b4aea",
+  "hash": "9cce6339e0e3e766",
   "date": "2026-12-14"
  },
  "/blog/download-youtube-channel-transcripts.html": {
-  "hash": "125600fc17d23d15",
+  "hash": "a8452f533c8cc3f2",
   "date": "2026-12-14"
  },
  "/blog/foreclosure-auctions-germany-spain-italy-india.html": {
-  "hash": "06f0fcbf4c1b043b",
+  "hash": "afae11b8bd083b80",
   "date": "2026-12-14"
  },
  "/blog/google-news-alerts-tutorial.html": {
-  "hash": "995377c940e42027",
+  "hash": "6b7652fe829ba95c",
   "date": "2026-12-14"
  },
  "/blog/hiring-signals-tutorial.html": {
-  "hash": "e5a13e4f2783f608",
+  "hash": "d40e05aae0c07e27",
   "date": "2026-12-14"
  },
  "/blog/newly-registered-companies-list-europe.html": {
-  "hash": "b857878b2f18c320",
+  "hash": "b0a706ad44bddd51",
   "date": "2026-12-14"
  },
  "/blog/screen-customer-list-against-sanctions-lists.html": {
-  "hash": "09c852a3d61b4387",
+  "hash": "830dba2e80358271",
   "date": "2026-12-14"
  },
  "/clay.html": {
-  "hash": "2950cb702b99a9cb",
+  "hash": "a4f7c8e6794ed7d8",
+  "date": "2026-12-14"
+ },
+ "/coverage/": {
+  "hash": "6294b4fdf0c8bbae",
   "date": "2026-12-14"
  },
  "/datasets.html": {
-  "hash": "05efd2cc4ac5959a",
+  "hash": "4f7adb8845cd9af0",
   "date": "2026-12-14"
  },
  "/integrations.html": {
-  "hash": "1b74cc728c7e6786",
+  "hash": "246751376929f4e6",
   "date": "2026-12-14"
  },
  "/leads/": {
-  "hash": "ef9354f9fdb8b611",
+  "hash": "3797fe87a3f8f36d",
   "date": "2026-12-14"
  },
  "/leads/a-plus-a.html": {
-  "hash": "95902845fc12c650",
+  "hash": "ea0c576dbd018951",
   "date": "2026-12-14"
  },
  "/leads/aaos.html": {
-  "hash": "6f509a2a269957ee",
+  "hash": "23c79a5731253ff8",
   "date": "2026-12-14"
  },
  "/leads/agritechnica.html": {
-  "hash": "30eda03358a97d2f",
+  "hash": "2250b10d0887313f",
   "date": "2026-12-14"
  },
  "/leads/ahr-expo.html": {
-  "hash": "cf64fac2846aaeaf",
+  "hash": "d6b8f288f263aade",
   "date": "2026-12-14"
  },
  "/leads/aimexpo.html": {
-  "hash": "769a46236ffe6280",
+  "hash": "0062e6d26b8824bc",
   "date": "2026-12-14"
  },
  "/leads/aluminium.html": {
-  "hash": "2976c35ea290878a",
+  "hash": "cf82aa6fa3f9076c",
   "date": "2026-12-14"
  },
  "/leads/ambiente.html": {
-  "hash": "6b17208de8900e1d",
+  "hash": "96715ade57a378ac",
   "date": "2026-12-14"
  },
  "/leads/american-coatings-show.html": {
-  "hash": "a9b75c9a442f5eb3",
+  "hash": "a320f4deb4189bc8",
   "date": "2026-12-14"
  },
  "/leads/anuga.html": {
-  "hash": "6998a81909f71e6d",
+  "hash": "e41a3ac86e4e427e",
   "date": "2026-12-14"
  },
  "/leads/arema.html": {
-  "hash": "778513ed616ac54a",
+  "hash": "58297d3caf62b287",
   "date": "2026-12-14"
  },
  "/leads/automechanika-dubai.html": {
-  "hash": "1b78670f7e36b67a",
+  "hash": "cf984690d969af97",
   "date": "2026-12-14"
  },
  "/leads/automechanika-kuala-lumpur.html": {
-  "hash": "5fb777602a11e1cb",
+  "hash": "cbe36bcbd5059937",
   "date": "2026-12-14"
  },
  "/leads/automechanika-riyadh.html": {
-  "hash": "02e39a6b2d84e2cb",
+  "hash": "1f0f34470d7922ca",
   "date": "2026-12-14"
  },
  "/leads/automechanika-shanghai.html": {
-  "hash": "2a356f586d14034e",
+  "hash": "d576016c4356d0f8",
   "date": "2026-12-14"
  },
  "/leads/automechanika.html": {
-  "hash": "2f4529a721287f5a",
+  "hash": "ac2f3fda5ab278f1",
   "date": "2026-12-14"
  },
  "/leads/batimat.html": {
-  "hash": "fe0c142e2be2f7d6",
+  "hash": "4128e1ab781b5b56",
   "date": "2026-12-14"
  },
  "/leads/beauty-dusseldorf.html": {
-  "hash": "b2a9a6621af49e69",
+  "hash": "840e1d473b8c6cdb",
   "date": "2026-12-14"
  },
  "/leads/beautyworld-middle-east.html": {
-  "hash": "13786541baa8c348",
+  "hash": "87976d33aa7d7ae4",
   "date": "2026-12-14"
  },
  "/leads/biofach.html": {
-  "hash": "8a4c4dd27e359418",
+  "hash": "e69fe361b59bec15",
   "date": "2026-12-14"
  },
  "/leads/boot-dusseldorf.html": {
-  "hash": "e900f197aa2b6bc6",
+  "hash": "19edd820dd46ae8e",
   "date": "2026-12-14"
  },
  "/leads/caravan-salon.html": {
-  "hash": "191ed72c7f692c9d",
+  "hash": "7806e0c6aa1d289c",
   "date": "2026-12-14"
  },
  "/leads/cedia-expo.html": {
-  "hash": "a347575c73383520",
+  "hash": "b14cdfedebc9b715",
   "date": "2026-12-14"
  },
  "/leads/chillventa.html": {
-  "hash": "41252802cd3feb0a",
+  "hash": "4e486bb3eaa51394",
   "date": "2026-12-14"
  },
  "/leads/christmasworld.html": {
-  "hash": "7be095d3dffd8809",
+  "hash": "d28092be767c75ab",
   "date": "2026-12-14"
  },
  "/leads/compamed.html": {
-  "hash": "941098e2dbf03905",
+  "hash": "d8ed5b25b7101f84",
   "date": "2026-12-14"
  },
  "/leads/coverings.html": {
-  "hash": "218570ce2b557e27",
+  "hash": "de63c682cdcd3d81",
   "date": "2026-12-14"
  },
  "/leads/creativeworld.html": {
-  "hash": "f8e2abd35cabf342",
+  "hash": "d91e95b95f529ce8",
   "date": "2026-12-14"
  },
  "/leads/didacta.html": {
-  "hash": "7af1f1cab0f2d951",
+  "hash": "349bffba70d8b14b",
   "date": "2026-12-14"
  },
  "/leads/embedded-world.html": {
-  "hash": "ddc8c6c76901f1d9",
+  "hash": "ec68f63d6fa6154d",
   "date": "2026-12-14"
  },
  "/leads/enforce-tac.html": {
-  "hash": "0d068465010e1ec7",
+  "hash": "ef16c417301cb391",
   "date": "2026-12-14"
  },
  "/leads/equiphotel.html": {
-  "hash": "ce66a0c55d7218de",
+  "hash": "bf890b9523869dea",
   "date": "2026-12-14"
  },
  "/leads/eurocis.html": {
-  "hash": "c89325787e0ccf65",
+  "hash": "0b54edb9f9428428",
   "date": "2026-12-14"
  },
  "/leads/euroshop.html": {
-  "hash": "077d4b33f39115dc",
+  "hash": "b4440facb9fc8641",
   "date": "2026-12-14"
  },
  "/leads/eurotier.html": {
-  "hash": "14ee840d411b4811",
+  "hash": "a0ade67cc05342b9",
   "date": "2026-12-14"
  },
  "/leads/fabtech.html": {
-  "hash": "3503331d7d79e7f7",
+  "hash": "d446b47b13f245ac",
   "date": "2026-12-14"
  },
  "/leads/fachpack.html": {
-  "hash": "9268085a5494b23f",
+  "hash": "bacbc1fd4ffe8f42",
   "date": "2026-12-14"
  },
  "/leads/fibo-germany.html": {
-  "hash": "09b0d6b820bb73a4",
+  "hash": "25e04d25fc5e4cf4",
   "date": "2026-12-14"
  },
  "/leads/formnext.html": {
-  "hash": "991c8f45d1c3c1b8",
+  "hash": "2f56b609886205a2",
   "date": "2026-12-14"
  },
  "/leads/fruit-logistica.html": {
-  "hash": "804c9ae3be9511dc",
+  "hash": "548f769db08723bd",
   "date": "2026-12-14"
  },
  "/leads/glasstec.html": {
-  "hash": "e82b7a20e309b85f",
+  "hash": "84a64e9eebb12505",
   "date": "2026-12-14"
  },
  "/leads/gsx.html": {
-  "hash": "e43eb36657692f2e",
+  "hash": "976288f027e8f1c6",
   "date": "2026-12-14"
  },
  "/leads/heimtextil.html": {
-  "hash": "1c06b1e140388d4e",
+  "hash": "bc852b762eba1c8e",
   "date": "2026-12-14"
  },
  "/leads/ids-cologne.html": {
-  "hash": "688f00597a5f80d4",
+  "hash": "e5ad35dc806c0d7f",
   "date": "2026-12-14"
  },
  "/leads/iffa.html": {
-  "hash": "dda03250863160e1",
+  "hash": "fb4a7aca4ab3373f",
   "date": "2026-12-14"
  },
  "/leads/ila-berlin.html": {
-  "hash": "02a5fef76d8c2d4d",
+  "hash": "ba8c40885ed898ed",
   "date": "2026-12-14"
  },
  "/leads/imex-america.html": {
-  "hash": "b4e113058728f053",
+  "hash": "e6c90ac334ebd717",
   "date": "2026-12-14"
  },
  "/leads/imex-frankfurt.html": {
-  "hash": "9671d1823b5b609d",
+  "hash": "5004b3301af33721",
   "date": "2026-12-14"
  },
  "/leads/imts.html": {
-  "hash": "dfca8476f7915b44",
+  "hash": "c2f2ec06eb2d9794",
   "date": "2026-12-14"
  },
  "/leads/infocomm.html": {
-  "hash": "7309cc061090cb03",
+  "hash": "8fb70489fdf8fc8e",
   "date": "2026-12-14"
  },
  "/leads/innotrans.html": {
-  "hash": "0770d20442f00ed0",
+  "hash": "b0afaf9b96e54870",
   "date": "2026-12-14"
  },
  "/leads/interclean-amsterdam.html": {
-  "hash": "0f78613cabc3ffd5",
+  "hash": "2552408e2aaf8d59",
   "date": "2026-12-14"
  },
  "/leads/internorga.html": {
-  "hash": "2f31ceeac5ad42b9",
+  "hash": "644992705309b29d",
   "date": "2026-12-14"
  },
  "/leads/interpack.html": {
-  "hash": "d3388af9adcf08e1",
+  "hash": "2dc3ec76f384f851",
   "date": "2026-12-14"
  },
  "/leads/intersec-buenos-aires.html": {
-  "hash": "a20a10db8931e0c1",
+  "hash": "dfa3ca8e7b73f8ae",
   "date": "2026-12-14"
  },
  "/leads/intersec.html": {
-  "hash": "2657354d288b3734",
+  "hash": "eb0c71aee22e2a4d",
   "date": "2026-12-14"
  },
  "/leads/interzoo.html": {
-  "hash": "3e046c7e62b80038",
+  "hash": "431ee14e42f148de",
   "date": "2026-12-14"
  },
  "/leads/ippe.html": {
-  "hash": "4b67c4696562f4b4",
+  "hash": "6d06939b7dd7641e",
   "date": "2026-12-14"
  },
  "/leads/isc-west.html": {
-  "hash": "ac2539a4cf4495e9",
+  "hash": "4836e445258f80b7",
   "date": "2026-12-14"
  },
  "/leads/ish.html": {
-  "hash": "6b568b6a88616aea",
+  "hash": "64beee72b517a0ac",
   "date": "2026-12-14"
  },
  "/leads/ism-cologne.html": {
-  "hash": "fdfed6601c187f39",
+  "hash": "d997f493011181cc",
   "date": "2026-12-14"
  },
  "/leads/k-online.html": {
-  "hash": "4b5ddad24fff872b",
+  "hash": "7655644eb846b9ef",
   "date": "2026-12-14"
  },
  "/leads/light-building.html": {
-  "hash": "949b5ff299260929",
+  "hash": "931147bbd9101d87",
   "date": "2026-12-14"
  },
  "/leads/london-book-fair.html": {
-  "hash": "c98590d37752e752",
+  "hash": "063bb84fa5943569",
   "date": "2026-12-14"
  },
  "/leads/medica.html": {
-  "hash": "60bed5b48678da25",
+  "hash": "d612803ba8e411d7",
   "date": "2026-12-14"
  },
  "/leads/mipim.html": {
-  "hash": "9af0aafbaea3629b",
+  "hash": "757a603d5de4ca60",
   "date": "2026-12-14"
  },
  "/leads/nacs-show.html": {
-  "hash": "f0a8d8177bcbe7b7",
+  "hash": "1ed907769baec1ae",
   "date": "2026-12-14"
  },
  "/leads/orgatec.html": {
-  "hash": "db3716ba331f9a97",
+  "hash": "c4e8fc4b8879d2d0",
   "date": "2026-12-14"
  },
  "/leads/prolight-sound.html": {
-  "hash": "4e5a45c59e3f755a",
+  "hash": "a67f9ccbd9c4d868",
   "date": "2026-12-14"
  },
  "/leads/prowein.html": {
-  "hash": "b6803b7e7c790fcd",
+  "hash": "f0147506d26677de",
   "date": "2026-12-14"
  },
  "/leads/rehacare.html": {
-  "hash": "7c9d026ee15045d9",
+  "hash": "1fcef2246f79b51d",
   "date": "2026-12-14"
  },
  "/leads/sema-show.html": {
-  "hash": "883b97f3c0f293ce",
+  "hash": "f896671b29e205df",
   "date": "2026-12-14"
  },
  "/leads/spielwarenmesse.html": {
-  "hash": "35d792b2e91ab606",
+  "hash": "c0dcec13e42cf41b",
   "date": "2026-12-14"
  },
  "/leads/sps.html": {
-  "hash": "1bd7ac6d28926b78",
+  "hash": "bf5da00cfa1e3b3d",
   "date": "2026-12-14"
  },
  "/leads/superzoo.html": {
-  "hash": "303fb0a96fb58848",
+  "hash": "0f2ef7153fa4db03",
   "date": "2026-12-14"
  },
  "/leads/techtextil.html": {
-  "hash": "8366bada28c1c982",
+  "hash": "51bf4fbfa4cadb42",
   "date": "2026-12-14"
  },
  "/leads/texprocess.html": {
-  "hash": "c5b59dd9a1b7e8c1",
+  "hash": "d71729a12b7334f9",
   "date": "2026-12-14"
  },
  "/leads/tube.html": {
-  "hash": "976846155beeeda9",
+  "hash": "57dcbec5cf3238c7",
   "date": "2026-12-14"
  },
  "/leads/valve-world-expo.html": {
-  "hash": "a2aba7d90cbce61d",
+  "hash": "64bbef0016501b57",
   "date": "2026-12-14"
  },
  "/leads/wine-paris.html": {
-  "hash": "78a534fa2ad9686c",
+  "hash": "2a308cf24fcadad1",
   "date": "2026-12-14"
  },
  "/leads/wire.html": {
-  "hash": "bd2b7228853a766d",
+  "hash": "f92a43b63289e872",
   "date": "2026-12-14"
  },
  "/leads/wtm-london.html": {
-  "hash": "9bd0a54d700aff5e",
+  "hash": "37ca5b4e26bbd627",
   "date": "2026-12-14"
  },
  "/mcp.html": {
-  "hash": "8ab2b6cfbe80a7cc",
+  "hash": "252b60cbe4a95c2b",
   "date": "2026-12-14"
  },
  "/pricing.html": {
-  "hash": "dc575e4c07e802f6",
+  "hash": "7bc3afcceede4559",
   "date": "2026-12-14"
  },
  "/tools/": {
-  "hash": "99679d0083f7fcac",
+  "hash": "3b736e3e9656d950",
   "date": "2026-12-14"
  },
  "/tools/a2z-exhibitor-scraper/": {
-  "hash": "dd3cb7adc9a06af4",
+  "hash": "99edcf3d8f11a82d",
   "date": "2026-12-14"
  },
  "/tools/ai-training-jobs-scraper/": {
-  "hash": "dbf8a4ba109f0cd1",
+  "hash": "f81f7c5121b4137d",
   "date": "2026-12-14"
  },
  "/tools/airbnb-listings/": {
-  "hash": "03d6fc6b3c481241",
+  "hash": "8a9817721df89929",
   "date": "2026-12-14"
  },
  "/tools/alerts-radar/": {
-  "hash": "8210b2eb279032c2",
+  "hash": "9c6002f9ab4dbcde",
   "date": "2026-12-14"
  },
  "/tools/amazon-products/": {
-  "hash": "e2dd8a783d29905d",
+  "hash": "70f80bfbb47b2eb7",
   "date": "2026-12-14"
  },
  "/tools/app-reviews/": {
-  "hash": "19e0de2bdfd4bdb3",
+  "hash": "23c2635a403f58d3",
   "date": "2026-12-14"
  },
  "/tools/app-stores/": {
-  "hash": "9613511291871b10",
+  "hash": "18fce2fbdf9bd66a",
   "date": "2026-12-14"
  },
  "/tools/arbeitsagentur-jobs-scraper/": {
-  "hash": "3413c313aedbc437",
+  "hash": "1427556cc4695304",
   "date": "2026-12-14"
  },
  "/tools/arxiv-scraper/": {
-  "hash": "a4ded09ff3861d81",
+  "hash": "98127d08f6a623b4",
   "date": "2026-12-14"
  },
  "/tools/ashby-jobs-scraper/": {
-  "hash": "fbbb32f934752a72",
+  "hash": "0ac7c35c56cc1dbc",
   "date": "2026-12-14"
  },
  "/tools/asia-pacific-jobs-scraper/": {
-  "hash": "237f5de136a0dab7",
+  "hash": "8bb7ba85d3b0c935",
   "date": "2026-12-14"
  },
  "/tools/auctions-radar/": {
-  "hash": "ae2fc0b6df3908b2",
+  "hash": "4117305c14e2bda7",
   "date": "2026-12-14"
  },
  "/tools/bbb-scraper/": {
-  "hash": "b3a303a9dacddaa3",
+  "hash": "92d85288729f1e4c",
   "date": "2026-12-14"
  },
  "/tools/bilibili-scraper/": {
-  "hash": "666934e165c6ac57",
+  "hash": "efb99b4cf9213aa2",
   "date": "2026-12-14"
  },
  "/tools/bluesky-scraper/": {
-  "hash": "010279c007332073",
+  "hash": "603ff63001d7b05c",
   "date": "2026-12-14"
  },
  "/tools/brand-monitor/": {
-  "hash": "301f7a28678c216e",
+  "hash": "60ba3e48284609f9",
   "date": "2026-12-14"
  },
  "/tools/broadband-isp-comparator/": {
-  "hash": "f4c785ec35909144",
+  "hash": "5af9cd939ffe3125",
   "date": "2026-12-14"
  },
  "/tools/building-permits/": {
-  "hash": "efde9c36b44d6f37",
+  "hash": "9d02afa6ea444266",
   "date": "2026-12-14"
  },
  "/tools/builtin-jobs-scraper/": {
-  "hash": "90ce8e2ad205be21",
+  "hash": "4067c9d3812cb3c4",
   "date": "2026-12-14"
  },
  "/tools/business-licenses-scraper/": {
-  "hash": "d72c3153afd0fb41",
+  "hash": "803e0e9f30e88691",
   "date": "2026-12-14"
  },
  "/tools/china-sourcing/": {
-  "hash": "4d77f5bec0464659",
+  "hash": "82b4d885eeab405d",
   "date": "2026-12-14"
  },
  "/tools/clinical-trials-scraper/": {
-  "hash": "2e470f6c2e8ad8f0",
+  "hash": "975a27824a4091ed",
   "date": "2026-12-14"
  },
  "/tools/clinical-trials/": {
-  "hash": "bd86d7b9bf1dc51a",
+  "hash": "d00d6ab9b26aac5f",
   "date": "2026-12-14"
  },
  "/tools/code-violations-radar/": {
-  "hash": "ba476257db5b9c58",
+  "hash": "c4d12a5b4129a094",
   "date": "2026-12-14"
  },
  "/tools/coles-products/": {
-  "hash": "b9a55fd9891e3bba",
+  "hash": "4974657c6a46a7c6",
   "date": "2026-12-14"
  },
  "/tools/commerce/": {
-  "hash": "c8430ac68961e04c",
+  "hash": "6a3c4c7c688047e2",
   "date": "2026-12-14"
  },
  "/tools/company-registry/": {
-  "hash": "7dc5c5ba8e7ecdbc",
+  "hash": "eb0873ce79008391",
   "date": "2026-12-14"
  },
  "/tools/competitor-ads/": {
-  "hash": "6e3244ed6f451f62",
+  "hash": "e64f52e49d04e0f5",
   "date": "2026-12-14"
  },
  "/tools/contact-details/": {
-  "hash": "e693a8ba66762ac2",
+  "hash": "8a98935764177244",
   "date": "2026-12-14"
  },
  "/tools/copart-auctions/": {
-  "hash": "0f65a17c8f016898",
+  "hash": "bb62e2b21fe303e5",
   "date": "2026-12-14"
  },
  "/tools/creator-finder/": {
-  "hash": "46332d4402424d00",
+  "hash": "6fbb1dea83030bdf",
   "date": "2026-12-14"
  },
  "/tools/cve-feed/": {
-  "hash": "a369134ac0d45bef",
+  "hash": "8f684170d7bb4d8d",
   "date": "2026-12-14"
  },
  "/tools/dice-jobs-scraper/": {
-  "hash": "0d16703eb71ca24d",
+  "hash": "71932c35b602351b",
+  "date": "2026-12-14"
+ },
+ "/tools/drug-prices/": {
+  "hash": "0b266897a180e7c6",
+  "date": "2026-12-14"
+ },
+ "/tools/energy-plans/": {
+  "hash": "96672a7d219e23b8",
   "date": "2026-12-14"
  },
  "/tools/eures-jobs-scraper/": {
-  "hash": "0f18db29f1753300",
+  "hash": "398c3b1f76b7a2ce",
   "date": "2026-12-14"
  },
  "/tools/europe-jobs-scraper/": {
-  "hash": "2cfea2c6834b5583",
+  "hash": "125dadf01412754e",
   "date": "2026-12-14"
  },
  "/tools/eventbrite-events-scraper/": {
-  "hash": "fff9b24c6b209757",
+  "hash": "7019b869f8983c56",
   "date": "2026-12-14"
  },
  "/tools/events-scraper/": {
-  "hash": "de0db9b99eb0663b",
+  "hash": "bcb33c470b5f6d3b",
   "date": "2026-12-14"
  },
  "/tools/exhibition-scraper/": {
-  "hash": "fd9f968df4eeb9cd",
+  "hash": "f5e1562412037bc1",
   "date": "2026-12-14"
  },
  "/tools/expoplatform-exhibitor-scraper/": {
-  "hash": "ea9ba75eb2477353",
+  "hash": "184c76a069dde769",
   "date": "2026-12-14"
  },
  "/tools/facebook-pages/": {
-  "hash": "ab78d8c8e8b39a3a",
+  "hash": "1e3bdc6b9ef987e4",
   "date": "2026-12-14"
  },
  "/tools/fda-device-clearances/": {
-  "hash": "3fc8a34812c664e7",
+  "hash": "802cb6d6dd4c7c38",
   "date": "2026-12-14"
  },
  "/tools/finance/": {
-  "hash": "1c6efff1ddc20c2f",
+  "hash": "a30977ca4aa91367",
   "date": "2026-12-14"
  },
  "/tools/football-scores-stats/": {
-  "hash": "ddeaddbfd611dc7f",
+  "hash": "69fa60a6f9289dd5",
   "date": "2026-12-14"
  },
  "/tools/github-scraper/": {
-  "hash": "0ca5cc303ba4be6e",
+  "hash": "7a0141f66c97ee07",
   "date": "2026-12-14"
  },
  "/tools/glassdoor-jobs-scraper/": {
-  "hash": "57b241cd1cd87c03",
+  "hash": "a5f9fdfc49fd2529",
   "date": "2026-12-14"
  },
  "/tools/google-ads-transparency-scraper/": {
-  "hash": "12ad9453971f13bb",
+  "hash": "300672c48e6ad417",
   "date": "2026-12-14"
  },
  "/tools/google-flights/": {
-  "hash": "c703275e6f88cd39",
+  "hash": "7068a4e1129ac76e",
   "date": "2026-12-14"
  },
  "/tools/google-hotels/": {
-  "hash": "d3789022be6f7b02",
+  "hash": "6bad87a76ecca6ad",
   "date": "2026-12-14"
  },
  "/tools/google-maps-places/": {
-  "hash": "56c16b733ec3eedd",
+  "hash": "e2916845a0175b30",
   "date": "2026-12-14"
  },
  "/tools/google-news/": {
-  "hash": "d628f8a1c8ff94b6",
+  "hash": "fdee446be3eb09c2",
   "date": "2026-12-14"
  },
  "/tools/google-trends/": {
-  "hash": "7958c64a06b2f935",
+  "hash": "13bcbc93e4fb88a5",
   "date": "2026-12-14"
  },
  "/tools/gov-radar/": {
-  "hash": "17c58dd416dd93f9",
+  "hash": "5e8a6022ddeb1773",
   "date": "2026-12-14"
  },
  "/tools/gov/": {
-  "hash": "09ef6e111a6aef34",
+  "hash": "35545b5dd936f35b",
   "date": "2026-12-14"
  },
  "/tools/government-job-boards-scraper/": {
-  "hash": "5e181ec58da977e0",
+  "hash": "991912404d08a3da",
   "date": "2026-12-14"
  },
  "/tools/grants-radar/": {
-  "hash": "07c6a7ee1f42e2ce",
+  "hash": "3fd5c848be3c1550",
   "date": "2026-12-14"
  },
  "/tools/greenhouse-jobs-scraper/": {
-  "hash": "4d86ddcbb233d974",
+  "hash": "323f11d6b7785fdc",
+  "date": "2026-12-14"
+ },
+ "/tools/grid-capacity-finder/": {
+  "hash": "b6ed14cb403f408f",
   "date": "2026-12-14"
  },
  "/tools/hacker-news-scraper/": {
-  "hash": "1f062212b21ae987",
+  "hash": "5fe854ebb9adb9da",
   "date": "2026-12-14"
  },
  "/tools/health/": {
-  "hash": "d150855fec9bf174",
+  "hash": "e150df0894fc2db4",
   "date": "2026-12-14"
  },
  "/tools/hellowork-jobs-scraper/": {
-  "hash": "b4e7bc44b79a3e59",
+  "hash": "a1d2f2ccfbbcb1f0",
   "date": "2026-12-14"
  },
  "/tools/himalayas-remote-jobs-scraper/": {
-  "hash": "4eb0cd6dc869d3e7",
+  "hash": "29425af332aebf81",
   "date": "2026-12-14"
  },
  "/tools/hiring-signals/": {
-  "hash": "ffdd882db8875fe6",
+  "hash": "04b9fc2bbc582618",
   "date": "2026-12-14"
  },
  "/tools/home-depot-products/": {
-  "hash": "06afea47e4d894c9",
+  "hash": "fe0339f4933fd6ff",
   "date": "2026-12-14"
  },
  "/tools/immobilienscout24-scraper/": {
-  "hash": "1c28fdedc6d73f29",
+  "hash": "b9909714907f21b0",
   "date": "2026-12-14"
  },
  "/tools/indeed-jobs/": {
-  "hash": "bc4741b29839db89",
+  "hash": "833f4dc6d053b05c",
   "date": "2026-12-14"
  },
  "/tools/india-district-notices/": {
-  "hash": "8efd7300da15fc03",
+  "hash": "158319021c7b7bbc",
   "date": "2026-12-14"
  },
  "/tools/india-telecom-tariffs/": {
-  "hash": "0021e48de83595e0",
+  "hash": "b4849257d4305ede",
   "date": "2026-12-14"
  },
  "/tools/indiamart-scraper/": {
-  "hash": "3f0cdf1107271f55",
+  "hash": "601adf1e6bf0d67d",
   "date": "2026-12-14"
  },
  "/tools/infojobs-scraper/": {
-  "hash": "2a073e03f8e8a1f5",
+  "hash": "b4ce4edf4d189b39",
   "date": "2026-12-14"
  },
  "/tools/innovation-radar/": {
-  "hash": "1d1a34df86d5990d",
+  "hash": "0ad393aaff3db777",
   "date": "2026-12-14"
  },
  "/tools/instagram-scraper/": {
-  "hash": "d86215add9d20795",
+  "hash": "215459a6796ede5f",
   "date": "2026-12-14"
  },
  "/tools/jobs-ch-scraper/": {
-  "hash": "b73df26fc6f6a940",
+  "hash": "0bba9268e13c7fda",
   "date": "2026-12-14"
  },
  "/tools/jobs-harvester/": {
-  "hash": "24ea0467914c0d27",
+  "hash": "467954485a513725",
   "date": "2026-12-14"
  },
  "/tools/jobs/": {
-  "hash": "be951f263e86a946",
+  "hash": "90121e2cfe2dfed4",
   "date": "2026-12-14"
  },
  "/tools/kalshi-markets/": {
-  "hash": "dcf0a90de981a2ae",
+  "hash": "83f783a05dd070b1",
   "date": "2026-12-14"
  },
  "/tools/kick-scraper/": {
-  "hash": "f938a8ba7c36986f",
+  "hash": "8840957fff7e81d7",
   "date": "2026-12-14"
  },
  "/tools/koelnmesse-exhibitor-scraper/": {
-  "hash": "c8e1570b08279233",
+  "hash": "cd5d2f258bca86cd",
+  "date": "2026-12-14"
+ },
+ "/tools/lead-pipes-tap-water/": {
+  "hash": "d38ba50815856522",
   "date": "2026-12-14"
  },
  "/tools/leads/": {
-  "hash": "6d6a0505120e332b",
+  "hash": "abd88e3667a31214",
   "date": "2026-12-14"
  },
  "/tools/legislation-radar/": {
-  "hash": "92cf27270dad9509",
+  "hash": "0cce2fc7a5c60b9d",
   "date": "2026-12-14"
  },
  "/tools/levels-fyi-salaries/": {
-  "hash": "2299cea490e475aa",
+  "hash": "e50a71717a120ae1",
   "date": "2026-12-14"
  },
  "/tools/lever-jobs-scraper/": {
-  "hash": "61e8d5f0861603bb",
+  "hash": "38106f33292937fb",
   "date": "2026-12-14"
  },
  "/tools/linkedin-ad-library-scraper/": {
-  "hash": "5f42e630fbfd26ff",
+  "hash": "8ad7581b3cf9f2c6",
   "date": "2026-12-14"
  },
  "/tools/linkedin-companies/": {
-  "hash": "9fb8c1a94978cf22",
+  "hash": "69e6ed61363b5d4c",
   "date": "2026-12-14"
  },
  "/tools/linkedin-jobs-scraper/": {
-  "hash": "039a863cd74306ee",
+  "hash": "e9e518796d3399eb",
   "date": "2026-12-14"
  },
  "/tools/linkedin-profile-scraper/": {
-  "hash": "9f224ec936a64435",
+  "hash": "ee80c80dbb2f2750",
   "date": "2026-12-14"
  },
  "/tools/liquor-licenses-scraper/": {
-  "hash": "d99cf45b5a2e232f",
+  "hash": "3227b289616cd3ed",
   "date": "2026-12-14"
  },
  "/tools/lottery-results/": {
-  "hash": "cb4babdd3eda749e",
+  "hash": "0a2382b9cbf23525",
   "date": "2026-12-14"
  },
  "/tools/luma-events-scraper/": {
-  "hash": "f2ad8419da15fb76",
+  "hash": "96cac164dd66d7c3",
   "date": "2026-12-14"
  },
  "/tools/map-stock-monitor/": {
-  "hash": "7a38f59c86a65027",
+  "hash": "4bed372f46ee426c",
   "date": "2026-12-14"
  },
  "/tools/map-your-show-exhibitor-scraper/": {
-  "hash": "62f47f0ba932a65c",
+  "hash": "3c949d87538efed7",
   "date": "2026-12-14"
  },
  "/tools/market-data/": {
-  "hash": "071145c7b509bcd4",
+  "hash": "cb923d1de083c770",
   "date": "2026-12-14"
  },
  "/tools/market-pulse/": {
-  "hash": "d4b97e72ca171578",
+  "hash": "3085dcc5470526e4",
   "date": "2026-12-14"
  },
  "/tools/media-profiles/": {
-  "hash": "7383068f1b99fdc5",
+  "hash": "cc4696cf3750e8ec",
+  "date": "2026-12-14"
+ },
+ "/tools/medical-procedure-costs/": {
+  "hash": "cc77bfc5cc67f05c",
   "date": "2026-12-14"
  },
  "/tools/meetup-events-scraper/": {
-  "hash": "e29c2b0f9db92e65",
+  "hash": "8f077d8234377a7b",
   "date": "2026-12-14"
  },
  "/tools/mercadolibre-scraper/": {
-  "hash": "c8abab5292997892",
+  "hash": "ea3c2cc967a17d23",
   "date": "2026-12-14"
  },
  "/tools/messe-duesseldorf-exhibitor-scraper/": {
-  "hash": "4fb7a440abf8d143",
+  "hash": "bb3510c551f0e97e",
   "date": "2026-12-14"
  },
  "/tools/messe-frankfurt-exhibitor-scraper/": {
-  "hash": "a7e5abc12bc936ba",
+  "hash": "5f77b9526c8836af",
   "date": "2026-12-14"
  },
  "/tools/meta-ad-library-scraper/": {
-  "hash": "615f82b240d98408",
+  "hash": "0cf7b20da9df1141",
   "date": "2026-12-14"
  },
  "/tools/naukri-jobs-scraper/": {
-  "hash": "e4f3edd3bb709d22",
+  "hash": "da9e5aed0ca3cafe",
   "date": "2026-12-14"
  },
  "/tools/nba-scores-stats/": {
-  "hash": "a488f1f9ec8da6a9",
+  "hash": "80c37e230f74186c",
   "date": "2026-12-14"
  },
  "/tools/nfl-scores-stats/": {
-  "hash": "58098810d59fce78",
+  "hash": "33e3f62d67e54232",
   "date": "2026-12-14"
  },
  "/tools/npi-providers/": {
-  "hash": "cba0dcb437b91168",
+  "hash": "bbf9e022bde61b79",
   "date": "2026-12-14"
  },
  "/tools/nuernbergmesse-exhibitor-scraper/": {
-  "hash": "381775c4a54d9bc8",
+  "hash": "26c5fb55dcf61d90",
   "date": "2026-12-14"
  },
  "/tools/patreon-scraper/": {
-  "hash": "a1309aed017d44f4",
+  "hash": "966ca669ca9fcaba",
   "date": "2026-12-14"
  },
  "/tools/personio-jobs-scraper/": {
-  "hash": "72332356e1d0f92c",
+  "hash": "1a0c45a0d15537c5",
   "date": "2026-12-14"
  },
  "/tools/pinterest-ad-library-scraper/": {
-  "hash": "05da14e796815ae6",
+  "hash": "e497073482193cc0",
   "date": "2026-12-14"
  },
  "/tools/pinterest-scraper/": {
-  "hash": "d0fe4decaa6a6403",
+  "hash": "2f8f0f43265132a4",
   "date": "2026-12-14"
  },
  "/tools/podcasts/": {
-  "hash": "7e74e92262ac0e97",
+  "hash": "1da5b660d73c0df7",
   "date": "2026-12-14"
  },
  "/tools/polymarket-markets/": {
-  "hash": "3513338e68c03590",
+  "hash": "c30a70e04fcd2d1f",
   "date": "2026-12-14"
  },
  "/tools/pracuj-jobs-scraper/": {
-  "hash": "46465409ea28b84a",
+  "hash": "0c11b9704aeb90fe",
   "date": "2026-12-14"
  },
  "/tools/prediction-markets/": {
-  "hash": "46523bba1f6b7729",
+  "hash": "e7bbf65de3d8b6e8",
   "date": "2026-12-14"
  },
  "/tools/property-listings/": {
-  "hash": "eaa3539c29adfb98",
+  "hash": "0eb3db17b8587988",
   "date": "2026-12-14"
  },
  "/tools/propertyfinder-scraper/": {
-  "hash": "5eecc5b19c379475",
+  "hash": "bd5434dae04d7abb",
   "date": "2026-12-14"
  },
  "/tools/pubmed-scraper/": {
-  "hash": "8da74674dec0106c",
+  "hash": "9973ccf77ebb090c",
   "date": "2026-12-14"
  },
  "/tools/quora-scraper/": {
-  "hash": "94c7823b7a007224",
+  "hash": "0fc190f753f22ef8",
   "date": "2026-12-14"
  },
  "/tools/rag-web-search/": {
-  "hash": "9fe2350b6b29c0d0",
+  "hash": "479cfa1138ea6ca5",
   "date": "2026-12-14"
  },
  "/tools/realtor-scraper/": {
-  "hash": "834dfaf88ba214d9",
+  "hash": "eac8d8c4b60b9de7",
   "date": "2026-12-14"
  },
  "/tools/recalls-radar/": {
-  "hash": "12a1a4f07b12294f",
+  "hash": "a2cef6ba0f7fa4fd",
   "date": "2026-12-14"
  },
  "/tools/recruitee-jobs-scraper/": {
-  "hash": "8540f91acec71a05",
+  "hash": "7baf358cca064eb5",
   "date": "2026-12-14"
  },
  "/tools/reed-jobs-scraper/": {
-  "hash": "db74c31df0bbda11",
+  "hash": "67a320380279a7de",
   "date": "2026-12-14"
  },
  "/tools/remote-jobs-scraper/": {
-  "hash": "0c283ee04abe9ed5",
+  "hash": "0f0c646b15979569",
   "date": "2026-12-14"
  },
  "/tools/research-radar/": {
-  "hash": "620c597ea8ef4d83",
+  "hash": "af450514ad70b92e",
   "date": "2026-12-14"
  },
  "/tools/restaurant-inspections-scraper/": {
-  "hash": "f42426e5a779cc82",
+  "hash": "a5b6746f0ba9e147",
   "date": "2026-12-14"
  },
  "/tools/reviews/": {
-  "hash": "e5231399f16f7c36",
+  "hash": "c765836398e7efcf",
   "date": "2026-12-14"
  },
  "/tools/rightmove-scraper/": {
-  "hash": "bc5fbab422107197",
+  "hash": "832c1ea8ee38b537",
   "date": "2026-12-14"
  },
  "/tools/rx-exhibitor-scraper/": {
-  "hash": "1d09b87d8b72bedc",
+  "hash": "118083b1e8923f33",
   "date": "2026-12-14"
  },
  "/tools/saas-pricing-changelog/": {
-  "hash": "b6f1f547f4b952e8",
+  "hash": "d5b7dc3c17cbf9a0",
   "date": "2026-12-14"
  },
  "/tools/salary-data-jobs-scraper/": {
-  "hash": "0f03bae46ad7b285",
+  "hash": "7d8c5effcd35588f",
   "date": "2026-12-14"
  },
  "/tools/sanctions-screener/": {
-  "hash": "321e4e6a05bc5cc3",
+  "hash": "4673105ad8d88ef5",
   "date": "2026-12-14"
  },
  "/tools/scholarly-papers-search/": {
-  "hash": "21d63a964b6c47cb",
+  "hash": "450027de3cc4f4e9",
   "date": "2026-12-14"
  },
  "/tools/sec-filings/": {
-  "hash": "29b83c5b5c91de33",
+  "hash": "0552c3267491da3c",
   "date": "2026-12-14"
  },
  "/tools/shopify-products/": {
-  "hash": "e0fff2ef2654a34c",
+  "hash": "aaf59c492ddb53d0",
   "date": "2026-12-14"
  },
  "/tools/shopify-store-analyzer/": {
-  "hash": "7ce6fc8e850c687a",
+  "hash": "a75cf5ae7b214307",
   "date": "2026-12-14"
  },
  "/tools/short-interest/": {
-  "hash": "c0e5e77dea452411",
+  "hash": "f53ee6e7b2df65be",
   "date": "2026-12-14"
  },
  "/tools/smart-money/": {
-  "hash": "e0d6ff869d0f860f",
+  "hash": "d23ef99b5f504c70",
   "date": "2026-12-14"
  },
  "/tools/smartrecruiters-jobs-scraper/": {
-  "hash": "ec1995dfb38f654d",
+  "hash": "2f46f29dfbc1d2bb",
   "date": "2026-12-14"
  },
  "/tools/soundcloud-scraper/": {
-  "hash": "85daf26be735089f",
+  "hash": "6c071a9df48a6f21",
   "date": "2026-12-14"
  },
  "/tools/sponsor-intelligence/": {
-  "hash": "2ac1d223874ff228",
+  "hash": "731011124a1fea43",
   "date": "2026-12-14"
  },
  "/tools/sports-betting-odds/": {
-  "hash": "0a2fade63d896b01",
+  "hash": "3fb0bbbc9159b10d",
   "date": "2026-12-14"
  },
  "/tools/sports-data/": {
-  "hash": "c939eb996761efb9",
+  "hash": "499ab51e7a4b5b4b",
   "date": "2026-12-14"
  },
  "/tools/sports/": {
-  "hash": "81a544ac6017712a",
+  "hash": "cae86d0babe36a03",
   "date": "2026-12-14"
  },
  "/tools/spotify-scraper/": {
-  "hash": "6084f4add4352bce",
+  "hash": "289dcd965aa7147d",
   "date": "2026-12-14"
  },
  "/tools/startup-funding/": {
-  "hash": "173d0eb878e2362c",
+  "hash": "f16bea92ee68b00c",
   "date": "2026-12-14"
  },
  "/tools/startup-jobs-scraper/": {
-  "hash": "e267a79fee5c15eb",
+  "hash": "df30b93ee7a68fde",
   "date": "2026-12-14"
  },
  "/tools/stock-analyzer/": {
-  "hash": "75339861a81f06b2",
+  "hash": "e8065fa2a331363a",
   "date": "2026-12-14"
  },
  "/tools/substack-scraper/": {
-  "hash": "cae5608e9454bd3d",
+  "hash": "8c3da5eb524a8643",
   "date": "2026-12-14"
  },
  "/tools/swapcard-exhibitor-scraper/": {
-  "hash": "6cf77d7fc492c5ca",
+  "hash": "486338b7c8016081",
   "date": "2026-12-14"
  },
  "/tools/tabelog-scraper/": {
-  "hash": "2bf95c5ee435efda",
+  "hash": "57c928b841d8ab50",
   "date": "2026-12-14"
  },
  "/tools/teamtailor-jobs-scraper/": {
-  "hash": "6a98769b26a3cba9",
+  "hash": "23a1bf14e76f8c4a",
   "date": "2026-12-14"
  },
  "/tools/telegram-scraper/": {
-  "hash": "a51b87fbb814c5d8",
+  "hash": "324476ef262dc55b",
   "date": "2026-12-14"
  },
  "/tools/tenders-radar/": {
-  "hash": "f3a9fee8f04705f6",
+  "hash": "e2a99d3e1ad48c78",
   "date": "2026-12-14"
  },
  "/tools/tennis-scores-rankings/": {
-  "hash": "421620cf0a2b0088",
+  "hash": "e5545efdaca07005",
   "date": "2026-12-14"
  },
  "/tools/threads-scraper/": {
-  "hash": "dbbf08e0101214f8",
+  "hash": "f30b7b64cf481bab",
   "date": "2026-12-14"
  },
  "/tools/tiktok-ad-library-scraper/": {
-  "hash": "a203f32d0d9b6e95",
+  "hash": "58e47ae547291249",
   "date": "2026-12-14"
  },
  "/tools/tiktok-scraper/": {
-  "hash": "aa33e0c5285fdf38",
+  "hash": "74077ef62e1bc7c0",
   "date": "2026-12-14"
  },
  "/tools/transit-timetables/": {
-  "hash": "cbe94d1f36ca33e2",
+  "hash": "09d8a59b759c6565",
   "date": "2026-12-14"
  },
  "/tools/travel/": {
-  "hash": "d0653b9039fc7785",
+  "hash": "475a7690f9c3851a",
   "date": "2026-12-14"
  },
  "/tools/trust-center-monitor/": {
-  "hash": "b9eaaf8f72331e71",
+  "hash": "43133afca0441a48",
   "date": "2026-12-14"
  },
  "/tools/trustpilot-reviews/": {
-  "hash": "06f88adb3188ac80",
+  "hash": "0b52829d39f9a393",
   "date": "2026-12-14"
  },
  "/tools/twitch-scraper/": {
-  "hash": "f0c24805deb7ffaf",
+  "hash": "bef856c131745a6c",
   "date": "2026-12-14"
  },
  "/tools/twitter-profile-scraper/": {
-  "hash": "7afa90fbed8a6bea",
+  "hash": "43baa68c38f2fbdc",
   "date": "2026-12-14"
  },
  "/tools/us-import-records/": {
-  "hash": "0448fdb9e028ed17",
+  "hash": "32180da41f585847",
   "date": "2026-12-14"
  },
  "/tools/utilities/": {
-  "hash": "078c4b7cae32cf9d",
+  "hash": "6cc14b181929783a",
   "date": "2026-12-14"
  },
  "/tools/vimeo-scraper/": {
-  "hash": "fe656a7c199e5753",
+  "hash": "f642604d291e435a",
   "date": "2026-12-14"
  },
  "/tools/vinted-scraper/": {
-  "hash": "98de27689d0c986d",
+  "hash": "a21dad266c0be82c",
   "date": "2026-12-14"
  },
  "/tools/walmart-products/": {
-  "hash": "70f5c8c63a8d9120",
+  "hash": "15e5438a35bda34b",
   "date": "2026-12-14"
  },
  "/tools/website-markdown/": {
-  "hash": "1a7c46b414813f7f",
+  "hash": "742a8861849665be",
   "date": "2026-12-14"
  },
  "/tools/wellfound-jobs-scraper/": {
-  "hash": "303f48b19165a298",
+  "hash": "7987b9b00cb043a4",
   "date": "2026-12-14"
  },
  "/tools/workday-jobs-scraper/": {
-  "hash": "8fd978a555e6539c",
+  "hash": "59cbe85d45c2911d",
   "date": "2026-12-14"
  },
  "/tools/x-trends-scraper/": {
-  "hash": "87266556181bc811",
+  "hash": "21428d6423b2169c",
   "date": "2026-12-14"
  },
  "/tools/youtube-comments/": {
-  "hash": "315c2bfd8c6ba915",
+  "hash": "3f81cd3d1c1d9f01",
   "date": "2026-12-14"
  },
  "/tools/youtube-scraper/": {
-  "hash": "c08eb1761b9eb9c6",
+  "hash": "ea7d1d643b97b2b9",
   "date": "2026-12-14"
  },
  "/tools/youtube-transcripts/": {
-  "hash": "5b9c1bf11f9cd0e5",
+  "hash": "1a278135a1dc85ab",
   "date": "2026-12-14"
  },
  "/tools/zillow-scraper/": {
-  "hash": "573b61540e30cc79",
+  "hash": "9e905689364c096e",
   "date": "2026-12-14"
  }
 }

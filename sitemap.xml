@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://tacps126.github.io/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://tacps126.github.io/coverage/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://tacps126.github.io/mcp.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://tacps126.github.io/about.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://tacps126.github.io/pricing.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -141,6 +142,8 @@
   <url><loc>https://tacps126.github.io/tools/clinical-trials-scraper/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/clinical-trials-scraper.jpg?v=dc6748007d</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/fda-device-clearances/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/fda-device-clearances.jpg?v=814fe30237</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/npi-providers/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/npi-providers.jpg?v=f5ed82861e</image:loc></image:image></url>
+  <url><loc>https://tacps126.github.io/tools/drug-prices/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/drug-prices.jpg?v=2135f76e16</image:loc></image:image></url>
+  <url><loc>https://tacps126.github.io/tools/medical-procedure-costs/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/medical-procedure-costs.jpg?v=f2ee751005</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/shopify-products/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/shopify-products.jpg?v=ab6039b524</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/walmart-products/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/walmart-products.jpg?v=b0330db7b1</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/home-depot-products/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/home-depot-products.jpg?v=7ed17dcc3f</image:loc></image:image></url>
@@ -176,6 +179,9 @@
   <url><loc>https://tacps126.github.io/tools/tennis-scores-rankings/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/tennis-scores-rankings.jpg?v=ea13afc4d1</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/sports-betting-odds/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/sports-betting-odds.jpg?v=dbd226d42c</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/lottery-results/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/lottery-results.jpg?v=da25594ffa</image:loc></image:image></url>
+  <url><loc>https://tacps126.github.io/tools/energy-plans/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/energy-plans.jpg?v=2b6d539c28</image:loc></image:image></url>
+  <url><loc>https://tacps126.github.io/tools/grid-capacity-finder/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/grid-capacity-finder.jpg?v=183ed17cd8</image:loc></image:image></url>
+  <url><loc>https://tacps126.github.io/tools/lead-pipes-tap-water/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/lead-pipes-tap-water.jpg?v=d46994fc74</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/broadband-isp-comparator/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/broadband-isp-comparator.jpg?v=3bee01272e</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/india-telecom-tariffs/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/india-telecom-tariffs.jpg?v=e1684dd079</image:loc></image:image></url>
   <url><loc>https://tacps126.github.io/tools/google-hotels/</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://tacps126.github.io/og/google-hotels.jpg?v=6b1fcffafa</image:loc></image:image></url>

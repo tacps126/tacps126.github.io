@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid Interconnection Queue Scraper: Capacity Finder</title>
+<meta name="description" content="Interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one table: MW, county, substation, status, years waiting, plus crowding per.">
+<meta name="keywords" content="interconnection queue, grid capacity, solar siting, substation capacity, ERCOT queue, MISO queue, CAISO queue, Energy, telecom and utilities">
+<link rel="canonical" href="https://tacps126.github.io/tools/grid-capacity-finder/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tacps126">
+<meta property="og:title" content="Grid Interconnection Queue Scraper: Capacity Finder | tacps126">
+<meta property="og:description" content="Interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one table: MW, county, substation, status, years waiting, plus crowding per substation.">
+<meta property="og:url" content="https://tacps126.github.io/tools/grid-capacity-finder/">
+<meta property="og:image" content="https://tacps126.github.io/og/grid-capacity-finder.jpg?v=183ed17cd8">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="Grid Interconnection Queues &amp; Capacity Finder: US grid interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one shape: every solar, wind, storage,...">
+<meta property="og:updated_time" content="2026-12-14">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grid Interconnection Queue Scraper: Capacity Finder | tacps126">
+<meta name="twitter:description" content="Interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one table: MW, county, substation, status, years waiting, plus crowding per substation.">
+<meta name="twitter:image" content="https://tacps126.github.io/og/grid-capacity-finder.jpg?v=183ed17cd8">
+<link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
+<link rel="stylesheet" href="/style.css?v=850f459674">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Grid Interconnection Queues & Capacity Finder","alternateName":"grid-capacity-finder","applicationCategory":"DeveloperApplication","applicationSubCategory":"Energy, telecom and utilities","operatingSystem":"Web, API (Apify)","keywords":"interconnection queue, grid capacity, solar siting, substation capacity, ERCOT queue, MISO queue, CAISO queue","url":"https://tacps126.github.io/tools/grid-capacity-finder/","sameAs":"https://apify.com/tacps126/grid-capacity-finder","installUrl":"https://apify.com/tacps126/grid-capacity-finder","image":"","screenshot":"https://tacps126.github.io/og/grid-capacity-finder.jpg?v=183ed17cd8","description":"US grid interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one shape: every solar, wind, storage, gas and large-load request with size, county, substation and status, plus crowding per substation and county to find connection points with little waiting.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-14","offers":{"@type":"Offer","price":"0.001","priceCurrency":"USD","url":"https://apify.com/tacps126/grid-capacity-finder","description":"$1 per 1,000, pay per queue request"},"featureList":["operator, queueId, projectName, developer: NYISO, 0580, ...","status, statusDetail, studyStage, agreementStatus: active, withdrawn, in-service, suspended plus the operator's own words","requestType, resourceType, fuel, endUse: generation, solar; load, data center","capacityMw, winterMw, storageMwh, serviceType: 145, 560","state, county, utility, zone: CO, Weld","poi, poiKv: the substation or line where it connects, and its voltage","queueDate, proposedOnlineDate, withdrawnDate, inServiceDate, yearsInQueue: ISO dates","sourceUpdated: when the operator last updated its queue"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Energy, telecom and utilities","item":"https://tacps126.github.io/tools/utilities/"},{"@type":"ListItem","position":4,"name":"Grid Interconnection Queues & Capacity Finder","item":"https://tacps126.github.io/tools/grid-capacity-finder/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How fresh is it?","acceptedAnswer":{"@type":"Answer","text":"Each run reads the operators' published queues live; sourceUpdated says when each operator last updated."}},{"@type":"Question","name":"Why do the counts differ from an operator's own totals?","acceptedAnswer":{"@type":"Answer","text":"Requests are de-duplicated and statuses mapped to four plain ones; filters apply before counting."}},{"@type":"Question","name":"Is it legal?","acceptedAnswer":{"@type":"Answer","text":"The Actor reads queue reports the grid operators publish for the public. You're responsible for how you use the data under the laws that apply to you."}},{"@type":"Question","name":"Does the Actor record anything about my run?","acceptedAnswer":{"@type":"Answer","text":"Only anonymous run statistics: run time, memory used and result counts. Never your input, your results or your account details."}},{"@type":"Question","name":"How much does Grid Interconnection Queues & Capacity Finder cost?","acceptedAnswer":{"@type":"Answer","text":"$1 per 1,000, charged only for queue requests returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does Grid Interconnection Queues & Capacity Finder return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including operator, queueId, projectName, developer, status, statusDetail, studyStage, agreementStatus, requestType, resourceType, fuel, endUse, capacityMw, winterMw, storageMwh, serviceType, state, county, utility, zone, poi, poiKv, queueDate, proposedOnlineDate, withdrawnDate, inServiceDate, yearsInQueue, sourceUpdated. Download as JSON, CSV, Excel or XML."}},{"@type":"Question","name":"Can an AI agent use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. The webdata-tools-mcp server exposes it to Claude, Cursor and other MCP clients as find_grid_capacity."}},{"@type":"Question","name":"Can it run on a schedule and return only new results?","acceptedAnswer":{"@type":"Answer","text":"Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary</span></a>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 168 tools</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="/tools/" aria-current="page">Tools</a>
+      <a href="/coverage/">Coverage</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/integrations.html">Integrations</a>
+      <a href="/mcp.html">AI agents</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/tools/">Tools</a><span>/</span><a href="/tools/utilities/">Energy, telecom and utilities</a></nav>
+    <div class="th">
+      
+      <div>
+        <h1>Grid Interconnection Queues &amp; Capacity Finder</h1>
+        <p class="lead">US grid interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one shape: every solar, wind, storage, gas and large-load request with size, county, substation and status, plus crowding per substation and county to find connection points with little waiting.</p>
+      </div>
+    </div>
+    <div class="facts"><span class="pchip"><b>$1 per 1,000</b> queue request</span><span class="xchip" title="One substation or county with its crowding and history.">+ Substation or county row <b>$2 per 1,000</b></span><span class="fact">updated 2026-12-14</span></div>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apify.com/tacps126/grid-capacity-finder" rel="noopener">Run it on Apify</a>
+      <a class="btn" href="#try">Build the input</a>
+      <a class="btn ghost" href="#output">See the output</a>
+      
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<section id="try" data-label="Try it">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Try it</span><h2>Build the input, get the call</h2><p>Change any field; the code on the right follows. Copy it, or run the same input on Apify.</p></div>
+    <div class="tool-grid">
+      <form class="tform" id="tform" data-actor="grid-capacity-finder" data-unit="0.001" data-what="queue request" data-max="maxResults" data-start="{&quot;operators&quot;:[&quot;SPP&quot;],&quot;states&quot;:[&quot;KS&quot;],&quot;statuses&quot;:[&quot;active&quot;]}" autocomplete="off">
+<div class="f" data-k="operators" data-kind="multi"><label for="f-operators"><span class="fl">Grid operators</span></label><div class="opts" role="group" aria-label="Grid operators"><label class="opt"><input type="checkbox" value="MISO"><span>MISO (Midwest, South)</span></label><label class="opt"><input type="checkbox" value="CAISO"><span>CAISO (California)</span></label><label class="opt"><input type="checkbox" value="NYISO"><span>NYISO (New York)</span></label><label class="opt"><input type="checkbox" value="SPP" checked><span>SPP (Central plains)</span></label><label class="opt"><input type="checkbox" value="ERCOT"><span>ERCOT (Texas)</span></label><label class="opt"><input type="checkbox" value="ISO-NE"><span>ISO-NE (New England, new cluster requests)</span></label></div><p class="fh">Grid operators whose interconnection queues to read. Empty reads all six.</p></div>
+<div class="f" data-k="states" data-kind="multi"><label for="f-states"><span class="fl">States</span></label><select id="f-states" multiple size="7"><option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">District of Columbia</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS" selected>Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option></select><p class="fh">Keep only requests in these states. Empty keeps every state.</p></div>
+<div class="f" data-k="counties" data-kind="list"><label for="f-counties"><span class="fl">Counties</span></label><textarea id="f-counties" rows="2" placeholder="One per line"></textarea><p class="fh">Keep only these counties, for example &quot;Kern&quot; or &quot;Kern, CA&quot;. Empty keeps every county.</p></div>
+<div class="f" data-k="substationSearch" data-kind="str"><label for="f-substationSearch"><span class="fl">Substation or line name</span></label><input id="f-substationSearch" type="text" value="" placeholder=""><p class="fh">Keep only requests whose connection point contains these words, for example &quot;Spearville&quot; or &quot;345&quot;.</p></div>
+<details class="more"><summary>What</summary><div class="f" data-k="resourceTypes" data-kind="multi"><label for="f-resourceTypes"><span class="fl">Resource types</span></label><div class="opts" role="group" aria-label="Resource types"><label class="opt"><input type="checkbox" value="solar"><span>Solar</span></label><label class="opt"><input type="checkbox" value="wind"><span>Wind</span></label><label class="opt"><input type="checkbox" value="offshore wind"><span>Offshore wind</span></label><label class="opt"><input type="checkbox" value="storage"><span>Battery storage</span></label><label class="opt"><input type="checkbox" value="solar + storage"><span>Solar + storage</span></label><label class="opt"><input type="checkbox" value="wind + storage"><span>Wind + storage</span></label><label class="opt"><input type="checkbox" value="hybrid"><span>Other hybrid</span></label><label class="opt"><input type="checkbox" value="gas"><span>Gas</span></label><label class="opt"><input type="checkbox" value="nuclear"><span>Nuclear</span></label><label class="opt"><input type="checkbox" value="hydro"><span>Hydro</span></label><label class="opt"><input type="checkbox" value="geothermal"><span>Geothermal</span></label><label class="opt"><input type="checkbox" value="coal"><span>Coal</span></label><label class="opt"><input type="checkbox" value="oil"><span>Oil</span></label><label class="opt"><input type="checkbox" value="biomass"><span>Biomass</span></label><label class="opt"><input type="checkbox" value="other"><span>Other</span></label><label class="opt"><input type="checkbox" value="not stated"><span>Not stated by the operator</span></label><label class="opt"><input type="checkbox" value="load"><span>Large load (data centers, plants)</span></label><label class="opt"><input type="checkbox" value="transmission"><span>Transmission</span></label></div><p class="fh">Keep only these kinds of request. Empty keeps all.</p></div>
+<div class="f" data-k="statuses" data-kind="multi" data-def="[&quot;active&quot;]"><label for="f-statuses"><span class="fl">Status</span></label><div class="opts" role="group" aria-label="Status"><label class="opt"><input type="checkbox" value="active" checked><span>Active (waiting in the queue)</span></label><label class="opt"><input type="checkbox" value="withdrawn"><span>Withdrawn</span></label><label class="opt"><input type="checkbox" value="in-service"><span>In service (built)</span></label><label class="opt"><input type="checkbox" value="suspended"><span>Suspended</span></label></div><p class="fh">Which project rows to return. Substation and county rows always count every status, so you see what was built and given up.</p></div>
+<div class="f" data-k="minCapacityMw" data-kind="int"><label for="f-minCapacityMw"><span class="fl">Min size (MW)</span></label><input id="f-minCapacityMw" type="number" inputmode="numeric" min="0" max="100000" value="" placeholder=""><p class="fh">Smallest request to keep, in megawatts.</p></div>
+<div class="f" data-k="maxCapacityMw" data-kind="int"><label for="f-maxCapacityMw"><span class="fl">Max size (MW)</span></label><input id="f-maxCapacityMw" type="number" inputmode="numeric" min="0" max="100000" value="" placeholder=""><p class="fh">Largest request to keep, in megawatts.</p></div>
+<div class="f" data-k="requestedAfter" data-kind="str"><label for="f-requestedAfter"><span class="fl">Requested on or after</span></label><input id="f-requestedAfter" type="text" value="" placeholder="YYYY-MM-DD"><p class="fh">Keep only requests made on or after this date.</p></div></details>
+<details class="more"><summary>Output</summary><div class="f f-bool" data-k="includeProjects" data-kind="bool" data-def="true"><label class="sw" for="f-includeProjects"><input type="checkbox" id="f-includeProjects" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">Project rows</span></label><p class="fh">One row per interconnection request.</p></div>
+<div class="f f-bool" data-k="includeSubstations" data-kind="bool" data-def="true"><label class="sw" for="f-includeSubstations"><input type="checkbox" id="f-includeSubstations" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">Substation rows</span></label><p class="fh">One row per connection point (substation or line): megawatts waiting by type, built, withdrawn, share that reached service, crowding.</p></div>
+<div class="f f-bool" data-k="includeCounties" data-kind="bool" data-def="true"><label class="sw" for="f-includeCounties"><input type="checkbox" id="f-includeCounties" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">County rows</span></label><p class="fh">The same figures per county, with large-load (data center) demand.</p></div>
+<div class="f f-bool" data-k="report" data-kind="bool" data-def="true"><label class="sw" for="f-report"><input type="checkbox" id="f-report" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">Visual report (free)</span></label><p class="fh">A page built from this run: proven connection points with little waiting (where to look first), the most crowded points, what waits by type and state, counties and large-load requests. Link in the Output tab.</p></div></details>
+<details class="more"><summary>Monitoring &amp; Limits</summary><div class="f f-bool" data-k="onlyNew" data-kind="bool" data-def="false"><label class="sw" for="f-onlyNew"><input type="checkbox" id="f-onlyNew"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Only new or changed requests</span></label><p class="fh">Return only requests not seen in earlier runs of the same monitor (a status or size change counts as new), with the substations and counties they touch. Schedule it to watch a region.</p></div>
+<div class="f" data-k="maxResults" data-kind="int" data-def="1000"><label for="f-maxResults"><span class="fl">Max results</span></label><input id="f-maxResults" type="number" inputmode="numeric" min="1" max="100000" value="1000" placeholder="1000"><p class="fh">Maximum rows to return (projects, substations and counties together). All six operators hold about 6,000 active requests.</p></div></details>
+        <div class="tf-actions"><button class="btn small" type="button" id="tf-reset">Back to the example</button><button class="btn small ghost" type="button" id="tf-share">Copy link to this input</button></div>
+      </form>
+      <aside class="tcode">
+        <div class="tabs" role="tablist" data-tabs><button class="tab" role="tab" type="button" data-lang="curl" aria-selected="true">curl</button><button class="tab" role="tab" type="button" data-lang="python" aria-selected="false">Python</button><button class="tab" role="tab" type="button" data-lang="js" aria-selected="false">JavaScript</button><button class="tab" role="tab" type="button" data-lang="mcp" aria-selected="false">AI agent</button></div>
+        <div class="panel"><div class="code">
+  <div class="code-top"><span>terminal</span><button class="copy" type="button">Copy</button></div>
+  <pre>curl -X POST \
+  &quot;https://api.apify.com/v2/acts/tacps126~grid-capacity-finder/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;operators&quot;:[&quot;SPP&quot;],&quot;states&quot;:[&quot;KS&quot;],&quot;statuses&quot;:[&quot;active&quot;]}'</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>Python · pip install apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;tacps126/grid-capacity-finder&quot;).call(run_input={
+    &quot;operators&quot;: [&quot;SPP&quot;],
+    &quot;states&quot;: [&quot;KS&quot;],
+    &quot;statuses&quot;: [&quot;active&quot;],
+})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>JavaScript · npm i apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+const run = await client.actor('tacps126/grid-capacity-finder').call({
+  &quot;operators&quot;: [
+    &quot;SPP&quot;
+  ],
+  &quot;states&quot;: [
+    &quot;KS&quot;
+  ],
+  &quot;statuses&quot;: [
+    &quot;active&quot;
+  ]
+});
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>MCP</span><button class="copy" type="button">Copy</button></div>
+  <pre># webdata-tools-mcp (Claude, Cursor, any MCP client)
+claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata-tools-mcp
+
+# then ask your agent; it calls: find_grid_capacity</pre>
+</div></div>
+        <p class="cost" id="tf-cost">Up to 1,000 queue requests: at most $1, on Apify's free plan.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="output" data-label="Output">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Output</span><h2>What you get back</h2><p>The fields every row has.</p></div>
+    <div class="out-grid one">
+      
+      <div class="table-wrap fields"><table><thead><tr><th>Field</th><th>What it holds</th></tr></thead><tbody><tr><td><code>operator</code>, <code>queueId</code>, <code>projectName</code>, <code>developer</code></td><td><code>NYISO</code>, <code>0580</code>, <code>...</code></td></tr><tr><td><code>status</code>, <code>statusDetail</code>, <code>studyStage</code>, <code>agreementStatus</code></td><td><code>active</code>, <code>withdrawn</code>, <code>in-service</code>, <code>suspended</code> plus the operator's own words</td></tr><tr><td><code>requestType</code>, <code>resourceType</code>, <code>fuel</code>, <code>endUse</code></td><td><code>generation</code>, <code>solar</code>; <code>load</code>, <code>data center</code></td></tr><tr><td><code>capacityMw</code>, <code>winterMw</code>, <code>storageMwh</code>, <code>serviceType</code></td><td><code>145</code>, <code>560</code></td></tr><tr><td><code>state</code>, <code>county</code>, <code>utility</code>, <code>zone</code></td><td><code>CO</code>, <code>Weld</code></td></tr><tr><td><code>poi</code>, <code>poiKv</code></td><td>the substation or line where it connects, and its voltage</td></tr><tr><td><code>queueDate</code>, <code>proposedOnlineDate</code>, <code>withdrawnDate</code>, <code>inServiceDate</code>, <code>yearsInQueue</code></td><td>ISO dates</td></tr><tr><td><code>sourceUpdated</code></td><td>when the operator last updated its queue</td></tr></tbody></table></div>
+    </div>
+    <p class="note">Download as JSON, CSV, Excel or XML from the run, or have it sent to Google Sheets, Slack or a webhook.</p>
+  </div>
+</section>
+
+<section id="guide" data-label="Guide">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Guide</span><h2>How Grid Interconnection Queues &amp; Capacity Finder works</h2><p>Inputs, options and tips, from the tool's own documentation.</p></div>
+    <article class="post guide" id="guide-body"><p>Every request to connect a power plant, battery or large load to the US grid, from the grid operators' own interconnection queues, in <strong>one shape</strong>: project, developer, type (solar, wind, storage, hybrid, gas, data center and other large loads), size in MW, state, county, <strong>substation (point of interconnection)</strong> and voltage, status, date requested, planned online date and years waiting. On top, one row per <strong>substation</strong> and per <strong>county</strong> sums up how crowded each place is, how much has already connected there and how much was withdrawn, so you can see where the grid still has room.</p>
+<p>Operators: <strong>MISO</strong> (Midwest and South), <strong>CAISO</strong> (California), <strong>NYISO</strong> (New York), <strong>SPP</strong> (Central plains), <strong>ERCOT</strong> (Texas) and <strong>ISO-NE</strong> (New England, new cluster requests).</p>
+<p><strong>Built for</strong> solar, wind and storage developers, data center and industrial site selectors, land agents and landowners, utilities and consultants, energy investors and analysts, and journalists covering the grid.</p>
+<h3 id="g-why-this-actor">Why this Actor</h3>
+<ul><li><strong>Six queues, one table.</strong> Each operator publishes its queue in its own format and words. Here every request has the same fields and the same status and type names.</li><li><strong>Find room on the grid.</strong> Substation rows show active MW waiting, MW already in service, completion rate and a crowding level. The visual report lists proven connection points with little waiting first.</li><li><strong>Large loads too.</strong> Data center and other large-load requests where the operator lists them in its queue (NYISO today), so you can see where big demand is heading.</li><li><strong>Filters that match how you search.</strong> States, counties, substation name, resource types, status, size range and requested-after date.</li><li><strong>Watch a region.</strong> Turn on <em>Only new or changed requests</em> and schedule it: each run returns only new requests and those whose status or size changed.</li></ul>
+<h3 id="g-how-to-use-it">How to use it</h3>
+<ol><li>Pick the <strong>grid operators</strong> (empty reads all six) and, optionally, <strong>states</strong> or <strong>counties</strong> (&quot;Kern, CA&quot;).</li><li>Optional: filter by <strong>resource type</strong>, <strong>status</strong> (active by default), <strong>size</strong> and <strong>requested after</strong>.</li><li>Choose which rows you want: requests, substation rows, county rows.</li><li>Run it, then open the visual report or download the rows as JSON, CSV or Excel.</li></ol>
+<p>Example input:</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;operators&quot;: [&quot;MISO&quot;, &quot;SPP&quot;],
+  &quot;states&quot;: [&quot;KS&quot;, &quot;IA&quot;],
+  &quot;resourceTypes&quot;: [&quot;solar&quot;, &quot;storage&quot;],
+  &quot;statuses&quot;: [&quot;active&quot;],
+  &quot;minCapacityMw&quot;: 20
+}</pre></div>
+<h3 id="g-visual-report-free">Visual report (free)</h3>
+<p>Every run writes a report page, linked first in the run's Output tab: headline numbers (active requests, GW waiting, large loads, median years waiting, share that reached service), <strong>where to look first</strong> (connection points that already took projects and have little waiting), the most crowded connection points, what is waiting by type and by state, requests by year, the county table, large-load requests and the largest active requests. The report is free; turn it off with <code>report: false</code>.</p>
+<h3 id="g-good-to-know">Good to know</h3>
+<ul><li><strong>Queue MW is not spare capacity.</strong> A crowded substation has many requests waiting for the same room; one with projects in service and little waiting is a better first look. Real capacity comes from the operator's and utility's studies.</li><li><strong>Most requests never get built.</strong> Completion rate and withdrawn MW show how a place has gone before.</li><li><strong>ISO-NE</strong> lists the requests of its new cluster process; older ISO-NE requests are not included.</li><li><strong>PJM</strong> (Mid-Atlantic and Ohio Valley) is not covered.</li></ul>
+<h3 id="g-pricing">Pricing</h3>
+<p>You pay per request row and per substation or county row returned, plus a small fee per run. See the Pricing tab for current prices.</p></article>
+    <button class="btn small guide-more" type="button" hidden>Read the whole guide</button>
+  </div>
+</section>
+
+<section class="alt" id="faq" data-label="Questions">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="sec-num">Questions</span><h2>Questions about Grid Interconnection Queues &amp; Capacity Finder</h2></div>
+    <div class="faq"><details open><summary>How fresh is it?</summary><p>Each run reads the operators' published queues live; <code>sourceUpdated</code> says when each operator last updated.</p></details><details><summary>Why do the counts differ from an operator's own totals?</summary><p>Requests are de-duplicated and statuses mapped to four plain ones; filters apply before counting.</p></details><details><summary>Is it legal?</summary><p>The Actor reads queue reports the grid operators publish for the public. You're responsible for how you use the data under the laws that apply to you.</p></details><details><summary>Does the Actor record anything about my run?</summary><p>Only anonymous run statistics: run time, memory used and result counts. Never your input, your results or your account details.</p></details><details><summary>How much does Grid Interconnection Queues &amp; Capacity Finder cost?</summary><p>$1 per 1,000, charged only for queue requests returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying.</p></details><details><summary>Do I need to write code?</summary><p>No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript.</p></details><details><summary>What does Grid Interconnection Queues &amp; Capacity Finder return?</summary><p>Every row has the same fields, including operator, queueId, projectName, developer, status, statusDetail, studyStage, agreementStatus, requestType, resourceType, fuel, endUse, capacityMw, winterMw, storageMwh, serviceType, state, county, utility, zone, poi, poiKv, queueDate, proposedOnlineDate, withdrawnDate, inServiceDate, yearsInQueue, sourceUpdated. Download as JSON, CSV, Excel or XML.</p></details><details><summary>Can an AI agent use it?</summary><p>Yes. The webdata-tools-mcp server exposes it to Claude, Cursor and other MCP clients as <code>find_grid_capacity</code>.</p></details><details><summary>Can it run on a schedule and return only new results?</summary><p>Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input.</p></details></div>
+  </div>
+</section>
+<section id="pairs" data-label="Pairs well">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2></div>
+    <div class="grid">
+
+      <a class="card link" href="/tools/energy-plans/"><span class="why">Also in utilities</span><h3>US Electricity &amp; Gas Plans: Rates by ZIP Code</h3><p>Compare electricity and gas plans by ZIP code from official state shopping sites in Texas, Ohio, Pennsylvania...</p></a>
+      <a class="card link" href="/tools/lead-pipes-tap-water/"><span class="why">Also in utilities</span><h3>Lead Pipes &amp; Tap Water Checker</h3><p>Any US address to its water system and its service line as the utility lists it (lead, galvanized, not known,...</p></a>
+      <a class="card link" href="/tools/broadband-isp-comparator/"><span class="why">Also in utilities</span><h3>Global Broadband &amp; ISP Locality Comparator</h3><p>Compare US internet and broadband providers by ZIP code: download speeds, fiber/cable/5G/satellite...</p></a>
+    </div>
+  </div>
+</section>
+
+
+<section class="alt" id="uses" data-label="Use cases">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Use cases</span><h2>What people use Grid Interconnection Queues &amp; Capacity Finder for</h2></div>
+    <div class="uses-grid">
+      <ul class="uses"><li>Site solar, wind and storage where the grid is less crowded</li><li>Land and developer prospecting</li><li>Energy market research</li></ul>
+      <div>
+        <h3 class="terms-h">Also searched as</h3><p class="terms"><a class="xchip" href="/tools/?q=interconnection%20queue">interconnection queue</a> <a class="xchip" href="/tools/?q=grid%20capacity">grid capacity</a> <a class="xchip" href="/tools/?q=solar%20siting">solar siting</a> <a class="xchip" href="/tools/?q=substation%20capacity">substation capacity</a> <a class="xchip" href="/tools/?q=ERCOT%20queue">ERCOT queue</a> <a class="xchip" href="/tools/?q=MISO%20queue">MISO queue</a> <a class="xchip" href="/tools/?q=CAISO%20queue">CAISO queue</a></p>
+        <h3 class="terms-h">Categories</h3><p class="terms"><a class="xchip" href="/tools/utilities/">Energy, telecom and utilities</a> <span class="xchip">Business</span> <span class="xchip">Developer tools</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="34" height="34"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
+        <p>Web data tools that gather, clean and enrich public data: jobs, leads, research, markets and public records. Pay per result on Apify, or call them from an AI agent.</p>
+        <p><a href="mailto:tacps126@gmail.com">tacps126@gmail.com</a><br><a href="mailto:tacps126@gmail.com?subject=Custom%20data%20request">Ask for a custom dataset</a></p>
+      </div>
+      <nav aria-label="Topics"><p class="foot-h">Topics</p><ul>
+        <li><a href="/tools/jobs/">Jobs</a></li>
+        <li><a href="/tools/leads/">Leads</a></li>
+        <li><a href="/tools/reviews/">Reviews and research</a></li>
+        <li><a href="/tools/gov/">Government</a></li>
+        <li><a href="/tools/health/">Health</a></li>
+        <li><a href="/tools/commerce/">Commerce</a></li>
+        <li><a href="/tools/finance/">Finance</a></li>
+        <li><a href="/tools/sports/">Sports</a></li>
+        <li><a href="/tools/utilities/">Utilities</a></li>
+        <li><a href="/tools/travel/">Travel</a></li>
+      </ul></nav>
+      <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
+        <li><a href="/tools/">All tools</a></li>
+        <li><a href="/coverage/">Coverage map</a></li>
+        <li><a href="/#compose">Chain tools</a></li>
+        <li><a href="/leads/">Trade show exhibitor lists</a></li>
+        <li><a href="/pricing.html">Pricing</a></li>
+        <li><a href="/datasets.html">Free datasets</a></li>
+        <li><a href="/integrations.html">Integrations</a></li>
+        <li><a href="/clay.html">Use with Clay</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul></nav>
+      <nav aria-label="Developers"><p class="foot-h">Developers</p><ul>
+        <li><a href="https://apify.com/tacps126">Tools on Apify</a></li>
+        <li><a href="/mcp.html">MCP server</a></li>
+        <li><a href="https://github.com/tacps126/apify-data-recipes">Code recipes</a></li>
+        <li><a href="https://github.com/tacps126/webdata-tools-mcp">GitHub</a></li>
+        <li><a href="https://www.npmjs.com/package/webdata-tools-mcp">npm</a></li>
+        <li><a href="https://smithery.ai/servers/tacps126/webdata-tools-mcp">Smithery</a></li>
+        <li><a href="https://glama.ai/mcp/servers/tacps126/webdata-tools-mcp">Glama</a></li>
+      </ul></nav>
+    </div>
+    <div class="foot-base">
+      <p class="fine" id="data-use">The tools read publicly available pages. You are responsible for following each site's terms and the law that applies to you (GDPR, CAN-SPAM) when you use the data. Prices are per result on Apify and can change; each tool's Apify page is the source of truth.</p>
+      <p class="fine">&copy; 2026 Tapaswai Choudhary</p>
+    </div>
+  </div>
+</footer>
+<script src="/app.js?v=7dd55b6eb4" data-idx="faed059d03" defer></script>
+<script src="/tool.js?v=a64914dde6" defer></script>
+</body>
+</html>

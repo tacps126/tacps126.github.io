@@ -3,7 +3,7 @@
 > Fast, low-cost web data tools published on Apify: jobs and hiring data, leads and contacts, trade shows and events, tenders, laws and compliance, e-commerce (Amazon, Walmart, Home Depot, MercadoLibre, Coles, Alibaba/1688), stocks and smart money, research papers and technology trends, reviews, news, real estate and travel. Pay per result (about $1 per 1,000). Also an MCP server for AI agents.
 
 - [Integrations](https://tacps126.github.io/integrations.html): Clay recipes, AI agents over MCP, Hugging Face datasets, code recipes, n8n, Make, Zapier, Slack, webhooks and the REST API
-- [MCP server (webdata-tools-mcp)](https://tacps126.github.io/mcp.html): 89 tools for AI agents, MIT licensed, on npm and the official MCP Registry
+- [MCP server (webdata-tools-mcp)](https://tacps126.github.io/mcp.html): 94 tools for AI agents, MIT licensed, on npm and the official MCP Registry
 - [All tools on Apify](https://apify.com/tacps126)
 - [Code recipes](https://github.com/tacps126/apify-data-recipes)
 - Contact: tacps126@gmail.com
@@ -139,6 +139,8 @@
 - [Clinical Trials Scraper: ClinicalTrials.gov Studies](https://tacps126.github.io/tools/clinical-trials-scraper/): Search ClinicalTrials.gov by condition, drug or sponsor: status, phase, conditions, interventions, sponsor, enrollment,... ($3 per 1,000 trials). Run: https://apify.com/tacps126/clinical-trials-scraper
 - [FDA 510(k) & PMA Device Clearances: Medical Device Approvals](https://tacps126.github.io/tools/fda-device-clearances/): FDA medical device 510(k) clearances and PMA approvals: applicant, contact person, address, device and generic name,.... Run: https://apify.com/tacps126/fda-device-clearances
 - [NPI Registry Scraper: US Doctors, Dentists & Clinics](https://tacps126.github.io/tools/npi-providers/): US healthcare providers from the official NPI Registry: doctors, dentists, therapists, clinics and hospitals with.... Run: https://apify.com/tacps126/npi-providers
+- [Drug Price Comparison: Pharmacies & Countries](https://tacps126.github.io/tools/drug-prices/): Compare medicine prices across online pharmacies, discount programs and official price lists in the US, India and the.... Run: https://apify.com/tacps126/drug-prices
+- [Medical Procedure Costs Abroad & Trip Planner](https://tacps126.github.io/tools/medical-procedure-costs/): Compare surgery and treatment prices across 26 countries and their top hospitals, see public wait times, and get the.... Run: https://apify.com/tacps126/medical-procedure-costs
 
 ## [E-commerce, vehicles and real estate](https://tacps126.github.io/tools/commerce/)
 - [Shopify Products Scraper](https://tacps126.github.io/tools/shopify-products/): Scrape products from any Shopify store: prices, sale prices, discounts, stock, variants, SKUs, images. Filter by sale,... (From $0.40 per 1,000 products). Run: https://apify.com/tacps126/shopify-products
@@ -182,6 +184,9 @@
 - [Lottery Results: Powerball, Mega Millions & State Lotto](https://tacps126.github.io/tools/lottery-results/): Powerball, Mega Millions, Millionaire for Life, NY Lotto, Take 5, Pick 10, Numbers, Win 4, Quick Draw, Lotto Texas,.... Run: https://apify.com/tacps126/lottery-results
 
 ## [Energy, telecom and utilities](https://tacps126.github.io/tools/utilities/)
+- [US Electricity & Gas Plans: Rates by ZIP Code](https://tacps126.github.io/tools/energy-plans/): Compare electricity and gas plans by ZIP code from official state shopping sites in Texas, Ohio, Pennsylvania and.... Run: https://apify.com/tacps126/energy-plans
+- [Grid Interconnection Queues & Capacity Finder](https://tacps126.github.io/tools/grid-capacity-finder/): US grid interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one shape: every solar, wind, storage,.... Run: https://apify.com/tacps126/grid-capacity-finder
+- [Lead Pipes & Tap Water Checker](https://tacps126.github.io/tools/lead-pipes-tap-water/): Any US address to its water system and its service line as the utility lists it (lead, galvanized, not known, no lead),.... Run: https://apify.com/tacps126/lead-pipes-tap-water
 - [Global Broadband & ISP Locality Comparator](https://tacps126.github.io/tools/broadband-isp-comparator/): Compare US internet and broadband providers by ZIP code: download speeds, fiber/cable/5G/satellite availability, user.... Run: https://apify.com/tacps126/broadband-isp-comparator
 - [India Telecom Tariffs: Mobile & Broadband Plans](https://tacps126.github.io/tools/india-telecom-tariffs/): Every telecom tariff filed with India's regulator: Airtel, Jio, Vi, BSNL and 40+ broadband providers. Prepaid and.... Run: https://apify.com/tacps126/india-telecom-tariffs
 

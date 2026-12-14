@@ -152,8 +152,11 @@ if (PREVIEW) mkdirSync(OUT('./'), { recursive: true });
     }),
   );
 }
-if (PREVIEW) {
-  const want = ALL_CATS.flatMap(([, , names]) => names).filter((n) => !byName.has(n));
+// Private listings about to go public: shown on the site already (read from our own account through the
+// apify CLI, so a build without it, such as CI, keeps them hidden until the Store lists them).
+const SOON = ['drug-prices', 'medical-procedure-costs', 'energy-plans', 'grid-capacity-finder', 'lead-pipes-tap-water'];
+if (PREVIEW || SOON.some((n) => !byName.has(n))) {
+  const want = ALL_CATS.flatMap(([, , names]) => names).filter((n) => !byName.has(n) && (PREVIEW || SOON.includes(n)));
   const cli = (path) => {
     const out = spawnSync('apify', ['api', 'GET', path], { encoding: 'utf8' }).stdout || '';
     return out.includes('{') ? JSON.parse(out.slice(out.indexOf('{'))).data : null;
@@ -165,7 +168,7 @@ if (PREVIEW) {
     const bid = d.taggedBuilds?.latest?.buildId;
     DETAIL.set(name, { act: d, build: bid ? cli(`/v2/actor-builds/${bid}`) : null });
   }
-  console.log(`PREVIEW: ${want.length} private listings shown as public`);
+  console.log(`${PREVIEW ? 'PREVIEW' : 'soon public'}: ${want.filter((n) => byName.has(n)).length} private listings shown as public`);
 }
 const CATS = ALL_CATS.map(([k, l, names]) => [k, l, names.filter((n) => byName.has(n))]).filter(([, , names]) => names.length);
 
@@ -316,12 +319,12 @@ const small = (name, size) => ICONS[name].replace('<svg', `<svg width="${size}" 
 const header = (active) => `<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>${OWNER} <span class="handle">(tacps126)</span></span></a>
+    <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>${OWNER}</span></a>
     <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search ${used} tools</span><kbd>⌘K</kbd></button>
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">${small('menu', 20)}</button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/"${active === 'tools' ? ' aria-current="page"' : ''}>Tools</a>
-      <a href="/#coverage">Coverage</a>
+      <a href="/coverage/"${active === 'coverage' ? ' aria-current="page"' : ''}>Coverage</a>
       <a href="/pricing.html"${active === 'pricing' ? ' aria-current="page"' : ''}>Pricing</a>
       <a href="/integrations.html"${active === 'integrations' || active === 'clay' ? ' aria-current="page"' : ''}>Integrations</a>
       <a href="/mcp.html"${active === 'mcp' ? ' aria-current="page"' : ''}>AI agents</a>
@@ -345,7 +348,7 @@ ${CATS.map(([k, l]) => `        <li><a href="/tools/${k}/">${esc(CAT_SHORT[k] ||
       </ul></nav>
       <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
         <li><a href="/tools/">All tools</a></li>
-        <li><a href="/#coverage">Coverage map</a></li>
+        <li><a href="/coverage/">Coverage map</a></li>
         <li><a href="/#compose">Chain tools</a></li>
         <li><a href="/leads/">Trade show exhibitor lists</a></li>
         <li><a href="/pricing.html">Pricing</a></li>
@@ -427,8 +430,8 @@ const page = ({ path, title, description, keywords, body, active, jsonld, script
 <link rel="canonical" href="${SITE}${path}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">${path === '/' ? verifyTags : ''}
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0e1f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -2013,7 +2016,7 @@ const searchIndex = {
     };
   }),
   cats: Object.fromEntries(CATS.map(([k, l]) => [k, l])),
-  pages: [['Home', '/'], ['All tools', '/tools/'], ['Coverage map', '/#coverage'], ['Chain tools together', '/#compose'], ['Pricing and cost estimate', '/pricing.html'], ['Free datasets and samples', '/datasets.html'], ['Integrations: Clay, n8n, Make, Zapier, AI agents', '/integrations.html'], ['Use the tools in Clay', '/clay.html'], ['MCP server for AI agents', '/mcp.html'], ['Blog', '/blog/'], ['About', '/about.html'], ['Trade show exhibitor lists', '/leads/'], ['Custom data request', `mailto:${EMAIL}?subject=Custom%20data%20request`]],
+  pages: [['Home', '/'], ['All tools', '/tools/'], ['Coverage map', '/coverage/'], ['Chain tools together', '/#compose'], ['Pricing and cost estimate', '/pricing.html'], ['Free datasets and samples', '/datasets.html'], ['Integrations: Clay, n8n, Make, Zapier, AI agents', '/integrations.html'], ['Use the tools in Clay', '/clay.html'], ['MCP server for AI agents', '/mcp.html'], ['Blog', '/blog/'], ['About', '/about.html'], ['Trade show exhibitor lists', '/leads/'], ['Custom data request', `mailto:${EMAIL}?subject=Custom%20data%20request`]],
   posts: POSTS.map((p) => [p.title, `/blog/${p.id}.html`]),
   countries: Object.fromEntries(Object.entries(WORLD.names).map(([c, nm]) => [nm.toLowerCase(), c])),
   syn: Object.fromEntries(Object.entries(SYN_MORE).filter(([, n]) => byName.has(n))),
@@ -2060,8 +2063,8 @@ const EXAMPLES = ['jobs at stripe', 'tenders for solar in germany', 'trustpilot 
 const homeBody = `
 <section class="hero">
   <div class="wrap">
-    <h1>Web data for the job <span class="grad">you have in mind</span></h1>
-    <p class="lead">${used} tools that turn public pages, registers and feeds into clean rows. Say what you need; get the tool, its price and a ready call.</p>
+    <h1>Public web data, <span class="grad">ready to use</span></h1>
+    <p class="lead">${used} ready-made tools for jobs, leads, reviews, tenders, prices and public records. Type what you need: get the right tool, its cost and a call you can paste.</p>
     <div class="intent" id="intent">
       <form class="intent-box" role="search" action="/tools/" onsubmit="return false">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -2087,7 +2090,7 @@ const homeBody = `
 <section class="tight" data-label="Start here">
   <div class="wrap bento">
     <button class="tile t-search" type="button" data-pal><span class="t-kick">Search everything</span><b>Press <kbd>⌘K</kbd> or <kbd>/</kbd></b><span>Every tool, page and AI-agent tool by name or by need; Enter opens it, Shift+Enter copies its API call.</span></button>
-    <a class="tile t-map" href="#coverage"><span class="t-kick">Coverage</span><b>${covered.length} countries</b><span>Tenders, laws, registers, recalls, alerts, jobs and property, country by country.</span></a>
+    <a class="tile t-map" href="/coverage/"><span class="t-kick">Coverage</span><b>${covered.length} countries</b><span>Tenders, laws, registers, recalls, alerts, jobs and property, country by country.</span></a>
     <a class="tile t-agent" href="/mcp.html"><span class="t-kick">For AI agents</span><b>${N} MCP tools</b><code>npx -y webdata-tools-mcp</code></a>
     <a class="tile t-price" href="/pricing.html"><span class="t-kick">Pricing</span><b>${PRICE_FROM}-${usd(q(0.9))} / 1k</b><span>Pay per result; empty searches are free; cap every run.</span></a>
     <a class="tile t-chain" href="#compose"><span class="t-kick">Chain tools</span><b>Exhibitors > emails</b><span>Pass one tool's rows to the next and get the script.</span></a>
@@ -2096,7 +2099,7 @@ const homeBody = `
 
 <section class="alt" id="uses" data-label="Topics">
   <div class="wrap">
-    <div class="sec-head"><h2>Pick a topic</h2><p>The same clean fields every run, with only-new mode for daily feeds.</p></div>
+    <div class="sec-head"><h2>Browse by topic</h2><p>Every tool returns the same clean fields on every run. Only-new mode turns any of them into a daily feed.</p></div>
     <div class="grid topics">
 ${topicCards()}
     </div>
@@ -2113,25 +2116,10 @@ ${popular.map(({ a, k }) => toolCard(a, k)).join('\n')}
 </section>
 
 <section class="alt" id="coverage" data-label="Coverage">
-  <div class="wrap">
-    <div class="sec-head"><h2>Where the data comes from</h2><p>Countries shade by how many tools read their official or local sources. Hover for the tools; click or tap for a close-up with state and province lines.</p></div>
-    <div class="map-grid">
-      <div class="map-col">
-        <div class="map-box">${mapSvg}
-          <div class="map-key" aria-hidden="true"><span class="l1">1</span><span class="l2">2-5</span><span class="l3">6-14</span><span class="l4">15+</span> tools</div>
-        </div>
-        <div class="ww-box"><p class="t-kick">Worldwide: ${WORLDWIDE.length} tools that work for any country</p>
-          <p class="ww">${WORLDWIDE.slice(0, 16).map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p>
-          ${WORLDWIDE.length > 16 ? `<details class="ww-more"><summary>All ${WORLDWIDE.length} worldwide tools</summary><p class="ww">${WORLDWIDE.map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p></details>` : ''}</div>
-      </div>
-      <div class="map-panel" id="map-panel" aria-live="polite">
-        <p class="t-kick">Most covered</p>
-        <ul class="map-top">${topCountries.slice(0, 10).map((c) => `<li><button type="button" data-goto="${c}">${esc(WORLD.names[c] || c)}</button><span>${byCountry[c].length}</span></li>`).join('')}</ul>
-        <label class="t-kick" for="map-pick">Jump to a country</label>
-        <select class="map-pick" id="map-pick"><option value="">Choose from ${covered.length} countries...</option>${covered.slice().sort((a, b) => (WORLD.names[a] || a).localeCompare(WORLD.names[b] || b)).map((c) => `<option value="${c}">${esc(WORLD.names[c] || c)} (${byCountry[c].length})</option>`).join('')}</select>
-      </div>
-    </div>
-    <script type="application/json" id="cov-data">${JSON.stringify(covData).replace(/</g, '\\u003c')}</script>
+  <div class="wrap cov-teaser">
+    <div class="sec-head"><h2>Local sources in ${covered.length} countries</h2><p>Tenders, laws, registers, recalls, alerts, jobs and property, read from each country's own official and local sources, plus ${WORLDWIDE.length} tools that work anywhere.</p></div>
+    <p class="cov-top">${topCountries.slice(0, 12).map((c) => `<a href="/coverage/#c-${c}">${esc(WORLD.names[c] || c)} <b>${byCountry[c].length}</b></a>`).join('')}</p>
+    <a class="btn primary" href="/coverage/">Open the coverage map ></a>
   </div>
 </section>
 
@@ -2172,6 +2160,58 @@ ${popular.map(({ a, k }) => toolCard(a, k)).join('\n')}
     </div>
   </div>
 </section>`;
+
+// ---------------------------------------------------------------- coverage page
+// The map on its own page (it was a home section): its own URL shows where visits come from.
+mkdirSync(OUT('./coverage/'), { recursive: true });
+const countryList = covered.slice().sort((x, y) => (WORLD.names[x] || x).localeCompare(WORLD.names[y] || y));
+writeFileSync(
+  OUT('./coverage/index.html'),
+  page({
+    path: '/coverage/',
+    active: 'coverage',
+    title: `Coverage map: web data tools by country - ${OWNER}`,
+    description: `Which countries each of ${used} web data tools covers: tenders, laws, company registers, recalls, alerts, jobs and property in ${covered.length} countries, plus ${WORLDWIDE.length} tools that work anywhere.`,
+    body: `
+<section class="page-hero">
+  <div class="wrap">
+    <h1>Coverage by country</h1>
+    <p class="lead">${covered.length} countries with local sources: tenders, laws, company registers, recalls, alerts, jobs and property, read from each country's own official and local sites. ${WORLDWIDE.length} more tools work for any country.</p>
+  </div>
+</section>
+<section class="tight" id="coverage" data-label="Coverage">
+  <div class="wrap">
+    <div class="sec-head"><h2>The map</h2><p>Countries shade by how many tools read their official or local sources. Hover for the tools; click or tap for a close-up with state and province lines.</p></div>
+    <div class="map-grid">
+      <div class="map-col">
+        <div class="map-box">${mapSvg}
+          <div class="map-key" aria-hidden="true"><span class="l1">1</span><span class="l2">2-5</span><span class="l3">6-14</span><span class="l4">15+</span> tools</div>
+        </div>
+        <div class="ww-box"><p class="t-kick">Worldwide: ${WORLDWIDE.length} tools that work for any country</p>
+          <p class="ww">${WORLDWIDE.slice(0, 16).map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p>
+          ${WORLDWIDE.length > 16 ? `<details class="ww-more"><summary>All ${WORLDWIDE.length} worldwide tools</summary><p class="ww">${WORLDWIDE.map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p></details>` : ''}</div>
+      </div>
+      <div class="map-panel" id="map-panel" aria-live="polite">
+        <p class="t-kick">Most covered</p>
+        <ul class="map-top">${topCountries.slice(0, 10).map((c) => `<li><button type="button" data-goto="${c}">${esc(WORLD.names[c] || c)}</button><span>${byCountry[c].length}</span></li>`).join('')}</ul>
+        <label class="t-kick" for="map-pick">Jump to a country</label>
+        <select class="map-pick" id="map-pick"><option value="">Choose from ${covered.length} countries...</option>${covered.slice().sort((a, b) => (WORLD.names[a] || a).localeCompare(WORLD.names[b] || b)).map((c) => `<option value="${c}">${esc(WORLD.names[c] || c)} (${byCountry[c].length})</option>`).join('')}</select>
+      </div>
+    </div>
+    <script type="application/json" id="cov-data">${JSON.stringify(covData).replace(/</g, '\\u003c')}</script>
+  </div>
+</section>
+<section class="alt" data-label="Countries">
+  <div class="wrap">
+    <div class="sec-head"><h2>Every country</h2><p>The tools that read each country's sources.</p></div>
+    <div class="cov-list">
+${countryList.map((c) => `      <div class="cov-c" id="c-${c}"><h3>${esc(WORLD.names[c] || c)} <span>${byCountry[c].length}</span></h3><p>${byCountry[c].slice().sort((x, y) => runs30Of(byName.get(y)) - runs30Of(byName.get(x))).map((n) => `<a href="/tools/${n}/">${esc(shortTitle(byName.get(n).title))}</a>`).join(' · ')}</p></div>`).join('\n')}
+    </div>
+  </div>
+</section>`,
+    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Coverage by country', url: `${SITE}/coverage/` },
+  }),
+);
 
 writeFileSync(
   OUT('./index.html'),
@@ -2218,7 +2258,7 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${[
-  ...['/', '/mcp.html', '/about.html', '/pricing.html', '/datasets.html', '/clay.html', '/integrations.html', '/blog/', '/tools/'].map((p) => entry(p)),
+  ...['/', '/coverage/', '/mcp.html', '/about.html', '/pricing.html', '/datasets.html', '/clay.html', '/integrations.html', '/blog/', '/tools/'].map((p) => entry(p)),
   ...CATS.map(([k]) => entry(`/tools/${k}/`)),
   ...allTools.map(({ a }) => entry(`/tools/${a.name}/`, ogOf(a.name) !== OG ? `<image:image><image:loc>${esc(ogOf(a.name))}</image:loc></image:image>` : '')),
   ...POSTS.map((p) => entry(`/blog/${p.id}.html`)),

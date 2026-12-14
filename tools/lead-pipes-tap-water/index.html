@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead Pipe Checker by Address: Water, PFAS, Violations</title>
+<meta name="description" content="Lead service line status at any US address from the utility's own inventory, lead at the tap over time, PFAS vs EPA limits, violations, and lead lines by.">
+<meta name="keywords" content="lead pipes, lead service line, tap water quality, water safety by address, PFAS in water, EPA water violations, Energy, telecom and utilities">
+<link rel="canonical" href="https://tacps126.github.io/tools/lead-pipes-tap-water/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tacps126">
+<meta property="og:title" content="Lead Pipe Checker by Address: Water, PFAS, Violations">
+<meta property="og:description" content="Lead service line status at any US address from the utility's own inventory, lead at the tap over time, PFAS vs EPA limits, violations, and lead lines by street.">
+<meta property="og:url" content="https://tacps126.github.io/tools/lead-pipes-tap-water/">
+<meta property="og:image" content="https://tacps126.github.io/og/lead-pipes-tap-water.jpg?v=d46994fc74">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="Lead Pipes &amp; Tap Water Checker: Any US address to its water system and its service line as the utility lists it (lead, galvanized, not known, no lead),...">
+<meta property="og:updated_time" content="2026-12-14">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lead Pipe Checker by Address: Water, PFAS, Violations">
+<meta name="twitter:description" content="Lead service line status at any US address from the utility's own inventory, lead at the tap over time, PFAS vs EPA limits, violations, and lead lines by street.">
+<meta name="twitter:image" content="https://tacps126.github.io/og/lead-pipes-tap-water.jpg?v=d46994fc74">
+<link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
+<link rel="stylesheet" href="/style.css?v=850f459674">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lead Pipes & Tap Water Checker","alternateName":"lead-pipes-tap-water","applicationCategory":"DeveloperApplication","applicationSubCategory":"Energy, telecom and utilities","operatingSystem":"Web, API (Apify)","keywords":"lead pipes, lead service line, tap water quality, water safety by address, PFAS in water, EPA water violations","url":"https://tacps126.github.io/tools/lead-pipes-tap-water/","sameAs":"https://apify.com/tacps126/lead-pipes-tap-water","installUrl":"https://apify.com/tacps126/lead-pipes-tap-water","image":"","screenshot":"https://tacps126.github.io/og/lead-pipes-tap-water.jpg?v=d46994fc74","description":"Any US address to its water system and its service line as the utility lists it (lead, galvanized, not known, no lead), with lead at the tap over time, PFAS tests, violations, and a lead-lines mode that lists lines to replace street by street.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-14","offers":{"@type":"Offer","price":"0.01","priceCurrency":"USD","url":"https://apify.com/tacps126/lead-pipes-tap-water","description":"$0.01 each, pay per address checked"},"featureList":["input, matchedAddress, zip, lat, lon: 5800 TRUMBULL ST, DETROIT, MI, 48208","waterSystem, waterSystemId, population, waterSource, utilityPhone: DETROIT CITY OF, MI0001800, 633218","serviceLineStatus, serviceLineLabel, likelihood: lead, Lead; for unknowns likely lead or unlikely lead","utilitySideMaterial, customerSideMaterial, listedAs: the inventory's own words","matchType, inventoryAddress, distanceM: same address","nearestEntryStatus, nearestEntryAddress, nearestEntryDistanceM: when your address has no entry","inventoryLines, inventoryLead, inventoryGalvanizedToReplace, inventoryUnknown, inventoryNonLead: the utility's whole inventory","lead90thPercentilePpb, lead90thPeriod, leadOverActionLevel, leadOver10Ppb, lead90thMaxRecentPpb: 7.5, 2025-01-01 to 2025-12-31","copper90thPercentilePpb: in ppb","pfasCompoundsTested, pfasCompoundsFound, pfasHighestCompound, pfasHighestPpt, pfasOverEpaLimit: 30, 8, PFPeA, 18.2, [\"PFOA\",\"PFOS\"]","violationsRecent, healthViolationsRecent, openViolations, lastHealthViolation: counts over the years you chose","summary: one plain sentence per finding"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Energy, telecom and utilities","item":"https://tacps126.github.io/tools/utilities/"},{"@type":"ListItem","position":4,"name":"Lead Pipes & Tap Water Checker","item":"https://tacps126.github.io/tools/lead-pipes-tap-water/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does it cover my city?","acceptedAnswer":{"@type":"Answer","text":"Every US address gets its water system, lead results, PFAS and violations. The service line itself depends on the utility's inventory being available; large utilities such as Detroit, Denver, Dallas, San Diego, Oklahoma City and many more are covered."}},{"@type":"Question","name":"Why \"no entry at this address\"?","acceptedAnswer":{"@type":"Answer","text":"The inventory lists lines by the utility's own address or meter location, which can differ from yours (corner lots, apartments, new builds). The nearest entry is shown so you can judge."}},{"@type":"Question","name":"Is the data current?","acceptedAnswer":{"@type":"Answer","text":"Each run reads the latest utility and federal records."}},{"@type":"Question","name":"Is it legal?","acceptedAnswer":{"@type":"Answer","text":"The Actor reads records that utilities and EPA publish for the public. You're responsible for how you use the data under the laws that apply to you."}},{"@type":"Question","name":"Does the Actor record anything about my run?","acceptedAnswer":{"@type":"Answer","text":"Only anonymous run statistics: run time, memory used and result counts. Never your input, your results or your account details."}},{"@type":"Question","name":"How much does Lead Pipes & Tap Water Checker cost?","acceptedAnswer":{"@type":"Answer","text":"$0.01 each, charged only for address checkeds returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does Lead Pipes & Tap Water Checker return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including input, matchedAddress, zip, lat, lon, waterSystem, waterSystemId, population, waterSource, utilityPhone, serviceLineStatus, serviceLineLabel, likelihood, utilitySideMaterial, customerSideMaterial, listedAs, matchType, inventoryAddress, distanceM, nearestEntryStatus, nearestEntryAddress, nearestEntryDistanceM, inventoryLines, inventoryLead, inventoryGalvanizedToReplace, inventoryUnknown, inventoryNonLead, lead90thPercentilePpb, lead90thPeriod, leadOverActionLevel, leadOver10Ppb, lead90thMaxRecentPpb. Download as JSON, CSV, Excel or XML."}},{"@type":"Question","name":"Can an AI agent use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. The webdata-tools-mcp server exposes it to Claude, Cursor and other MCP clients as check_lead_pipes."}},{"@type":"Question","name":"Can it run on a schedule and return only new results?","acceptedAnswer":{"@type":"Answer","text":"Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary</span></a>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 168 tools</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="/tools/" aria-current="page">Tools</a>
+      <a href="/coverage/">Coverage</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/integrations.html">Integrations</a>
+      <a href="/mcp.html">AI agents</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/tools/">Tools</a><span>/</span><a href="/tools/utilities/">Energy, telecom and utilities</a></nav>
+    <div class="th">
+      
+      <div>
+        <h1>Lead Pipes &amp; Tap Water Checker</h1>
+        <p class="lead">Any US address to its water system and its service line as the utility lists it (lead, galvanized, not known, no lead), with lead at the tap over time, PFAS tests, violations, and a lead-lines mode that lists lines to replace street by street.</p>
+      </div>
+    </div>
+    <div class="facts"><span class="pchip"><b>$0.01 each</b> address checked</span><span class="xchip" title="One service line, water system, lead result, PFAS compound or violation row.">+ Detail row <b>$1 per 1,000</b></span><span class="fact">updated 2026-12-14</span></div>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apify.com/tacps126/lead-pipes-tap-water" rel="noopener">Run it on Apify</a>
+      <a class="btn" href="#try">Build the input</a>
+      <a class="btn ghost" href="#output">See the output</a>
+      
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<section id="try" data-label="Try it">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Try it</span><h2>Build the input, get the call</h2><p>Change any field; the code on the right follows. Copy it, or run the same input on Apify.</p></div>
+    <div class="tool-grid">
+      <form class="tform" id="tform" data-actor="lead-pipes-tap-water" data-unit="0.01" data-what="address checked" data-max="maxResults" data-start="{&quot;addresses&quot;:[&quot;5757 Trumbull St, Detroit, MI 48208&quot;]}" autocomplete="off">
+<div class="f" data-k="addresses" data-kind="list"><label for="f-addresses"><span class="fl">Addresses</span></label><textarea id="f-addresses" rows="2" placeholder="One per line">5757 Trumbull St, Detroit, MI 48208</textarea><p class="fh">US street addresses with city and state (ZIP helps). Each gets the water system that serves it, its service line as the utility lists it, the latest lead results, PFAS tests and violations.</p></div>
+<div class="f" data-k="zipCodes" data-kind="list"><label for="f-zipCodes"><span class="fl">ZIP codes</span></label><textarea id="f-zipCodes" rows="2" placeholder="One per line"></textarea><p class="fh">US ZIP codes: the water systems serving each one. With the lead-lines mode, also the lead lines listed inside the ZIP code.</p></div>
+<div class="f" data-k="waterSystemIds" data-kind="list"><label for="f-waterSystemIds"><span class="fl">Water system IDs</span></label><textarea id="f-waterSystemIds" rows="2" placeholder="One per line"></textarea><p class="fh">EPA water system IDs (9 characters, like IL0316000) for a system report without an address.</p></div>
+<div class="f" data-k="mode" data-kind="str" data-def="&quot;check&quot;"><label for="f-mode"><span class="fl">Mode</span></label><select id="f-mode"><option value="check" selected>Check each address</option><option value="lead-lines">List lead lines near each address and in each ZIP code</option></select><p class="fh">Check gives one answer per address. Lead lines lists every service line of the chosen statuses near each address (within the radius) and inside each ZIP code, street by street, for replacement contractors and plumbers.</p></div>
+<div class="f" data-k="radiusMeters" data-kind="int" data-def="300"><label for="f-radiusMeters"><span class="fl">Radius around each address (meters)</span></label><input id="f-radiusMeters" type="number" inputmode="numeric" min="25" max="3000" value="300" placeholder="300"><p class="fh">Lead-lines mode: how far around each address to list lines.</p></div>
+<div class="f" data-k="lineStatuses" data-kind="multi" data-def="[&quot;lead&quot;,&quot;galvanized-requiring-replacement&quot;]"><label for="f-lineStatuses"><span class="fl">Line statuses to list</span></label><div class="opts" role="group" aria-label="Line statuses to list"><label class="opt"><input type="checkbox" value="lead" checked><span>Lead</span></label><label class="opt"><input type="checkbox" value="galvanized-requiring-replacement" checked><span>Galvanized requiring replacement</span></label><label class="opt"><input type="checkbox" value="galvanized"><span>Galvanized (other)</span></label><label class="opt"><input type="checkbox" value="unknown"><span>Material not known yet</span></label><label class="opt"><input type="checkbox" value="non-lead"><span>No lead</span></label></div><p class="fh">Lead-lines mode: which service lines to list.</p></div>
+<details class="more"><summary>Water system detail</summary><div class="f f-bool" data-k="includeViolations" data-kind="bool" data-def="true"><label class="sw" for="f-includeViolations"><input type="checkbox" id="f-includeViolations" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">Violations</span></label><p class="fh">One row per drinking water violation in the years below, with health-based ones marked.</p></div>
+<div class="f" data-k="violationYears" data-kind="int" data-def="10"><label for="f-violationYears"><span class="fl">Violation years</span></label><input id="f-violationYears" type="number" inputmode="numeric" min="1" max="40" value="10" placeholder="10"><p class="fh">How many years of violations to count and list.</p></div>
+<div class="f f-bool" data-k="includeLeadResults" data-kind="bool" data-def="true"><label class="sw" for="f-includeLeadResults"><input type="checkbox" id="f-includeLeadResults" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">Lead and copper results</span></label><p class="fh">One row per monitoring period: the 90th percentile of lead and copper at the tap against the action levels.</p></div>
+<div class="f f-bool" data-k="includePfas" data-kind="bool" data-def="true"><label class="sw" for="f-includePfas"><input type="checkbox" id="f-includePfas" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">PFAS tests</span></label><p class="fh">PFAS compounds found in federal tests, with the highest result against the EPA limit.</p></div>
+<div class="f f-bool" data-k="report" data-kind="bool" data-def="true"><label class="sw" for="f-report"><input type="checkbox" id="f-report" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">Visual report (free)</span></label><p class="fh">A page built from this run: an answer line per address, lead at the tap over time against the action levels, PFAS against EPA limits, the inventory's mix of lines, violations and, in lead-lines mode, the streets with lines to replace. Link...</p></div></details>
+<details class="more"><summary>Monitoring &amp; Limits</summary><div class="f f-bool" data-k="onlyNew" data-kind="bool" data-def="false"><label class="sw" for="f-onlyNew"><input type="checkbox" id="f-onlyNew"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Only new or changed rows</span></label><p class="fh">Return only rows not seen in earlier runs of the same monitor: a new lead result, a new violation, a line whose status changed. Schedule it to watch addresses or a ZIP code.</p></div>
+<div class="f" data-k="maxResults" data-kind="int" data-def="500"><label for="f-maxResults"><span class="fl">Max results</span></label><input id="f-maxResults" type="number" inputmode="numeric" min="1" max="100000" value="500" placeholder="500"><p class="fh">Maximum rows to return in all (address answers come first).</p></div></details>
+        <div class="tf-actions"><button class="btn small" type="button" id="tf-reset">Back to the example</button><button class="btn small ghost" type="button" id="tf-share">Copy link to this input</button></div>
+      </form>
+      <aside class="tcode">
+        <div class="tabs" role="tablist" data-tabs><button class="tab" role="tab" type="button" data-lang="curl" aria-selected="true">curl</button><button class="tab" role="tab" type="button" data-lang="python" aria-selected="false">Python</button><button class="tab" role="tab" type="button" data-lang="js" aria-selected="false">JavaScript</button><button class="tab" role="tab" type="button" data-lang="mcp" aria-selected="false">AI agent</button></div>
+        <div class="panel"><div class="code">
+  <div class="code-top"><span>terminal</span><button class="copy" type="button">Copy</button></div>
+  <pre>curl -X POST \
+  &quot;https://api.apify.com/v2/acts/tacps126~lead-pipes-tap-water/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;addresses&quot;:[&quot;5757 Trumbull St, Detroit, MI 48208&quot;]}'</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>Python · pip install apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;tacps126/lead-pipes-tap-water&quot;).call(run_input={
+    &quot;addresses&quot;: [&quot;5757 Trumbull St, Detroit, MI 48208&quot;],
+})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>JavaScript · npm i apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+const run = await client.actor('tacps126/lead-pipes-tap-water').call({
+  &quot;addresses&quot;: [
+    &quot;5757 Trumbull St, Detroit, MI 48208&quot;
+  ]
+});
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>MCP</span><button class="copy" type="button">Copy</button></div>
+  <pre># webdata-tools-mcp (Claude, Cursor, any MCP client)
+claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata-tools-mcp
+
+# then ask your agent; it calls: check_lead_pipes</pre>
+</div></div>
+        <p class="cost" id="tf-cost">Up to 500 address checkeds: at most $5, on Apify's free plan.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="output" data-label="Output">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Output</span><h2>What you get back</h2><p>The fields every row has.</p></div>
+    <div class="out-grid one">
+      
+      <div class="table-wrap fields"><table><thead><tr><th>Field</th><th>What it holds</th></tr></thead><tbody><tr><td><code>input</code>, <code>matchedAddress</code>, <code>zip</code>, <code>lat</code>, <code>lon</code></td><td><code>5800 TRUMBULL ST, DETROIT, MI, 48208</code></td></tr><tr><td><code>waterSystem</code>, <code>waterSystemId</code>, <code>population</code>, <code>waterSource</code>, <code>utilityPhone</code></td><td><code>DETROIT CITY OF</code>, <code>MI0001800</code>, <code>633218</code></td></tr><tr><td><code>serviceLineStatus</code>, <code>serviceLineLabel</code>, <code>likelihood</code></td><td><code>lead</code>, <code>Lead</code>; for unknowns <code>likely lead</code> or <code>unlikely lead</code></td></tr><tr><td><code>utilitySideMaterial</code>, <code>customerSideMaterial</code>, <code>listedAs</code></td><td>the inventory's own words</td></tr><tr><td><code>matchType</code>, <code>inventoryAddress</code>, <code>distanceM</code></td><td><code>same address</code></td></tr><tr><td><code>nearestEntryStatus</code>, <code>nearestEntryAddress</code>, <code>nearestEntryDistanceM</code></td><td>when your address has no entry</td></tr><tr><td><code>inventoryLines</code>, <code>inventoryLead</code>, <code>inventoryGalvanizedToReplace</code>, <code>inventoryUnknown</code>, <code>inventoryNonLead</code></td><td>the utility's whole inventory</td></tr><tr><td><code>lead90thPercentilePpb</code>, <code>lead90thPeriod</code>, <code>leadOverActionLevel</code>, <code>leadOver10Ppb</code>, <code>lead90thMaxRecentPpb</code></td><td><code>7.5</code>, <code>2025-01-01 to 2025-12-31</code></td></tr><tr><td><code>copper90thPercentilePpb</code></td><td>in ppb</td></tr><tr><td><code>pfasCompoundsTested</code>, <code>pfasCompoundsFound</code>, <code>pfasHighestCompound</code>, <code>pfasHighestPpt</code>, <code>pfasOverEpaLimit</code></td><td><code>30</code>, <code>8</code>, <code>PFPeA</code>, <code>18.2</code>, <code>[&quot;PFOA&quot;,&quot;PFOS&quot;]</code></td></tr><tr><td><code>violationsRecent</code>, <code>healthViolationsRecent</code>, <code>openViolations</code>, <code>lastHealthViolation</code></td><td>counts over the years you chose</td></tr><tr><td><code>summary</code></td><td>one plain sentence per finding</td></tr></tbody></table></div>
+    </div>
+    <p class="note">Download as JSON, CSV, Excel or XML from the run, or have it sent to Google Sheets, Slack or a webhook.</p>
+  </div>
+</section>
+
+<section id="guide" data-label="Guide">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Guide</span><h2>How Lead Pipes &amp; Tap Water Checker works</h2><p>Inputs, options and tips, from the tool's own documentation.</p></div>
+    <article class="post guide" id="guide-body"><p>Enter any US address and find out what comes out of the tap there: the <strong>water system</strong> that serves it, the <strong>service line</strong> as the utility lists it in its official lead inventory (lead, galvanized requiring replacement, material not known yet, or no lead), <strong>lead and copper at the tap over time</strong> against the action levels, <strong>PFAS</strong> (&quot;forever chemicals&quot;) found in federal tests against the EPA limits, and the system's <strong>drinking water violations</strong>. A lead-lines mode lists every lead line near an address or inside a ZIP code, street by street.</p>
+<p><strong>Built for</strong> home buyers and real estate agents, property managers and landlords, home inspectors, plumbers and lead line replacement contractors, water filter and testing companies, journalists and local advocates, and anyone who wants a plain answer about their water.</p>
+<h3 id="g-why-this-actor">Why this Actor</h3>
+<ul><li><strong>The line at your address, not a city average.</strong> Utilities had to publish an inventory of every service line by October 2024. This Actor finds the entry for your address in the utility's own inventory, across hundreds of US utilities and more than 15 million listed lines.</li><li><strong>Honest matching.</strong> A line is only reported as yours when the inventory lists your address. Otherwise you get &quot;no entry at this address&quot; plus the nearest entry and how far away it is, never a neighbour's line passed off as yours.</li><li><strong>Lead at the tap over time.</strong> Every monitoring period of the system's 90th percentile lead and copper results, with the 15 ppb action level (and the 10 ppb level of the 2024 rule).</li><li><strong>PFAS against the 2024 limits.</strong> Each compound found, its highest result in parts per trillion and whether it is over the EPA limit (4 ppt for PFOA and PFOS).</li><li><strong>Violations that matter.</strong> Each violation with its date, what it was about and whether it was health-based.</li><li><strong>Leads for replacement work.</strong> Lead-lines mode lists the lines of the statuses you pick around each address (radius you set) or across a ZIP code, with the address, street and position.</li><li><strong>Track changes.</strong> Turn on <em>Only new or changed rows</em> and schedule it: each run returns only new lead results, new violations or lines whose status changed.</li></ul>
+<h3 id="g-how-to-use-it">How to use it</h3>
+<ol><li>Enter one or more <strong>addresses</strong> (street, city, state; ZIP helps). Or enter <strong>ZIP codes</strong> or <strong>water system IDs</strong>.</li><li>Pick the <strong>mode</strong>: <em>Check each address</em> for one answer per address, or <em>List lead lines</em> to list lines near each address and inside each ZIP code.</li><li>Optional: choose which line statuses to list, how many years of violations to count, and turn the detail rows (violations, lead results, PFAS) on or off.</li><li>Run it, then open the visual report or download the rows as JSON, CSV or Excel.</li></ol>
+<p>Example input:</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;addresses&quot;: [&quot;5757 Trumbull St, Detroit, MI 48208&quot;],
+  &quot;zipCodes&quot;: [&quot;48208&quot;],
+  &quot;mode&quot;: &quot;lead-lines&quot;,
+  &quot;radiusMeters&quot;: 300,
+  &quot;lineStatuses&quot;: [&quot;lead&quot;, &quot;galvanized-requiring-replacement&quot;]
+}</pre></div>
+<h3 id="g-visual-report-free">Visual report (free)</h3>
+<p>Every run writes a report page, linked first in the run's Output tab: an answer line per address (service line, water system, latest lead result, PFAS, health violations), the system's lead and copper results over time drawn against the action levels, PFAS compounds against the EPA limits, the mix of lines in the utility's inventory (lead, galvanized, not known, no lead), recent violations and, in lead-lines mode, the streets with the most lines to replace. The report is free; turn it off with <code>report: false</code>.</p>
+<h3 id="g-good-to-know">Good to know</h3>
+<ul><li><strong>When a utility's inventory is not available</strong>, the address row says &quot;No public inventory found&quot; and you still get the system's lead results, PFAS and violations.</li><li><strong>&quot;Not known yet&quot; is common.</strong> Many utilities have not yet identified every line. Some mark unknowns as likely or unlikely lead; that shows in <code>likelihood</code>.</li><li><strong>Two sides of a line.</strong> Some inventories list the utility's side and the customer's side separately. The status is the worse of the two, and both are in the row.</li><li><strong>Lead results are for the system</strong>, the 90th percentile of the homes it sampled, not a test of your own tap.</li><li><strong>Federal records lag.</strong> Lead results and violations are as reported to EPA, usually a few months behind.</li></ul>
+<h3 id="g-pricing">Pricing</h3>
+<p>You pay per address checked and per other row returned, plus a small fee per run. See the Pricing tab for current prices.</p></article>
+    <button class="btn small guide-more" type="button" hidden>Read the whole guide</button>
+  </div>
+</section>
+
+<section class="alt" id="faq" data-label="Questions">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="sec-num">Questions</span><h2>Questions about Lead Pipes &amp; Tap Water Checker</h2></div>
+    <div class="faq"><details open><summary>Does it cover my city?</summary><p>Every US address gets its water system, lead results, PFAS and violations. The service line itself depends on the utility's inventory being available; large utilities such as Detroit, Denver, Dallas, San Diego, Oklahoma City and many more are covered.</p></details><details><summary>Why &quot;no entry at this address&quot;?</summary><p>The inventory lists lines by the utility's own address or meter location, which can differ from yours (corner lots, apartments, new builds). The nearest entry is shown so you can judge.</p></details><details><summary>Is the data current?</summary><p>Each run reads the latest utility and federal records.</p></details><details><summary>Is it legal?</summary><p>The Actor reads records that utilities and EPA publish for the public. You're responsible for how you use the data under the laws that apply to you.</p></details><details><summary>Does the Actor record anything about my run?</summary><p>Only anonymous run statistics: run time, memory used and result counts. Never your input, your results or your account details.</p></details><details><summary>How much does Lead Pipes &amp; Tap Water Checker cost?</summary><p>$0.01 each, charged only for address checkeds returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying.</p></details><details><summary>Do I need to write code?</summary><p>No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript.</p></details><details><summary>What does Lead Pipes &amp; Tap Water Checker return?</summary><p>Every row has the same fields, including input, matchedAddress, zip, lat, lon, waterSystem, waterSystemId, population, waterSource, utilityPhone, serviceLineStatus, serviceLineLabel, likelihood, utilitySideMaterial, customerSideMaterial, listedAs, matchType, inventoryAddress, distanceM, nearestEntryStatus, nearestEntryAddress, nearestEntryDistanceM, inventoryLines, inventoryLead, inventoryGalvanizedToReplace, inventoryUnknown, inventoryNonLead, lead90thPercentilePpb, lead90thPeriod, leadOverActionLevel, leadOver10Ppb, lead90thMaxRecentPpb. Download as JSON, CSV, Excel or XML.</p></details><details><summary>Can an AI agent use it?</summary><p>Yes. The webdata-tools-mcp server exposes it to Claude, Cursor and other MCP clients as <code>check_lead_pipes</code>.</p></details><details><summary>Can it run on a schedule and return only new results?</summary><p>Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input.</p></details></div>
+  </div>
+</section>
+<section id="pairs" data-label="Pairs well">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2></div>
+    <div class="grid">
+
+      <a class="card link" href="/tools/energy-plans/"><span class="why">Also in utilities</span><h3>US Electricity &amp; Gas Plans: Rates by ZIP Code</h3><p>Compare electricity and gas plans by ZIP code from official state shopping sites in Texas, Ohio, Pennsylvania...</p></a>
+      <a class="card link" href="/tools/grid-capacity-finder/"><span class="why">Also in utilities</span><h3>Grid Interconnection Queues &amp; Capacity Finder</h3><p>US grid interconnection queues from MISO, CAISO, NYISO, SPP, ERCOT and ISO-NE in one shape: every solar,...</p></a>
+      <a class="card link" href="/tools/broadband-isp-comparator/"><span class="why">Also in utilities</span><h3>Global Broadband &amp; ISP Locality Comparator</h3><p>Compare US internet and broadband providers by ZIP code: download speeds, fiber/cable/5G/satellite...</p></a>
+    </div>
+  </div>
+</section>
+
+
+<section class="alt" id="uses" data-label="Use cases">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Use cases</span><h2>What people use Lead Pipes &amp; Tap Water Checker for</h2></div>
+    <div class="uses-grid">
+      <ul class="uses"><li>Check a home before you buy or rent</li><li>Leads for lead line replacement</li><li>Water quality research</li></ul>
+      <div>
+        <h3 class="terms-h">Also searched as</h3><p class="terms"><a class="xchip" href="/tools/?q=lead%20pipes">lead pipes</a> <a class="xchip" href="/tools/?q=lead%20service%20line">lead service line</a> <a class="xchip" href="/tools/?q=tap%20water%20quality">tap water quality</a> <a class="xchip" href="/tools/?q=water%20safety%20by%20address">water safety by address</a> <a class="xchip" href="/tools/?q=PFAS%20in%20water">PFAS in water</a> <a class="xchip" href="/tools/?q=EPA%20water%20violations">EPA water violations</a></p>
+        <h3 class="terms-h">Categories</h3><p class="terms"><a class="xchip" href="/tools/utilities/">Energy, telecom and utilities</a> <span class="xchip">Real estate</span> <span class="xchip">Lead generation</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="34" height="34"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
+        <p>Web data tools that gather, clean and enrich public data: jobs, leads, research, markets and public records. Pay per result on Apify, or call them from an AI agent.</p>
+        <p><a href="mailto:tacps126@gmail.com">tacps126@gmail.com</a><br><a href="mailto:tacps126@gmail.com?subject=Custom%20data%20request">Ask for a custom dataset</a></p>
+      </div>
+      <nav aria-label="Topics"><p class="foot-h">Topics</p><ul>
+        <li><a href="/tools/jobs/">Jobs</a></li>
+        <li><a href="/tools/leads/">Leads</a></li>
+        <li><a href="/tools/reviews/">Reviews and research</a></li>
+        <li><a href="/tools/gov/">Government</a></li>
+        <li><a href="/tools/health/">Health</a></li>
+        <li><a href="/tools/commerce/">Commerce</a></li>
+        <li><a href="/tools/finance/">Finance</a></li>
+        <li><a href="/tools/sports/">Sports</a></li>
+        <li><a href="/tools/utilities/">Utilities</a></li>
+        <li><a href="/tools/travel/">Travel</a></li>
+      </ul></nav>
+      <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
+        <li><a href="/tools/">All tools</a></li>
+        <li><a href="/coverage/">Coverage map</a></li>
+        <li><a href="/#compose">Chain tools</a></li>
+        <li><a href="/leads/">Trade show exhibitor lists</a></li>
+        <li><a href="/pricing.html">Pricing</a></li>
+        <li><a href="/datasets.html">Free datasets</a></li>
+        <li><a href="/integrations.html">Integrations</a></li>
+        <li><a href="/clay.html">Use with Clay</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul></nav>
+      <nav aria-label="Developers"><p class="foot-h">Developers</p><ul>
+        <li><a href="https://apify.com/tacps126">Tools on Apify</a></li>
+        <li><a href="/mcp.html">MCP server</a></li>
+        <li><a href="https://github.com/tacps126/apify-data-recipes">Code recipes</a></li>
+        <li><a href="https://github.com/tacps126/webdata-tools-mcp">GitHub</a></li>
+        <li><a href="https://www.npmjs.com/package/webdata-tools-mcp">npm</a></li>
+        <li><a href="https://smithery.ai/servers/tacps126/webdata-tools-mcp">Smithery</a></li>
+        <li><a href="https://glama.ai/mcp/servers/tacps126/webdata-tools-mcp">Glama</a></li>
+      </ul></nav>
+    </div>
+    <div class="foot-base">
+      <p class="fine" id="data-use">The tools read publicly available pages. You are responsible for following each site's terms and the law that applies to you (GDPR, CAN-SPAM) when you use the data. Prices are per result on Apify and can change; each tool's Apify page is the source of truth.</p>
+      <p class="fine">&copy; 2026 Tapaswai Choudhary</p>
+    </div>
+  </div>
+</footer>
+<script src="/app.js?v=7dd55b6eb4" data-idx="faed059d03" defer></script>
+<script src="/tool.js?v=a64914dde6" defer></script>
+</body>
+</html>

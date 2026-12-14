@@ -25,7 +25,7 @@ jobs:
       - run: pip install pillow
       - run: node build.mjs
       - name: Header names the owner
-        run: grep -q "Tapaswai Choudhary (tacps126)" index.html
+        run: grep -q "Tapaswai Choudhary" index.html
       - name: Commit if anything changed
         run: |
           # sitemap lastmod dates change daily on their own; ignore a change that is only that
