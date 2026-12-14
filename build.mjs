@@ -324,6 +324,7 @@ const header = (active) => `<a class="skip" href="#main">Skip to content</a>
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">${small('menu', 20)}</button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/"${active === 'tools' ? ' aria-current="page"' : ''}>Tools</a>
+      <a href="/reports/"${active === 'reports' ? ' aria-current="page"' : ''}>Reports</a>
       <a href="/coverage/"${active === 'coverage' ? ' aria-current="page"' : ''}>Coverage</a>
       <a href="/pricing.html"${active === 'pricing' ? ' aria-current="page"' : ''}>Pricing</a>
       <a href="/integrations.html"${active === 'integrations' || active === 'clay' ? ' aria-current="page"' : ''}>Integrations</a>
@@ -348,6 +349,7 @@ ${CATS.map(([k, l]) => `        <li><a href="/tools/${k}/">${esc(CAT_SHORT[k] ||
       </ul></nav>
       <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
         <li><a href="/tools/">All tools</a></li>
+        <li><a href="/reports/">Visual reports</a></li>
         <li><a href="/coverage/">Coverage map</a></li>
         <li><a href="/#compose">Chain tools</a></li>
         <li><a href="/leads/">Trade show exhibitor lists</a></li>
@@ -1505,13 +1507,47 @@ const iconImg = (name, size, cls = '', lazy = true) => {
   const onerr = fb && fb !== src ? ` onerror="this.onerror=null;this.src='${fb}'"` : '';
   return `<img${cls ? ` class="${cls}"` : ''} src="${esc(src)}" alt="${esc((DETAIL.get(name)?.act?.title || name) + ' icon')}" width="${size}" height="${size}"${lazy ? ' loading="lazy"' : ''} decoding="async"${onerr}>`;
 };
+// ---------------------------------------------------------------- visual reports
+// The page many tools write next to their rows (charts, picks, plain answers). Examples are real
+// pages from our own runs (data/report-examples/), thumbnails in reports/img/ (screenshots, light
+// and dark, cropped to 800x600 WebP). A tool has a report when its input has a `report` switch.
+const REPORT_EX = [
+  ['drug-prices', 'people', 'Cheapest pharmacy for a medicine', 'One medicine across pharmacies and countries: the cheapest in-stock offer, generics with the same ingredient and the price gap between countries.'],
+  ['energy-plans', 'people', 'Cheapest electricity plan at a ZIP code', 'What the default utility rate costs a month, how many plans beat it, and named picks such as the cheapest fixed plan with no cancellation fee.'],
+  ['medical-procedure-costs', 'people', 'Surgery abroad, whole trip priced', 'A procedure in several countries next to the price at home, with flights, hotel and waiting times, each total worked out in one line.'],
+  ['lead-pipes-tap-water', 'people', 'Lead and PFAS in your tap water', 'The water system that serves an address or ZIP code, lead at the tap over time against the action levels, PFAS tests and violations.'],
+  ['india-telecom-tariffs', 'people', 'Best mobile recharge plan', 'Plans side by side by price per day and per GB, with the picks for data, calls and validity.'],
+  ['property-listings', 'people', 'Rental and sale market at a glance', 'Listings by price band and area, price per square metre and what the results cover.'],
+  ['market-data', 'people', 'Stock and market report', 'Performance lines you can switch on and off, the day\'s movers, signals and support and resistance per ticker.'],
+  ['prediction-markets', 'people', 'Prediction market movers', 'The biggest 24 hour moves, odds by category and price history for the busiest markets.'],
+  ['map-stock-monitor', 'business', 'Price and stock check for a store', 'What is out of stock with the sizes gone, products under your MAP, how deep the discounts go and what changed since the last check.'],
+  ['indiamart-scraper', 'business', 'Supplier shortlist', 'The going price for a product, named picks and a scored list of suppliers to contact first.'],
+  ['grid-capacity-finder', 'business', 'Where the grid has room', 'Connection points with proven, uncrowded capacity, the most crowded ones and how long projects wait, by state and type.'],
+  ['exhibition-scraper', 'business', 'Exhibitor list, lead readiness', 'How many exhibitors you can reach by website, email, phone and social links, by country and hall.'],
+  ['jobs-harvester', 'business', 'Hiring data overview', 'Jobs by company, place and source, remote share, pay ranges and postings per day.'],
+  ['indeed-jobs', 'business', 'Job search overview', 'What a job search returned: companies, places, pay and how complete each field is.'],
+];
+const reportField = (name) => { const r = schemaOf(name).properties?.report; return r && r.type === 'boolean' ? r : null; };
+const hasReport = (name) => !!reportField(name);
+const reportFree = (name) => reportField(name)?.default === true;
+const reportExampleOf = (name) => (byName.has(name) && existsSync(new URL(`./data/report-examples/${name}.html`, import.meta.url)) ? REPORT_EX.find((r) => r[0] === name) : null);
+const reportExamples = REPORT_EX.filter(([n]) => reportExampleOf(n));
+const reportTools = allTools.filter(({ a }) => hasReport(a.name));
+const shot = (name, alt, lazy = true) => `<img class="shot-l" src="/reports/img/${name}-l.webp" alt="${esc(alt)}" width="800" height="600"${lazy ? ' loading="lazy"' : ''} decoding="async"><img class="shot-d" src="/reports/img/${name}-d.webp" alt="" width="800" height="600" loading="lazy" decoding="async">`;
+const reportCard = ([name, who, title, what], lazy = true) => `<article class="card rep" data-who="${who}">
+  <a class="rep-shot" href="/reports/examples/${name}.html" aria-label="Open the example: ${esc(title)}">${shot(name, `Example report: ${title}`, lazy)}</a>
+  <span class="why">${who === 'people' ? 'For people' : 'For businesses'} · ${reportFree(name) ? 'free' : 'small fee'}</span>
+  <h3>${esc(title)}</h3>
+  <p>${esc(what)}</p>
+  <div class="rep-links"><a href="/reports/examples/${name}.html">Open the example ></a><a href="/tools/${name}/">${esc(shortTitle(byName.get(name).title))}</a></div>
+</article>`;
 const toolCard = (a, k) => {
   const p = priceOf(a.description);
   const num = p ? Number((p.match(/[\d.]+/) || ['0'])[0]) * (p.includes('¢') ? 10 : 1) : 999;
   return `<a class="card tool" data-tool data-cat="${k}" data-price="${num}" data-runs="${runs30Of(a)}" href="/tools/${esc(a.name)}/">
   <div class="tool-top">${iconImg(a.name, 36)}<h3>${esc(a.title)}${NEW.has(a.name) ? ' <span class="new">New</span>' : ''}</h3></div>
   <p>${esc(short(stripPrice(a.description)))}</p>
-  <div class="meta"><span class="tag" data-k="${k}">${esc(CAT_SHORT[k] || k)}</span>${p ? `<span class="price">${esc(p)}</span>` : ''}</div>
+  <div class="meta"><span class="tag" data-k="${k}">${esc(CAT_SHORT[k] || k)}</span>${hasReport(a.name) ? '<span class="rbadge" title="Each run also writes a visual report page">Report</span>' : ''}${p ? `<span class="price">${esc(p)}</span>` : ''}</div>
 </a>`;
 };
 
@@ -1630,6 +1666,17 @@ ${tabs.map(([id], i) => `        <div class="panel"${i ? ' hidden' : ''}>${code(
         <p class="cost" id="tf-cost">${main && maxDef ? `Up to ${fmt(maxDef)} ${esc(main.title.toLowerCase())}s: at most ${money(main.unit * maxDef)}, on Apify's free plan.` : main ? `${evPrice(main)}, ${esc(main.title.toLowerCase())}.` : ''}</p>
       </aside>
     </div>
+  </div>
+</section>` : ''}
+${hasReport(name) ? `
+<section id="report" data-label="Report">
+  <div class="wrap rep-tool${reportExampleOf(name) ? '' : ' one'}">
+    <div>
+      <div class="sec-head"><h2>Visual report</h2><p>${reportFree(name) ? 'Free and on by default: every run' : 'Turn on <code>report</code> and the run'} also writes a page with charts, picks and tables, linked first in the run's Output tab. The rows stay the same.</p></div>
+      <p class="rep-what">${esc(reportField(name).description || '')}</p>
+      <p class="rep-links">${reportExampleOf(name) ? `<a class="btn primary" href="/reports/examples/${name}.html">Open the example report ></a>` : ''}<a class="btn" href="/reports/">More example reports</a></p>
+    </div>
+    ${reportExampleOf(name) ? `<a class="rep-shot big" href="/reports/examples/${name}.html" aria-label="Open the example report">${shot(name, `Example report from ${shortTitle(a.title)}`)}</a>` : ''}
   </div>
 </section>` : ''}
 ${sample || fields.length ? `
@@ -2016,7 +2063,7 @@ const searchIndex = {
     };
   }),
   cats: Object.fromEntries(CATS.map(([k, l]) => [k, l])),
-  pages: [['Home', '/'], ['All tools', '/tools/'], ['Coverage map', '/coverage/'], ['Chain tools together', '/#compose'], ['Pricing and cost estimate', '/pricing.html'], ['Free datasets and samples', '/datasets.html'], ['Integrations: Clay, n8n, Make, Zapier, AI agents', '/integrations.html'], ['Use the tools in Clay', '/clay.html'], ['MCP server for AI agents', '/mcp.html'], ['Blog', '/blog/'], ['About', '/about.html'], ['Trade show exhibitor lists', '/leads/'], ['Custom data request', `mailto:${EMAIL}?subject=Custom%20data%20request`]],
+  pages: [['Home', '/'], ['All tools', '/tools/'], ['Visual reports: example pages', '/reports/'], ['Coverage map', '/coverage/'], ['Chain tools together', '/#compose'], ['Pricing and cost estimate', '/pricing.html'], ['Free datasets and samples', '/datasets.html'], ['Integrations: Clay, n8n, Make, Zapier, AI agents', '/integrations.html'], ['Use the tools in Clay', '/clay.html'], ['MCP server for AI agents', '/mcp.html'], ['Blog', '/blog/'], ['About', '/about.html'], ['Trade show exhibitor lists', '/leads/'], ['Custom data request', `mailto:${EMAIL}?subject=Custom%20data%20request`]],
   posts: POSTS.map((p) => [p.title, `/blog/${p.id}.html`]),
   countries: Object.fromEntries(Object.entries(WORLD.names).map(([c, nm]) => [nm.toLowerCase(), c])),
   syn: Object.fromEntries(Object.entries(SYN_MORE).filter(([, n]) => byName.has(n))),
@@ -2106,7 +2153,16 @@ ${topicCards()}
   </div>
 </section>
 
-<section id="popular" data-label="Most used">
+${reportExamples.length ? `<section id="reports" data-label="Reports">
+  <div class="wrap">
+    <div class="sec-head row"><div><h2>See the answer, not only rows</h2><p>${reportTools.length} tools also write a page with charts, picks and plain answers, most of them free: a glance for a person, a page to share for a team. These are from real runs.</p></div><a class="btn" href="/reports/">All example reports > </a></div>
+    <div class="rep-row">
+${[...reportExamples.filter(([, w]) => w === 'people').slice(0, 2), ...reportExamples.filter(([, w]) => w === 'business').slice(0, 2)].map((r) => reportCard(r)).join('\n')}
+    </div>
+  </div>
+</section>
+
+` : ''}<section id="popular" data-label="Most used">
   <div class="wrap">
     <div class="sec-head row"><div><h2>Most used this month</h2><p>Each page has an input builder that writes the call for you.</p></div><a class="btn" href="/tools/">All ${used} tools > </a></div>
     <div class="grid">
@@ -2160,6 +2216,56 @@ ${popular.map(({ a, k }) => toolCard(a, k)).join('\n')}
     </div>
   </div>
 </section>`;
+
+// ---------------------------------------------------------------- reports page
+mkdirSync(OUT('./reports/examples/'), { recursive: true });
+for (const [name] of reportExamples) {
+  const html = readFileSync(new URL(`./data/report-examples/${name}.html`, import.meta.url), 'utf8');
+  const bar = `<div style="font:14px/1.5 system-ui,sans-serif;padding:10px 16px;background:#1c1917;color:#fafaf9;text-align:center">Example report from a real run of <a style="color:#fbbf24" href="/tools/${name}/">${esc(shortTitle(byName.get(name).title))}</a> · <a style="color:#fbbf24" href="/reports/">All example reports</a></div>`;
+  const out = html.replace(/<head>/i, '<head><meta name="robots" content="noindex, follow">').replace(/<body([^>]*)>/i, (m) => m + bar);
+  fsWrite(OUT(`./reports/examples/${name}.html`), out);
+}
+const repGroup = (who) => reportExamples.filter(([, w]) => w === who).map((r) => reportCard(r)).join('\n');
+writeFileSync(
+  OUT('./reports/index.html'),
+  page({
+    path: '/reports/',
+    active: 'reports',
+    title: `Visual reports: see web data at a glance - ${OWNER}`,
+    description: `${reportTools.length} web data tools also write a page with charts, picks and plain answers. Example reports from real runs: medicine prices, electricity plans, surgery abroad, tap water, stock-outs, suppliers and more.`,
+    body: `
+<section class="page-hero">
+  <div class="wrap">
+    <h1>Reports you read <span class="grad">at a glance</span></h1>
+    <p class="lead">${reportTools.length} tools write a page next to their rows: charts, named picks and a plain answer first, so a person sees the result in seconds and a team gets a page to share. ${reportTools.filter(({ a }) => reportFree(a.name)).length} of them are free and on by default. Every example below is a real page from a real run.</p>
+    <nav class="topic-jump" aria-label="Jump to"><a href="#people">For people</a><a href="#business">For businesses</a><a href="#all-reports">Every tool with a report</a></nav>
+  </div>
+</section>
+<section class="tight" id="people" data-label="For people">
+  <div class="wrap">
+    <div class="sec-head"><h2>For people</h2><p>Medicine, energy, health trips, tap water, phone plans, homes and markets: the answer first, the detail below.</p></div>
+    <div class="grid reps">
+${repGroup('people')}
+    </div>
+  </div>
+</section>
+<section class="alt" id="business" data-label="For businesses">
+  <div class="wrap">
+    <div class="sec-head"><h2>For businesses</h2><p>Stock and pricing checks, supplier shortlists, sites for energy projects and lead lists you can act on.</p></div>
+    <div class="grid reps">
+${repGroup('business')}
+    </div>
+  </div>
+</section>
+<section id="all-reports" data-label="Every tool">
+  <div class="wrap">
+    <div class="sec-head"><h2>Every tool with a report</h2><p>Open the run's Output tab: the report is the first link. API and AI-agent callers get the same rows with or without it.</p></div>
+    <p class="terms">${reportTools.map(({ a }) => `<a class="xchip" href="/tools/${a.name}/#report">${esc(shortTitle(a.title))}${reportFree(a.name) ? '' : ' <b>small fee</b>'}</a>`).join(' ')}</p>
+  </div>
+</section>`,
+    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Visual reports', url: `${SITE}/reports/` },
+  }),
+);
 
 // ---------------------------------------------------------------- coverage page
 // The map on its own page (it was a home section): its own URL shows where visits come from.
@@ -2258,7 +2364,7 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${[
-  ...['/', '/coverage/', '/mcp.html', '/about.html', '/pricing.html', '/datasets.html', '/clay.html', '/integrations.html', '/blog/', '/tools/'].map((p) => entry(p)),
+  ...['/', '/reports/', '/coverage/', '/mcp.html', '/about.html', '/pricing.html', '/datasets.html', '/clay.html', '/integrations.html', '/blog/', '/tools/'].map((p) => entry(p)),
   ...CATS.map(([k]) => entry(`/tools/${k}/`)),
   ...allTools.map(({ a }) => entry(`/tools/${a.name}/`, ogOf(a.name) !== OG ? `<image:image><image:loc>${esc(ogOf(a.name))}</image:loc></image:image>` : '')),
   ...POSTS.map((p) => entry(`/blog/${p.id}.html`)),

@@ -31,7 +31,7 @@
 <meta name="twitter:image" content="https://tacps126.github.io/og/market-data.jpg?v=a6275bae7b">
 <link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
-<link rel="stylesheet" href="/style.css?v=850f459674">
+<link rel="stylesheet" href="/style.css?v=10d76aabde">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Stock Market Data & Technical Analysis","alternateName":"market-data","applicationCategory":"DeveloperApplication","applicationSubCategory":"Finance and markets","operatingSystem":"Web, API (Apify)","keywords":"stock market API, technical analysis API, stock indicators RSI MACD, support and resistance levels, TradingView alternative","url":"https://tacps126.github.io/tools/market-data/","sameAs":"https://apify.com/tacps126/market-data","installUrl":"https://apify.com/tacps126/market-data","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-GKfIOSEHoiaIIsLyk-UiICVgpVhY-market-data.png","screenshot":"https://tacps126.github.io/og/market-data.jpg?v=a6275bae7b","description":"Stock analysis by ticker for US, European and Japanese markets: price history, 25+ indicators, technical rating, support and resistance, pivots, backtested signals, fundamentals, news and sentiment. No API key.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.003","priceCurrency":"USD","url":"https://apify.com/tacps126/market-data","description":"$3 per 1,000, pay per ticker analysis"},"featureList":["Price: close, change over 1 bar / 5 bars / 1, 3, 6 months / 1 year / year to date, 52-week high and low and distance from them, volume vs its 20-bar average","Assessment: bias (bullish, leaning bullish, neutral, leaning bearish, bearish), score, and short sentences on the rating, trend, RSI, levels, volume and live signals","Technical rating: summary, moving averages and oscillators, each from -1 (strong sell) to 1 (strong buy), with buy / neutral / sell counts (optionally every indicator's vote)","Trend: uptrend / downtrend / mixed, strength (ADX), SMA50 and SMA200, last golden or death cross, Supertrend direction, regression slope, fit, channel and 10-bar projection","Levels: nearest supports and resistances from swing highs and lows (price, distance %, touches, last touch, strength), monthly and weekly pivots (classic, Fibonacci, Camarilla, Woodie)","Indicators: RSI, MACD, Stochastic, Stochastic RSI, CCI, ADX/DI, Williams %R, Awesome Oscillator, Momentum, Ultimate Oscillator, Bull Bear Power, MFI, ATR, Bollinger Bands, Donchian, Ichimoku, Parabolic SAR, Supertrend, OBV, SMA/EMA 10-200, VWMA, Hull MA","Risk and ranges: volatility (20 bars and 1 year), max drawdown, Sharpe, Sortino and Calmar ratios (against a risk-free rate you can set), and the price ranges that held about 68% and 95% of past moves 1, 5 and 20 bars ahead","Signals (backtested): 8 classic rules (rating flips, RSI 30/70, MACD cross, golden/death cross, price vs SMA50, Bollinger re-entry, Supertrend flip, 20-bar breakout): how often each was followed by a rise or fall over 5 and 20 bars on this ticker, average move, versus the base rate, and when it last fired","Today's session: where the market is now (pre-market, open, after hours, closed); the pre-market and after-hours price, move and volume; the gap against the previous close; the day split into parts (pre-market, first 30 minutes, morning, midday, afternoon, closing hour, after hours; Asia, Europe and US hours for crypto) with each part's move, range and volume share; VWAP, the opening range, pre-market and previous-day high and low; how gaps like today's went on this ticker before (filled the same day, kept going, average open-to-close move); how each part of the day usually behaves over the last 60 days; and one plain sentence","Factor scores (optional): 0 to 100 on fixed scales: momentum (12-month return without the last month), value (earnings and book yield), quality (return on equity, operating margin, low debt), low volatility (one-year), and a composite with a label; with 5 or more tickers, each ticker's percentile within your list","Fundamentals: name, sector, industry, market cap, P/E, EPS, dividend yield, price to book, ROE, debt to equity, revenue, net income, margins, beta, employees, next earnings date, analyst price target and consensus, TradingView's own rating","News and sentiment: newest headlines with source, date, link and sentiment; bullish/bearish share of headlines and of StockTwits posts (US tickers), combined score"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Finance and markets","item":"https://tacps126.github.io/tools/finance/"},{"@type":"ListItem","position":4,"name":"Stock Market Data & Technical Analysis","item":"https://tacps126.github.io/tools/market-data/"}]}</script>
@@ -46,6 +46,7 @@
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/" aria-current="page">Tools</a>
+      <a href="/reports/">Reports</a>
       <a href="/coverage/">Coverage</a>
       <a href="/pricing.html">Pricing</a>
       <a href="/integrations.html">Integrations</a>
@@ -155,6 +156,17 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
         <p class="cost" id="tf-cost">$3 per 1,000, ticker analysis.</p>
       </aside>
     </div>
+  </div>
+</section>
+
+<section id="report" data-label="Report">
+  <div class="wrap rep-tool">
+    <div>
+      <div class="sec-head"><span class="sec-num">Report</span><h2>Visual report</h2><p>Turn on <code>report</code> and the run also writes a page with charts, picks and tables, linked first in the run's Output tab. The rows stay the same.</p></div>
+      <p class="rep-what">Also save one page with charts and tables built from this run's data: performance of every ticker over the last year, the latest day's moves, an overview table, factor scores, and per ticker a price chart with the 50 and 200-day averages, support and resistance, today's session and your rules. Open it from the run's Output tab. Charged per 25 tickers in the report (a run with up to 25 is charged once).</p>
+      <p class="rep-links"><a class="btn primary" href="/reports/examples/market-data.html">Open the example report ></a><a class="btn" href="/reports/">More example reports</a></p>
+    </div>
+    <a class="rep-shot big" href="/reports/examples/market-data.html" aria-label="Open the example report"><img class="shot-l" src="/reports/img/market-data-l.webp" alt="Example report from Stock Market Data &amp; Technical Analysis" width="800" height="600" loading="lazy" decoding="async"><img class="shot-d" src="/reports/img/market-data-d.webp" alt="" width="800" height="600" loading="lazy" decoding="async"></a>
   </div>
 </section>
 
@@ -295,6 +307,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
       </ul></nav>
       <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
         <li><a href="/tools/">All tools</a></li>
+        <li><a href="/reports/">Visual reports</a></li>
         <li><a href="/coverage/">Coverage map</a></li>
         <li><a href="/#compose">Chain tools</a></li>
         <li><a href="/leads/">Trade show exhibitor lists</a></li>
@@ -321,7 +334,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     </div>
   </div>
 </footer>
-<script src="/app.js?v=7dd55b6eb4" data-idx="faed059d03" defer></script>
+<script src="/app.js?v=7dd55b6eb4" data-idx="8d44824caf" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>

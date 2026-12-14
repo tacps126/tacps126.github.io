@@ -31,7 +31,7 @@
 <meta name="twitter:image" content="https://tacps126.github.io/og/market-pulse.jpg?v=4f98493345">
 <link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
-<link rel="stylesheet" href="/style.css?v=850f459674">
+<link rel="stylesheet" href="/style.css?v=10d76aabde">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Market Pulse: Stock Alerts & Watchlist Signals","alternateName":"market-pulse","applicationCategory":"DeveloperApplication","applicationSubCategory":"Finance and markets","operatingSystem":"Web, API (Apify)","keywords":"watchlist stock alerts, why did my stock move, unusual volume scanner, earnings and insider alerts","url":"https://tacps126.github.io/tools/market-pulse/","sameAs":"https://apify.com/tacps126/market-pulse","installUrl":"https://apify.com/tacps126/market-pulse","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-a3rqMTqGMmRP9LkUE-jLRAxgIdae-market-pulse.png","screenshot":"https://tacps126.github.io/og/market-pulse.jpg?v=4f98493345","description":"Daily stock pulse for a watchlist: what moved and why, in one row per ticker. Unusual moves and volume, backtested signals, news and crowd sentiment, insider buying and selling, new SEC filings, short interest and earnings dates, with alert levels.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.008","priceCurrency":"USD","url":"https://apify.com/tacps126/market-pulse","description":"$8 per 1,000, pay per ticker pulse"},"featureList":["summary: One sentence: the overall read and the strongest reasons, e.g. \"NVDA neutral: Moved -14.0%, 3.2x its usual daily move; Volume 2.2x its 20-day average\"","alertLevel, alerts: none / low / medium / high, and each alert with its kind, level and text","bias, score, scores: bullish to bearish, -100 to 100, from technicals, sentiment, insiders and short interest (each score listed)","move: change over 1 day, 5 days, 1 month and year to date; how unusual today's move is (x its usual daily move); volume vs average; distance to the 52-week high and to the nearest support and resistance; the expected 5-day range","session: where the day stands: pre-market and after-hours move and volume, the gap and how gaps like it went before, VWAP, opening range, pre-market and previous-day high and low, and one sentence","technical: technical rating, trend and strength, RSI, a short assessment, and signals that fired on the latest bar with their past hit rate on this ticker vs the base rate","sentiment: bullish / bearish share of headlines and posts, score, and news stories in the last 24 hours","insiders: open-market buys and sales in the window, number of buyers and sellers, the largest trade with a link (US)","filings: 8-K, 10-Q, 10-K, 6-K and 20-F filings from the last 7 days with links (US)","shortInterest: newest short interest change, days to cover and short volume ratio (US)","fundamentals: sector, market cap, P/E, analyst consensus, upside to the analyst target, next earnings date","topNews: three newest headlines with source, link and sentiment"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Finance and markets","item":"https://tacps126.github.io/tools/finance/"},{"@type":"ListItem","position":4,"name":"Market Pulse: Stock Alerts & Watchlist Signals","item":"https://tacps126.github.io/tools/market-pulse/"}]}</script>
@@ -46,6 +46,7 @@
     <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="/tools/" aria-current="page">Tools</a>
+      <a href="/reports/">Reports</a>
       <a href="/coverage/">Coverage</a>
       <a href="/pricing.html">Pricing</a>
       <a href="/integrations.html">Integrations</a>
@@ -146,6 +147,17 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
         <p class="cost" id="tf-cost">$8 per 1,000, ticker pulse.</p>
       </aside>
     </div>
+  </div>
+</section>
+
+<section id="report" data-label="Report">
+  <div class="wrap rep-tool one">
+    <div>
+      <div class="sec-head"><span class="sec-num">Report</span><h2>Visual report</h2><p>Turn on <code>report</code> and the run also writes a page with charts, picks and tables, linked first in the run's Output tab. The rows stay the same.</p></div>
+      <p class="rep-what">Also save one page with charts and tables built from this run's data: alerts first, how the watchlist moved over the last year and on the latest day, an overview table, and per ticker a price chart, its scores and today's session. Open it from the run's Output tab. Charged per 25 tickers in the report (a run with up to 25 is charged once).</p>
+      <p class="rep-links"><a class="btn" href="/reports/">More example reports</a></p>
+    </div>
+    
   </div>
 </section>
 
@@ -253,6 +265,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
       </ul></nav>
       <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
         <li><a href="/tools/">All tools</a></li>
+        <li><a href="/reports/">Visual reports</a></li>
         <li><a href="/coverage/">Coverage map</a></li>
         <li><a href="/#compose">Chain tools</a></li>
         <li><a href="/leads/">Trade show exhibitor lists</a></li>
@@ -279,7 +292,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     </div>
   </div>
 </footer>
-<script src="/app.js?v=7dd55b6eb4" data-idx="faed059d03" defer></script>
+<script src="/app.js?v=7dd55b6eb4" data-idx="8d44824caf" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>
