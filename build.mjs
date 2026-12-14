@@ -699,7 +699,7 @@ ${toolCards}
       <div class="card"><p>"What should a seed-stage founder build in sodium-ion batteries? Compare it with solid-state." (the <code>field-opportunity-analysis</code> prompt)</p></div>
       <div class="card"><p>"Is a drone that plants trees a new idea? Who is already working on it?" (the <code>idea-validation</code> prompt)</p></div>
     </div>
-    <p style="margin-top:18px">Two ready-made prompts, <code>field-opportunity-analysis</code> and <code>idea-validation</code>, turn the research tools into an innovation analyst with the same rubric for any model. Agents that load skills can use <a href="https://github.com/tacps126/webdata-tools-mcp/tree/main/skills/innovation-analyst">skills/innovation-analyst</a>.</p>
+    <p style="margin-top:18px">42 ready-made workflow prompts chain the tools for common jobs, with the same steps and answer shape for any model: <code>cheapest-medicine</code>, <code>energy-plan-switch</code>, <code>company-due-diligence</code>, <code>sanctions-screening</code>, <code>competitor-teardown</code>, <code>tender-finder</code>, <code>job-search-shortlist</code>, <code>local-lead-list</code>, <code>supplier-sourcing</code>, <code>field-opportunity-analysis</code> and more. The server also tells any connected model which tool answers what. Agents that load skills can copy the <a href="https://github.com/tacps126/webdata-tools-mcp/tree/main/skills">skills folder</a>: 20 skills, from household savings and health research to due diligence, public-sector sales and supplier sourcing.</p>
   </div>
 </section>
 
