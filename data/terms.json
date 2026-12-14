@@ -455,5 +455,229 @@
   "telegram-scraper": {
     "aka": ["Telegram channel scraper", "Telegram posts API", "public Telegram monitor"],
     "uses": ["Export posts, views, reactions and forwards from public Telegram channels", "Search keywords inside channels or discover channels by topic", "Monitor crypto, news or community channels"]
+  },
+  "europe-jobs-scraper": {
+    "aka": ["europe jobs API", "european job boards scraper", "EU job postings", "jobs in Germany France Spain", "job listings Europe CSV", "AI job match CV"],
+    "uses": ["Pull jobs from Europe's main boards in one run", "Score jobs against a CV with AI", "Feed a European job board"]
+  },
+  "reed-jobs-scraper": {
+    "aka": ["reed.co.uk scraper", "UK jobs API", "Reed jobs export", "UK job listings CSV"],
+    "uses": ["Track UK vacancies by role and city", "Salary ranges from UK postings", "Feed a UK job board"]
+  },
+  "arbeitsagentur-jobs-scraper": {
+    "aka": ["Arbeitsagentur scraper", "Bundesagentur fur Arbeit jobs", "German jobs API", "Jobboerse export", "jobs in Germany CSV"],
+    "uses": ["German vacancies by role and city", "Track hiring in Germany", "Feed a German job board"]
+  },
+  "infojobs-scraper": {
+    "aka": ["InfoJobs scraper", "Spain jobs API", "ofertas de empleo", "Spanish job listings CSV"],
+    "uses": ["Spanish vacancies by role and city", "Salary ranges in Spain", "Feed a Spanish job board"]
+  },
+  "hellowork-jobs-scraper": {
+    "aka": ["HelloWork scraper", "France jobs API", "offres d'emploi", "French job listings CSV"],
+    "uses": ["French vacancies by role and city", "Track hiring in France", "Feed a French job board"]
+  },
+  "eures-jobs-scraper": {
+    "aka": ["EURES scraper", "EU job mobility portal", "European jobs API", "jobs across EU countries"],
+    "uses": ["Jobs across the EU from the official portal", "Cross-border recruiting research", "Feed a European job board"]
+  },
+  "jobs-ch-scraper": {
+    "aka": ["jobs.ch scraper", "Switzerland jobs API", "Swiss job listings", "Stellen Schweiz export"],
+    "uses": ["Swiss vacancies by role and canton", "Track hiring in Switzerland", "Salary research for Swiss roles"]
+  },
+  "pracuj-jobs-scraper": {
+    "aka": ["pracuj.pl scraper", "Poland jobs API", "oferty pracy", "Polish job listings CSV"],
+    "uses": ["Polish vacancies by role and city", "Salary ranges in Poland", "Feed a Polish job board"]
+  },
+  "asia-pacific-jobs-scraper": {
+    "aka": ["Seek scraper", "Asia Pacific jobs API", "Australia jobs", "Singapore jobs", "JobStreet scraper", "Japan jobs"],
+    "uses": ["Jobs across Asia-Pacific boards in one run", "Track hiring in Australia, Singapore and Japan", "Feed a regional job board"]
+  },
+  "government-job-boards-scraper": {
+    "aka": ["government jobs API", "public sector jobs", "civil service jobs scraper", "USAJobs style feeds", "official job boards"],
+    "uses": ["Public sector vacancies across countries", "Track government hiring", "Feed a public sector job board"]
+  },
+  "linkedin-profile-scraper": {
+    "aka": ["LinkedIn profile scraper", "LinkedIn people data", "profile to JSON", "LinkedIn experience export"],
+    "uses": ["Enrich a lead list with profile details", "Recruiting research", "Check job titles and companies"]
+  },
+  "map-your-show-exhibitor-scraper": {
+    "aka": ["Map Your Show scraper", "MYS exhibitor list", "trade show exhibitors US", "booth list export"],
+    "uses": ["Exhibitor lists of US trade shows", "Pre-show outreach lists", "Competitor presence at shows"]
+  },
+  "messe-frankfurt-exhibitor-scraper": {
+    "aka": ["Messe Frankfurt exhibitors", "Ambiente exhibitor list", "Automechanika exhibitors", "Light and Building exhibitors"],
+    "uses": ["Exhibitor lists of Messe Frankfurt shows", "Pre-show outreach lists", "Supplier discovery"]
+  },
+  "messe-duesseldorf-exhibitor-scraper": {
+    "aka": ["Messe Dusseldorf exhibitors", "MEDICA exhibitor list", "boot exhibitors", "interpack exhibitors"],
+    "uses": ["Exhibitor lists of Messe Dusseldorf shows", "Pre-show outreach lists", "Supplier discovery"]
+  },
+  "rx-exhibitor-scraper": {
+    "aka": ["RX exhibitors", "Reed Exhibitions exhibitor list", "RX show exhibitors export"],
+    "uses": ["Exhibitor lists of RX shows", "Pre-show outreach lists", "Competitor presence at shows"]
+  },
+  "a2z-exhibitor-scraper": {
+    "aka": ["a2z exhibitor list", "Personify a2z scraper", "exhibitor directory export"],
+    "uses": ["Exhibitor lists of a2z-powered shows", "Pre-show outreach lists", "Booth and category data"]
+  },
+  "koelnmesse-exhibitor-scraper": {
+    "aka": ["Koelnmesse exhibitors", "Anuga exhibitor list", "ISM exhibitors", "gamescom exhibitors"],
+    "uses": ["Exhibitor lists of Koelnmesse shows", "Pre-show outreach lists", "Supplier discovery"]
+  },
+  "nuernbergmesse-exhibitor-scraper": {
+    "aka": ["NuernbergMesse exhibitors", "BIOFACH exhibitor list", "embedded world exhibitors"],
+    "uses": ["Exhibitor lists of NuernbergMesse shows", "Pre-show outreach lists", "Supplier discovery"]
+  },
+  "swapcard-exhibitor-scraper": {
+    "aka": ["Swapcard exhibitors", "Swapcard event scraper", "virtual event exhibitor list"],
+    "uses": ["Exhibitor lists of Swapcard events", "Pre-show outreach lists", "Sponsor research"]
+  },
+  "expoplatform-exhibitor-scraper": {
+    "aka": ["ExpoPlatform exhibitors", "ExpoPlatform scraper", "exhibitor list export"],
+    "uses": ["Exhibitor lists of ExpoPlatform shows", "Pre-show outreach lists", "Supplier discovery"]
+  },
+  "competitor-ads": {
+    "aka": ["competitor ads", "ad spy tool", "ad library scraper", "Google ads transparency", "Facebook ad library", "LinkedIn ads", "TikTok ads", "swipe file"],
+    "uses": ["See every ad a competitor runs, across five libraries", "Build a creative swipe file", "Track new campaigns and landing pages"]
+  },
+  "bbb-scraper": {
+    "aka": ["BBB scraper", "Better Business Bureau data", "BBB ratings", "accredited businesses", "contractor leads", "local business list"],
+    "uses": ["Local contractor and service leads with BBB rating", "Vet vendors before you hire", "Reputation checks by city and category"]
+  },
+  "sponsor-intelligence": {
+    "aka": ["podcast sponsors", "newsletter sponsors", "who sponsors podcasts", "promo codes", "brand deals", "podcast ad spend"],
+    "uses": ["Find brands that buy podcast and newsletter ads", "Track competitors' sponsorships", "Media planning for a niche"]
+  },
+  "saas-pricing-changelog": {
+    "aka": ["SaaS pricing tracker", "pricing page scraper", "competitor pricing", "changelog tracker", "release notes monitor"],
+    "uses": ["Track competitor plans and prices", "Watch product changelogs", "Pricing research for a launch"]
+  },
+  "trust-center-monitor": {
+    "aka": ["trust center scraper", "SOC 2 check", "ISO 27001 vendors", "subprocessor list", "vendor security review", "security questionnaire"],
+    "uses": ["Vendor risk reviews from public trust centers", "Check SOC 2 and ISO 27001 before buying", "Sales intelligence on a prospect's stack"]
+  },
+  "podcasts": {
+    "aka": ["podcast scraper", "Apple Podcasts charts", "podcast host email", "podcast directory export", "podcast guest outreach"],
+    "uses": ["Find podcasts to pitch as a guest", "Sponsorship prospect lists", "Podcast market research"]
+  },
+  "youtube-scraper": {
+    "aka": ["YouTube scraper", "YouTube channel data", "YouTube video stats", "YouTube search export", "subscriber count"],
+    "uses": ["Creator research and outreach", "Track video performance", "Competitor channel monitoring"]
+  },
+  "spotify-scraper": {
+    "aka": ["Spotify scraper", "Spotify artist data", "monthly listeners", "Spotify playlists export"],
+    "uses": ["Find independent artists to sign or book", "Track artist growth", "Music market research"]
+  },
+  "soundcloud-scraper": {
+    "aka": ["SoundCloud scraper", "SoundCloud artists", "SoundCloud followers", "track plays export"],
+    "uses": ["Find independent artists", "Track releases and plays", "Music outreach lists"]
+  },
+  "vimeo-scraper": {
+    "aka": ["Vimeo scraper", "Vimeo creators", "Vimeo video data", "filmmaker contacts"],
+    "uses": ["Find filmmakers and studios", "Video creator outreach", "Vimeo channel research"]
+  },
+  "arxiv-scraper": {
+    "aka": ["arXiv scraper", "arXiv API", "preprints export", "new AI papers"],
+    "uses": ["Daily new preprints for your topics", "Literature reviews", "Research alerts"]
+  },
+  "pubmed-scraper": {
+    "aka": ["PubMed scraper", "PubMed API", "medical papers export", "MeSH search"],
+    "uses": ["Medical literature searches", "New papers alerts for a condition", "Author and journal research"]
+  },
+  "github-scraper": {
+    "aka": ["GitHub scraper", "GitHub trending", "GitHub API alternative", "repository stars", "open source repos export", "GitHub topics"],
+    "uses": ["Scout trending open source tools", "Developer tool market research", "Track stars and releases of competitors"]
+  },
+  "hacker-news-scraper": {
+    "aka": ["Hacker News scraper", "HN API", "Show HN", "Ask HN", "Hacker News comments", "YC news"],
+    "uses": ["Track launches and mentions among developers", "Find Show HN products", "Tech trend research"]
+  },
+  "quora-scraper": {
+    "aka": ["Quora scraper", "Quora answers", "Quora questions export", "Quora spaces"],
+    "uses": ["Find the questions buyers ask", "Content ideas from real questions", "Audience research"]
+  },
+  "substack-scraper": {
+    "aka": ["Substack scraper", "newsletter posts", "Substack export", "newsletter research"],
+    "uses": ["Newsletter and media monitoring", "Content analysis of a publication", "Find writers in a niche"]
+  },
+  "patreon-scraper": {
+    "aka": ["Patreon scraper", "Patreon creators", "patron counts", "creator membership data"],
+    "uses": ["Creator outreach and sponsorships", "Creator economy research", "Track creator growth"]
+  },
+  "twitch-scraper": {
+    "aka": ["Twitch scraper", "Twitch streamers", "live streams data", "Twitch followers", "streamer list"],
+    "uses": ["Find streamers for sponsorships", "Gaming market research", "Track live viewers by game"]
+  },
+  "kick-scraper": {
+    "aka": ["Kick scraper", "Kick streamers", "Kick live streams", "Kick clips"],
+    "uses": ["Find streamers beyond Twitch", "Sponsorship research", "Track live viewers"]
+  },
+  "bilibili-scraper": {
+    "aka": ["Bilibili scraper", "Bilibili videos", "Chinese video platform data", "Bilibili UP owners"],
+    "uses": ["China social listening", "Creator research in China", "Track trending videos"]
+  },
+  "tabelog-scraper": {
+    "aka": ["Tabelog scraper", "Japan restaurants", "Tabelog ratings", "Tokyo restaurants data", "ramen sushi restaurants"],
+    "uses": ["Japan restaurant research", "Food travel guides", "Restaurant market analysis"]
+  },
+  "code-violations-radar": {
+    "aka": ["code violations", "code enforcement data", "building violations", "housing violations", "contractor leads", "distressed property leads"],
+    "uses": ["Roofing, plumbing and electrical leads from open cases", "Distressed property lists for investors", "Compliance research by city"]
+  },
+  "clinical-trials-scraper": {
+    "aka": ["ClinicalTrials.gov scraper", "clinical trials export", "trial sites list"],
+    "uses": ["Trial site and sponsor research", "Patient recruitment research", "Competitive pipeline tracking"]
+  },
+  "drug-prices": {
+    "aka": ["drug price comparison", "medicine prices", "pharmacy prices", "generic drug prices", "cheapest pharmacy", "drug prices India", "NHS drug tariff"],
+    "uses": ["Find the cheapest pharmacy for a medicine", "Compare prices across countries", "Benefits and pharmacy price research"]
+  },
+  "medical-procedure-costs": {
+    "aka": ["surgery cost abroad", "medical tourism prices", "knee replacement cost", "hospital prices by country", "medical travel planner"],
+    "uses": ["Compare surgery costs by country", "Plan a medical trip with flights and hotel", "Health benefit comparisons"]
+  },
+  "indiamart-scraper": {
+    "aka": ["IndiaMART scraper", "Indian suppliers", "India wholesale", "manufacturers in India", "GST verified suppliers", "B2B India"],
+    "uses": ["Source products from Indian manufacturers", "Supplier lead lists", "Price research in India"]
+  },
+  "vinted-scraper": {
+    "aka": ["Vinted scraper", "second hand prices", "resale prices", "Vinted listings export", "preloved clothes"],
+    "uses": ["Resale price research", "Find underpriced listings", "Second-hand market trends"]
+  },
+  "map-stock-monitor": {
+    "aka": ["MAP monitoring", "minimum advertised price", "MAP violations", "stock out tracker", "reseller price monitoring", "Shopify stock"],
+    "uses": ["Police reseller prices against your MAP", "Spot competitor stock-outs", "Track discounts on D2C stores"]
+  },
+  "startup-funding": {
+    "aka": ["startup funding", "Form D filings", "new funding rounds", "raised money list", "VC deals"],
+    "uses": ["Sales leads from fresh funding", "Investor research", "Track raises in your market"]
+  },
+  "nba-scores-stats": {
+    "aka": ["NBA scores API", "NBA box scores", "NBA stats", "basketball data"],
+    "uses": ["Box scores for models and apps", "Player stats", "Betting research"]
+  },
+  "nfl-scores-stats": {
+    "aka": ["NFL scores API", "NFL box scores", "NFL stats", "football data"],
+    "uses": ["Box scores for models and apps", "Player stats", "Betting research"]
+  },
+  "energy-plans": {
+    "aka": ["electricity plans", "cheapest electricity", "energy rates by ZIP", "Power to Choose", "Texas electricity", "gas plans", "energy broker leads"],
+    "uses": ["Find the cheapest plan at a ZIP code", "Compare against the default utility rate", "Energy price research"]
+  },
+  "grid-capacity-finder": {
+    "aka": ["interconnection queue", "grid capacity", "solar siting", "substation capacity", "ERCOT queue", "MISO queue", "CAISO queue"],
+    "uses": ["Site solar, wind and storage where the grid is less crowded", "Land and developer prospecting", "Energy market research"]
+  },
+  "lead-pipes-tap-water": {
+    "aka": ["lead pipes", "lead service line", "tap water quality", "water safety by address", "PFAS in water", "EPA water violations"],
+    "uses": ["Check a home before you buy or rent", "Leads for lead line replacement", "Water quality research"]
+  },
+  "broadband-isp-comparator": {
+    "aka": ["broadband comparison", "internet providers by ZIP", "ISP availability", "fiber providers", "internet plans"],
+    "uses": ["Compare internet providers at an address", "Relocation and moving tools", "Telecom market research"]
+  },
+  "india-telecom-tariffs": {
+    "aka": ["Jio plans", "Airtel plans", "Vi plans", "BSNL plans", "recharge plans", "mobile tariffs India", "TRAI tariffs"],
+    "uses": ["Compare recharge plans by circle", "Telecom pricing research", "Plan data for apps"]
   }
 }

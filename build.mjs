@@ -35,7 +35,12 @@ const verifyTags = [['google', 'google-site-verification'], ['bing', 'msvalidate
   .filter(([k]) => VERIFY[k]).map(([k, n]) => `\n<meta name="${n}" content="${VERIFY[k]}">`).join('');
 const termsOf = (name) => ({ aka: [], uses: [], ...(TERMS[name] || {}) });
 const plainText = (s) => PLAIN.reduce((t, [rx, rep]) => t.replace(rx, rep), s);
-const writeFileSync = (path, data, ...rest) => fsWrite(path, typeof data === 'string' ? plainText(data) : data, ...rest);
+// Pages written before the search index exists, to get its hash once it does.
+const NEEDS_IDX = [];
+const writeFileSync = (path, data, ...rest) => {
+  if (typeof data === 'string' && data.includes('data-idx="__IDXV__"')) NEEDS_IDX.push(path);
+  return fsWrite(path, typeof data === 'string' ? plainText(data) : data, ...rest);
+};
 
 // ---------------------------------------------------------------- data
 // The Store API returns at most 100 per call: page through all listings.
@@ -454,7 +459,7 @@ ${header(active)}
 ${decorate(body)}
 </main>
 ${footer()}
-<script src="${JS}" defer></script>
+<script src="${JS}" data-idx="${IDX_V}" defer></script>
 ${scripts.map((s) => `<script src="${s}" defer></script>`).join('\n')}
 </body>
 </html>
@@ -594,6 +599,9 @@ const OG = `${SITE}/og.png?v=${createHash('sha256').update(readFileSync(new URL(
 const hashOf = (f) => createHash('sha256').update(readFileSync(new URL(f, import.meta.url))).digest('hex').slice(0, 10);
 const CSS = `/style.css?v=${hashOf('./style.css')}`;
 const JS = `/app.js?v=${hashOf('./app.js')}`;
+// The search index's hash, so a new build is never read from an old cached copy. Pages written
+// before the index exists carry a placeholder, swapped once the hash is known.
+let IDX_V = '__IDXV__';
 const TOOL_JS = `/tool.js?v=${hashOf('./tool.js')}`;
 
 const money = (usd) => (usd >= 1 ? `$${usd.toFixed(usd % 1 ? 2 : 0)}` : usd >= 0.01 ? `$${usd.toFixed(2)}` : `$${usd.toFixed(4).replace(/0+$/, '')}`);
@@ -1765,7 +1773,6 @@ writeFileSync(OUT('./tools/index.html'), page({
   <div class="wrap">
     <h1>All ${used} tools</h1>
     <p class="lead">Each one has a page with its price, an input builder that writes the API call for you, and the fields it returns.</p>
-    <p class="topic-links">By topic: ${CATS.map(([c, l, ns]) => `<a href="/tools/${c}/">${esc(CAT_SHORT[c] || l)} <span>${ns.length}</span></a>`).join('')}</p>
   </div>
 </section>
 <section class="tight" id="tools">
@@ -1923,6 +1930,48 @@ const chainData = {
   edges: CHAINS,
 };
 
+// Extra search words and phrases for the "what data do you need?" box, the palette and the tools
+// filter: one word or phrase picks one tool. Only public tools reach search.json.
+const SYN_MORE = {
+  bbb: 'bbb-scraper', accredited: 'bbb-scraper', plumber: 'bbb-scraper', plumbers: 'bbb-scraper', roofer: 'bbb-scraper', roofers: 'bbb-scraper', electricians: 'bbb-scraper',
+  github: 'github-scraper', repo: 'github-scraper', repos: 'github-scraper', repositories: 'github-scraper', repository: 'github-scraper', opensource: 'github-scraper',
+  hackernews: 'hacker-news-scraper', hacker: 'hacker-news-scraper', hn: 'hacker-news-scraper', ycombinator: 'hacker-news-scraper',
+  quora: 'quora-scraper', substack: 'substack-scraper', newsletter: 'substack-scraper', newsletters: 'substack-scraper', patreon: 'patreon-scraper', patrons: 'patreon-scraper',
+  twitch: 'twitch-scraper', streamer: 'twitch-scraper', streamers: 'twitch-scraper', livestream: 'twitch-scraper', kick: 'kick-scraper', bilibili: 'bilibili-scraper',
+  tabelog: 'tabelog-scraper', ramen: 'tabelog-scraper', sushi: 'tabelog-scraper', izakaya: 'tabelog-scraper',
+  vinted: 'vinted-scraper', resale: 'vinted-scraper', secondhand: 'vinted-scraper', preloved: 'vinted-scraper',
+  indiamart: 'indiamart-scraper', gst: 'indiamart-scraper', manufacturers: 'indiamart-scraper',
+  stockout: 'map-stock-monitor', stockouts: 'map-stock-monitor', reseller: 'map-stock-monitor', resellers: 'map-stock-monitor',
+  violation: 'code-violations-radar', violations: 'code-violations-radar', enforcement: 'code-violations-radar',
+  soc: 'trust-center-monitor', soc2: 'trust-center-monitor', iso27001: 'trust-center-monitor', subprocessors: 'trust-center-monitor', subprocessor: 'trust-center-monitor',
+  changelog: 'saas-pricing-changelog', changelogs: 'saas-pricing-changelog', saas: 'saas-pricing-changelog',
+  sponsor: 'sponsor-intelligence', sponsors: 'sponsor-intelligence', sponsorship: 'sponsor-intelligence', sponsorships: 'sponsor-intelligence', promo: 'sponsor-intelligence',
+  ads: 'competitor-ads', ad: 'competitor-ads', creatives: 'competitor-ads', meta: 'meta-ad-library-scraper',
+  broadband: 'broadband-isp-comparator', isp: 'broadband-isp-comparator', isps: 'broadband-isp-comparator', internet: 'broadband-isp-comparator', fiber: 'broadband-isp-comparator', fibre: 'broadband-isp-comparator', wifi: 'broadband-isp-comparator',
+  jio: 'india-telecom-tariffs', airtel: 'india-telecom-tariffs', bsnl: 'india-telecom-tariffs', recharge: 'india-telecom-tariffs', tariff: 'india-telecom-tariffs', tariffs: 'india-telecom-tariffs', prepaid: 'india-telecom-tariffs', postpaid: 'india-telecom-tariffs',
+  electricity: 'energy-plans', energy: 'energy-plans', kwh: 'energy-plans', utility: 'energy-plans', utilities: 'energy-plans',
+  grid: 'grid-capacity-finder', interconnection: 'grid-capacity-finder', substation: 'grid-capacity-finder', substations: 'grid-capacity-finder', ercot: 'grid-capacity-finder', miso: 'grid-capacity-finder', caiso: 'grid-capacity-finder',
+  pipes: 'lead-pipes-tap-water', pipe: 'lead-pipes-tap-water', pfas: 'lead-pipes-tap-water',
+  drug: 'drug-prices', drugs: 'drug-prices', medicine: 'drug-prices', medicines: 'drug-prices', pharmacy: 'drug-prices', pharmacies: 'drug-prices',
+  surgery: 'medical-procedure-costs', surgeries: 'medical-procedure-costs', procedure: 'medical-procedure-costs', ivf: 'medical-procedure-costs', implant: 'medical-procedure-costs', implants: 'medical-procedure-costs',
+  layoffs: 'hiring-signals', bluesky: 'bluesky-scraper', spotify: 'spotify-scraper', soundcloud: 'soundcloud-scraper', vimeo: 'vimeo-scraper', arxiv: 'arxiv-scraper', pubmed: 'pubmed-scraper',
+  rightmove: 'rightmove-scraper', immobilienscout: 'immobilienscout24-scraper', propertyfinder: 'propertyfinder-scraper', seek: 'asia-pacific-jobs-scraper', naukri: 'naukri-jobs-scraper', indeed: 'indeed-jobs', glassdoor: 'glassdoor-jobs-scraper', dice: 'dice-jobs-scraper', wellfound: 'wellfound-jobs-scraper',
+};
+const PHRASES = [
+  ['hacker news', 'hacker-news-scraper'], ['show hn', 'hacker-news-scraper'], ['trust center', 'trust-center-monitor'], ['security review', 'trust-center-monitor'],
+  ['lead pipes', 'lead-pipes-tap-water'], ['lead pipe', 'lead-pipes-tap-water'], ['tap water', 'lead-pipes-tap-water'], ['water quality', 'lead-pipes-tap-water'], ['service line', 'lead-pipes-tap-water'],
+  ['code violations', 'code-violations-radar'], ['minimum advertised', 'map-stock-monitor'], ['out of stock', 'map-stock-monitor'], ['stock outs', 'map-stock-monitor'], ['map price', 'map-stock-monitor'],
+  ['competitor ads', 'competitor-ads'], ['ad library', 'competitor-ads'], ['google ads', 'google-ads-transparency-scraper'], ['facebook ads', 'meta-ad-library-scraper'], ['linkedin ads', 'linkedin-ad-library-scraper'], ['tiktok ads', 'tiktok-ad-library-scraper'],
+  ['podcast sponsors', 'sponsor-intelligence'], ['newsletter sponsors', 'sponsor-intelligence'], ['brand deals', 'sponsor-intelligence'],
+  ['pricing page', 'saas-pricing-changelog'], ['pricing pages', 'saas-pricing-changelog'], ['release notes', 'saas-pricing-changelog'],
+  ['interconnection queue', 'grid-capacity-finder'], ['grid capacity', 'grid-capacity-finder'], ['drug prices', 'drug-prices'], ['medical tourism', 'medical-procedure-costs'],
+  ['knee replacement', 'medical-procedure-costs'], ['hip replacement', 'medical-procedure-costs'], ['dental implants', 'medical-procedure-costs'], ['hair transplant', 'medical-procedure-costs'],
+  ['electricity plans', 'energy-plans'], ['energy plans', 'energy-plans'], ['gas plans', 'energy-plans'], ['internet providers', 'broadband-isp-comparator'], ['internet plans', 'broadband-isp-comparator'],
+  ['mobile plans', 'india-telecom-tariffs'], ['recharge plans', 'india-telecom-tariffs'], ['better business bureau', 'bbb-scraper'], ['second hand', 'vinted-scraper'],
+  ['github trending', 'github-scraper'], ['open source', 'github-scraper'], ['japan restaurants', 'tabelog-scraper'], ['indian suppliers', 'indiamart-scraper'], ['suppliers in india', 'indiamart-scraper'],
+  ['linkedin jobs', 'linkedin-jobs-scraper'], ['linkedin profiles', 'linkedin-profile-scraper'], ['youtube channels', 'youtube-scraper'], ['youtube videos', 'youtube-scraper'],
+];
+
 // ---------------------------------------------------------------- search index (/search.json)
 // What the command palette and the "what data do you need?" box search: every tool with its
 // words, the options of its select fields (countries, sources, topics...) and its main text field.
@@ -1967,18 +2016,51 @@ const searchIndex = {
   pages: [['Home', '/'], ['All tools', '/tools/'], ['Coverage map', '/#coverage'], ['Chain tools together', '/#compose'], ['Pricing and cost estimate', '/pricing.html'], ['Free datasets and samples', '/datasets.html'], ['Integrations: Clay, n8n, Make, Zapier, AI agents', '/integrations.html'], ['Use the tools in Clay', '/clay.html'], ['MCP server for AI agents', '/mcp.html'], ['Blog', '/blog/'], ['About', '/about.html'], ['Trade show exhibitor lists', '/leads/'], ['Custom data request', `mailto:${EMAIL}?subject=Custom%20data%20request`]],
   posts: POSTS.map((p) => [p.title, `/blog/${p.id}.html`]),
   countries: Object.fromEntries(Object.entries(WORLD.names).map(([c, nm]) => [nm.toLowerCase(), c])),
+  syn: Object.fromEntries(Object.entries(SYN_MORE).filter(([, n]) => byName.has(n))),
+  phr: PHRASES.filter(([, n]) => byName.has(n)),
 };
-writeFileSync(OUT('./search.json'), JSON.stringify(searchIndex));
+const searchJson = JSON.stringify(searchIndex);
+writeFileSync(OUT('./search.json'), searchJson);
+IDX_V = createHash('sha256').update(searchJson).digest('hex').slice(0, 10);
+for (const fp of NEEDS_IDX.splice(0)) fsWrite(fp, readFileSync(fp, 'utf8').replaceAll('data-idx="__IDXV__"', `data-idx="${IDX_V}"`));
 
 // ---------------------------------------------------------------- home
-const popular = allTools.slice().sort((x, y) => runs30Of(y.a) - runs30Of(x.a)).slice(0, 6);
+const popular = allTools.slice().sort((x, y) => runs30Of(y.a) - runs30Of(x.a)).slice(0, 8);
+// Topic cards: a short line and the icons of the most used tools, so a topic reads at a glance.
+// Lists name tools only once they are public.
+const USE_SHORT = {
+  jobs: 'Career sites of any company, LinkedIn, Indeed, Glassdoor and 25 more boards, with pay data.',
+  leads: 'Companies, contacts, trade-show exhibitors, local businesses and competitor ads.',
+  reviews: 'News, reviews, papers, YouTube, X, TikTok, Twitch, GitHub and more.',
+  gov: 'Tenders, grants, new laws, sanctions, recalls, alerts and city records.',
+  health: [['clinical-trials', 'clinical trials'], ['fda-device-clearances', 'FDA clearances'], ['npi-providers', 'US providers'], ['drug-prices', 'drug prices'], ['medical-procedure-costs', 'surgery costs abroad']],
+  commerce: 'Amazon, Walmart, Home Depot, MercadoLibre, wholesale suppliers and property.',
+  finance: 'Stock signals, smart money, SEC filings, prediction markets and funding rounds.',
+  sports: 'Scores, box scores, betting lines and lottery results.',
+  utilities: [['broadband-isp-comparator', 'internet providers'], ['india-telecom-tariffs', 'mobile plans'], ['energy-plans', 'energy plans'], ['grid-capacity-finder', 'grid capacity'], ['lead-pipes-tap-water', 'tap water']],
+  travel: 'Flights, hotels, Airbnb stays and public transit timetables.',
+};
+const blurbOf = (k) => {
+  const b = USE_SHORT[k];
+  if (!Array.isArray(b)) return b || '';
+  const ps = b.filter(([n]) => byName.has(n)).map(([, p]) => p);
+  return ps.length ? sentence(ps) : '';
+};
+const topicCards = () => USES.map(([k, icon, title]) => {
+  const cat = CATS.find(([c]) => c === k);
+  if (!cat) return '';
+  const tools = toolsOf(cat[2]).slice().sort((x, y) => runs30Of(y) - runs30Of(x));
+  const shown = tools.filter((a) => iconOf(a.name)).slice(0, 5);
+  const more = tools.length - shown.length;
+  return `      <a class="card topic" href="/tools/${k}/" data-k="${k}"><div class="topic-top">${ico(icon)}<span class="topic-n">${tools.length} tool${tools.length === 1 ? '' : 's'}</span></div><h3>${title}</h3><p>${esc(blurbOf(k))}</p><div class="stack" aria-hidden="true">${shown.map((a) => iconImg(a.name, 28)).join('')}${more > 0 ? `<span>+${more}</span>` : ''}</div></a>`;
+}).filter(Boolean).join('\n');
 const topicRuns = CATS.map(([k, , names]) => [k, toolsOf(names).reduce((s, a) => s + runs30Of(a), 0)]);
 const topicTotal = Math.max(1, topicRuns.reduce((s, [, r]) => s + r, 0));
 const EXAMPLES = ['jobs at stripe', 'tenders for solar in germany', 'trustpilot reviews of a competitor', 'new companies in norway', 'flats to rent in berlin', 'polymarket election odds', 'earthquake alerts', 'exhibitors at ism cologne'];
 const homeBody = `
 <section class="hero">
   <div class="wrap">
-    <h1>Web data for the job you have in mind</h1>
+    <h1>Web data for the job <span class="grad">you have in mind</span></h1>
     <p class="lead">${used} tools that turn public pages, registers and feeds into clean rows. Say what you need; get the tool, its price and a ready call.</p>
     <div class="intent" id="intent">
       <form class="intent-box" role="search" action="/tools/" onsubmit="return false">
@@ -1986,7 +2068,8 @@ const homeBody = `
         <input id="intent-q" type="search" placeholder="What data do you need?" aria-label="What data do you need?" autocomplete="off" enterkeyhint="search">
         <kbd>↵</kbd>
       </form>
-      <div class="intent-ex">Try: ${EXAMPLES.map((e) => `<button type="button" class="ex" data-ex="${esc(e)}">${esc(e)}</button>`).join('')}</div>
+      <div class="intent-ex"><span>Try:</span> ${EXAMPLES.map((e) => `<button type="button" class="ex" data-ex="${esc(e)}">${esc(e)}</button>`).join('')}</div>
+      <nav class="topic-jump" aria-label="Browse by topic"><span>Browse:</span> ${CATS.map(([k, l, ns]) => `<a href="/tools/${k}/" data-k="${k}">${esc(CAT_SHORT[k] || l)} <b>${ns.length}</b></a>`).join('')}</nav>
       <div class="intent-out" id="intent-out" hidden aria-live="polite"></div>
     </div>
     <ul class="proof" aria-label="In numbers">
@@ -2014,8 +2097,8 @@ const homeBody = `
 <section class="alt" id="uses" data-label="Topics">
   <div class="wrap">
     <div class="sec-head"><h2>Pick a topic</h2><p>The same clean fields every run, with only-new mode for daily feeds.</p></div>
-    <div class="grid">
-${useCards}
+    <div class="grid topics">
+${topicCards()}
     </div>
   </div>
 </section>

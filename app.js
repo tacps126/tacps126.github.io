@@ -64,12 +64,29 @@
   // ---- tools index: topic chips, filter, sort, count (?cat=jobs preselects)
   var cards = $$('[data-tool]'), chips = $$('.chip[data-cat]'), search = document.getElementById('search');
   var empty = document.getElementById('empty'), count = document.getElementById('count'), sortSel = document.getElementById('sort'), cat = 'all';
+  var resort = null;
+  // Relevance of a card to the filter words: a word that names the tool, then title, text, README words.
+  function rel(c, ws, phr) {
+    var t = IDX && IDX.byName[(c.getAttribute('href') || '').split('/')[2]];
+    if (!t) return 0;
+    var w = ' ' + t.w + ' ', k = ' ' + (t.k || '') + ' ', s = phr[t.n] ? 8 : 0, all = true;
+    ws.forEach(function (x) {
+      var p = x.length < 4 ? ' ' + x + ' ' : ' ' + x;
+      if (SYN[x] === t.n) s += 6; else if ((' ' + t.tl).indexOf(p.trimEnd ? p.trimEnd() : p) !== -1) s += 4; else if (w.indexOf(p) !== -1) s += 2; else if (k.indexOf(p) !== -1) s += 1; else if (!FILLER.test(x)) all = false;
+    });
+    return all || s >= 8 ? s + Math.log(1 + t.r) * 0.1 : 0;
+  }
   function apply() {
-    var q = (search && search.value || '').trim().toLowerCase(), shown = 0;
+    var q = (search && search.value || '').trim().toLowerCase(), shown = 0, ws = q && IDX ? tokens(q) : [], phr = ws.length ? phraseHits(ws, IDX) : {};
     cards.forEach(function (c) {
-      var ok = (cat === 'all' || c.dataset.cat === cat) && (!q || c.textContent.toLowerCase().indexOf(q) !== -1 || deep(c, q));
+      var inCat = cat === 'all' || c.dataset.cat === cat, sc = 0;
+      if (q && inCat) sc = IDX ? rel(c, ws, phr) : (c.textContent.toLowerCase().indexOf(q) !== -1 ? 1 : 0);
+      c._rel = sc;
+      var ok = inCat && (!q || sc > 0 || c.textContent.toLowerCase().indexOf(q) !== -1 || deep(c, q));
       c.hidden = !ok; if (ok) shown++;
     });
+    if (q && IDX && cards.length) { var g = cards[0].parentNode; cards.filter(function (c) { return !c.hidden; }).sort(function (a, b) { return (b._rel || 0) - (a._rel || 0); }).forEach(function (c) { g.appendChild(c); }); }
+    else if (!q && resort) resort();
     if (empty) empty.classList.toggle('show', shown === 0);
     if (count) count.textContent = shown + (shown === 1 ? ' tool' : ' tools');
   }
@@ -105,15 +122,16 @@
       store('sort', v);
     };
     var sv = store('sort'); if (sv && sortSel.querySelector('option[value="' + sv + '"]')) sortSel.value = sv;
-    sortSel.addEventListener('change', sortCards); sortCards();
+    sortSel.addEventListener('change', sortCards); sortCards(); resort = sortCards;
   }
   if (chips.length) { var m = /[?&]cat=([a-z]+)/.exec(location.search); pick(m && $('.chip[data-cat="' + m[1] + '"]') ? m[1] : 'all'); }
 
   // ---- search index, loaded on first use
   var IDX = null, idxWait = null;
+  var IDXV = (document.querySelector('script[data-idx]') || { dataset: {} }).dataset.idx || '';
   function index() {
     if (IDX) return Promise.resolve(IDX);
-    if (!idxWait) idxWait = fetch('/search.json').then(function (r) { return r.json(); }).then(function (j) {
+    if (!idxWait) idxWait = fetch('/search.json' + (IDXV ? '?v=' + IDXV : '')).then(function (r) { return r.json(); }).then(function (j) {
       IDX = j;
       IDX.byName = {}; IDX.df = {};
       j.tools.forEach(function (t) { IDX.byName[t.n] = t; t.ws = t.w.split(' '); t.tl = t.t.toLowerCase(); t.kw = t.k ? t.k.split(' ') : []; t.kw.concat(t.ws).forEach(function (w) { IDX.df[w] = (IDX.df[w] || 0) + 1; }); });
@@ -121,6 +139,9 @@
       IDX.countries.eu = 'EU'; IDX.countries.europe = 'EU'; IDX.countries['european union'] = 'EU'; IDX.countries.usa = 'US'; IDX.countries.uk = 'GB'; IDX.countries.us = 'US'; IDX.countries.america = 'US'; IDX.countries.britain = 'GB'; IDX.countries.england = 'GB';
       IDX.cnames.push('usa', 'uk', 'america', 'britain', 'england', 'european union', 'europe', 'eu');
       IDX.cnames.sort(function (a, b) { return b.length - a.length; });
+      Object.keys(j.syn || {}).forEach(function (w) { SYN[w] = j.syn[w]; });
+      IDX.phr = j.phr || [];
+      IDX.vocab = Object.keys(SYN).concat(Object.keys(IDX.df)).filter(function (w) { return w.length >= 4 && !/\d/.test(w); });
       return IDX;
     });
     return idxWait;
@@ -167,13 +188,43 @@
   };
   var FILLER = /^(find|show|get|list|me|all|in|at|of|to|near|about|on|by|from|for|the|a|an|with|top|best|every|latest|new|recent|data|scrape|scraper|i|need|want|who|what|which|are|is|and|or|my|our|some|any|please|give|lookup|look|up|selling|sell|sells|sold|check|posts|results|people|someone|via|using|how|much|many|does|cost)$/;
   function wordsOf(s) { return s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean); }
+  // Typo tolerance: an unknown word of 5+ letters becomes the closest known word one edit away
+  // (two for long words), so "resturant", "tendors" and "electrcity" still find their tool.
+  function near(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return false;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i]; var low = i;
+      for (j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (cur[j] < low) low = cur[j]; }
+      if (low > max) return false;
+      prev = cur;
+    }
+    return prev[b.length] <= max;
+  }
+  var fixed = {};
+  function fix(w) {
+    if (!IDX || w.length < 5 || SYN[w] || IDX.df[w] || FILLER.test(w)) return w;
+    if (w in fixed) return fixed[w];
+    var max = w.length >= 8 ? 2 : 1, best = w;
+    for (var i = 0; i < IDX.vocab.length; i++) { var v = IDX.vocab[i]; if (v[0] === w[0] && near(w, v, max)) { best = v; if (SYN[v]) break; } }
+    return (fixed[w] = best);
+  }
+  function tokens(q) { return wordsOf(q).map(fix); }
+  // Two-word phrases that name one tool ("hacker news", "lead pipes", "competitor ads").
+  function phraseHits(toks, I) {
+    var t = ' ' + toks.join(' ') + ' ', hits = {};
+    (I.phr || []).forEach(function (p) { if (t.indexOf(' ' + p[0] + ' ') !== -1) hits[p[1]] = p[0].split(' '); });
+    return hits;
+  }
   function match(q, I) {
-    var raw = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ') + ' ', toks = wordsOf(q), country = null;
+    var raw = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ') + ' ', toks = tokens(q), country = null, phr = phraseHits(toks, I);
     for (var i = 0; i < I.cnames.length; i++) { if (raw.indexOf(' ' + I.cnames[i] + ' ') !== -1) { country = [I.cnames[i], I.countries[I.cnames[i]]]; break; } }
     var cw = country ? wordsOf(country[0]) : [];
     var firstSyn = toks.filter(function (w) { return SYN[w] && I.byName[SYN[w]]; })[0];
     var ranked = I.tools.map(function (t) {
       var s = 0, fill = {}, usedTok = {};
+      if (phr[t.n]) { s += 14; phr[t.n].forEach(function (w) { usedTok[w] = 1; }); }
       toks.forEach(function (w) {
         if (SYN[w] === t.n) { s += w === firstSyn ? 11 : 9; if (t.ws.indexOf(w) !== -1 || t.tl.indexOf(w) !== -1) usedTok[w] = 1; else usedTok[w] = 'subject'; }
         else if (SYN[w] && I.byName[SYN[w]] && t.n.indexOf(SYN[w].split('-')[0]) === 0) s += 2;
@@ -289,7 +340,7 @@
   function palClose() { if (!pal) return; pal.hidden = true; root.classList.remove('pal-on'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
   function palRender() {
     if (!IDX) return;
-    var q = palIn.value.trim().toLowerCase(), ws = wordsOf(q), out = [];
+    var ws = tokens(palIn.value.trim()), q = ws.join(' '), out = [], phr = phraseHits(ws, IDX);
     var score = function (text) {
       if (!q) return 1;
       var t = ' ' + text.toLowerCase().replace(/[^a-z0-9]+/g, ' '), s = 0;
@@ -305,7 +356,7 @@
       var rare = hits.filter(function (w) { return SYN[w] === t.n || (IDX.df[w] || 9) <= 3; }).length;
       return hits.length === ws.length ? 3 + rare * 2 + (hits.length - rare) * 0.5 : rare * 2.5;
     };
-    IDX.tools.forEach(function (t) { var s = score(t.t + ' ' + t.n) * 2 + (q ? score(t.w) * 0.6 : 0) + kscore(t); if (s > 0) out.push({ k: 'tool', s: s + Math.log(1 + t.r) * (q ? 0.15 : 1), t: t }); });
+    IDX.tools.forEach(function (t) { var s = score(t.t + ' ' + t.n) * 2 + (q ? score(t.w) * 0.6 : 0) + kscore(t) + (phr[t.n] ? 8 : 0); if (s > 0) out.push({ k: 'tool', s: s + Math.log(1 + t.r) * (q ? 0.15 : 1), t: t }); });
     IDX.tools.forEach(function (t) { t.m.forEach(function (m) { var s = q ? score(m.replace(/_/g, ' ')) : 0; if (s > 2) out.push({ k: 'mcp', s: s, t: t, m: m }); }); });
     IDX.pages.forEach(function (p) { var s = score(p[0]); if (s > 0) out.push({ k: 'page', s: q ? s + 1 : 0.5, p: p }); });
     IDX.posts.forEach(function (p) { var s = q ? score(p[0]) : 0; if (s > 2) out.push({ k: 'post', s: s, p: p }); });

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Podcast Scraper - Apple Charts, Host Emails, Episodes</title>
 <meta name="description" content="Podcasts from Apple search and top charts (any country, genre): owner name and email, website, episodes, last post, frequency.">
-<meta name="keywords" content="Reviews, news, research and social">
+<meta name="keywords" content="podcast scraper, Apple Podcasts charts, podcast host email, podcast directory export, podcast guest outreach, Reviews, news, research and social">
 <link rel="canonical" href="https://tacps126.github.io/tools/podcasts/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="color-scheme" content="light dark">
@@ -31,9 +31,9 @@
 <meta name="twitter:image" content="https://tacps126.github.io/og/podcasts.jpg?v=f12b63a5af">
 <link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
-<link rel="stylesheet" href="/style.css?v=5898195aee">
+<link rel="stylesheet" href="/style.css?v=a80f846d64">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Podcast Scraper: Apple Charts, Shows, Hosts & Episodes","alternateName":"podcasts","applicationCategory":"DeveloperApplication","applicationSubCategory":"Reviews, news, research and social","operatingSystem":"Web, API (Apify)","url":"https://tacps126.github.io/tools/podcasts/","sameAs":"https://apify.com/tacps126/podcasts","installUrl":"https://apify.com/tacps126/podcasts","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-HJbTZWHCSge5dWf7M-KiqIffkuro-podcasts.png","screenshot":"https://tacps126.github.io/og/podcasts.jpg?v=f12b63a5af","description":"Podcasts from Apple Podcasts search, top charts (any country and genre) and links, with each show's owner name and email, website, language, categories, episode count, posting frequency and last episode, plus episodes with audio and transcript links.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.004","priceCurrency":"USD","url":"https://apify.com/tacps126/podcasts","description":"$4 per 1,000, pay per podcast"},"featureList":["title, author, appleId, appleUrl, feedUrl, artwork: The show","ownerName, ownerEmail, website: Who runs it and how to reach them (as published in the feed)","genre, genres, categories, language, explicit, country: What it is","episodeCount, firstEpisodeDate, lastEpisodeDate, averageDaysBetweenEpisodes: How active it is","source, rank: Which search or chart found it, and its position","Episodes: title, publishedAt, durationSeconds, episode, season, description, audioUrl, transcriptUrl: With Include episodes"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Podcast Scraper: Apple Charts, Shows, Hosts & Episodes","alternateName":"podcasts","applicationCategory":"DeveloperApplication","applicationSubCategory":"Reviews, news, research and social","operatingSystem":"Web, API (Apify)","keywords":"podcast scraper, Apple Podcasts charts, podcast host email, podcast directory export, podcast guest outreach","url":"https://tacps126.github.io/tools/podcasts/","sameAs":"https://apify.com/tacps126/podcasts","installUrl":"https://apify.com/tacps126/podcasts","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-HJbTZWHCSge5dWf7M-KiqIffkuro-podcasts.png","screenshot":"https://tacps126.github.io/og/podcasts.jpg?v=f12b63a5af","description":"Podcasts from Apple Podcasts search, top charts (any country and genre) and links, with each show's owner name and email, website, language, categories, episode count, posting frequency and last episode, plus episodes with audio and transcript links.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-06","offers":{"@type":"Offer","price":"0.004","priceCurrency":"USD","url":"https://apify.com/tacps126/podcasts","description":"$4 per 1,000, pay per podcast"},"featureList":["title, author, appleId, appleUrl, feedUrl, artwork: The show","ownerName, ownerEmail, website: Who runs it and how to reach them (as published in the feed)","genre, genres, categories, language, explicit, country: What it is","episodeCount, firstEpisodeDate, lastEpisodeDate, averageDaysBetweenEpisodes: How active it is","source, rank: Which search or chart found it, and its position","Episodes: title, publishedAt, durationSeconds, episode, season, description, audioUrl, transcriptUrl: With Include episodes"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Reviews, news, research and social","item":"https://tacps126.github.io/tools/reviews/"},{"@type":"ListItem","position":4,"name":"Podcast Scraper: Apple Charts, Shows, Hosts & Episodes","item":"https://tacps126.github.io/tools/podcasts/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where do the podcasts come from?","acceptedAnswer":{"@type":"Answer","text":"Apple Podcasts search, top charts for 19 genres in any Apple country, and links, enriched from each show's own RSS feed."}},{"@type":"Question","name":"Does it give contact emails?","acceptedAnswer":{"@type":"Answer","text":"Yes, the owner email the publisher put in the show's RSS feed. Filter to shows with an email only."}},{"@type":"Question","name":"Can I find active shows only?","acceptedAnswer":{"@type":"Answer","text":"Yes: minimum episodes, posted in the last N days, language and no explicit content."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"$4 per 1,000 podcasts and $1 per 1,000 episodes, plus a small start fee per run."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does Podcast Scraper return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including title, author, appleId, appleUrl, feedUrl, artwork, ownerName, ownerEmail, website, genre, genres, categories, language, explicit, country, episodeCount, firstEpisodeDate, lastEpisodeDate, averageDaysBetweenEpisodes, source, rank, Episodes: title, publishedAt, durationSeconds, episode, season, description, audioUrl, transcriptUrl. Download as JSON, CSV, Excel or XML."}},{"@type":"Question","name":"Can an AI agent use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. The webdata-tools-mcp server exposes it to Claude, Cursor and other MCP clients as search_podcasts."}},{"@type":"Question","name":"Can it run on a schedule and return only new results?","acceptedAnswer":{"@type":"Answer","text":"Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input."}}]}</script>
 </head>
@@ -202,6 +202,18 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
 </section>
 
 
+<section class="alt" id="uses" data-label="Use cases">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Use cases</span><h2>What people use Podcast Scraper for</h2></div>
+    <div class="uses-grid">
+      <ul class="uses"><li>Find podcasts to pitch as a guest</li><li>Sponsorship prospect lists</li><li>Podcast market research</li></ul>
+      <div>
+        <h3 class="terms-h">Also searched as</h3><p class="terms"><a class="xchip" href="/tools/?q=podcast%20scraper">podcast scraper</a> <a class="xchip" href="/tools/?q=Apple%20Podcasts%20charts">Apple Podcasts charts</a> <a class="xchip" href="/tools/?q=podcast%20host%20email">podcast host email</a> <a class="xchip" href="/tools/?q=podcast%20directory%20export">podcast directory export</a> <a class="xchip" href="/tools/?q=podcast%20guest%20outreach">podcast guest outreach</a></p>
+        <h3 class="terms-h">Categories</h3><p class="terms"><a class="xchip" href="/tools/reviews/">Reviews, news, research and social</a> <span class="xchip">Social media</span> <span class="xchip">Lead generation</span> <span class="xchip">Automation</span></p>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 <footer>
   <div class="wrap">
@@ -251,7 +263,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     </div>
   </div>
 </footer>
-<script src="/app.js?v=d4432e2a77" defer></script>
+<script src="/app.js?v=7dd55b6eb4" data-idx="5f36ad6eb3" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>
