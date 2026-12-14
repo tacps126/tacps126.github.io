@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BBB Scraper: Business Profiles, Ratings, Reviews</title>
+<meta name="description" content="Scrape Better Business Bureau profiles, accreditation, BBB ratings, phone numbers, websites, addresses, reviews and complaints with search filters and.">
+<meta name="keywords" content="Leads, events and contacts">
+<link rel="canonical" href="https://tacps126.github.io/tools/bbb-scraper/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0e1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tacps126">
+<meta property="og:title" content="BBB Scraper: Business Profiles, Ratings, Reviews | tacps126">
+<meta property="og:description" content="Scrape Better Business Bureau profiles, accreditation, BBB ratings, phone numbers, websites, addresses, reviews and complaints with search filters and only-new alerts. $1 per 1,000.">
+<meta property="og:url" content="https://tacps126.github.io/tools/bbb-scraper/">
+<meta property="og:image" content="https://tacps126.github.io/og/bbb-scraper.jpg?v=8d6dc76323">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="BBB Scraper: Better Business Bureau (BBB) business leads, ratings, accreditation status, phone numbers, addresses, coordinates and...">
+<meta property="og:updated_time" content="2026-12-14">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BBB Scraper: Business Profiles, Ratings, Reviews | tacps126">
+<meta name="twitter:description" content="Scrape Better Business Bureau profiles, accreditation, BBB ratings, phone numbers, websites, addresses, reviews and complaints with search filters and only-new alerts. $1 per 1,000.">
+<meta name="twitter:image" content="https://tacps126.github.io/og/bbb-scraper.jpg?v=8d6dc76323">
+<link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
+<link rel="stylesheet" href="/style.css?v=5898195aee">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BBB Scraper","alternateName":"bbb-scraper","applicationCategory":"DeveloperApplication","applicationSubCategory":"Leads, events and contacts","operatingSystem":"Web, API (Apify)","url":"https://tacps126.github.io/tools/bbb-scraper/","sameAs":"https://apify.com/tacps126/bbb-scraper","installUrl":"https://apify.com/tacps126/bbb-scraper","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-hFieNIet75LE2XuIu-TKU4jqGd51-bbb-scraper.png","screenshot":"https://tacps126.github.io/og/bbb-scraper.jpg?v=8d6dc76323","description":"Better Business Bureau (BBB) business leads, ratings, accreditation status, phone numbers, addresses, coordinates and categories by keyword and location.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-14","offers":{"@type":"Offer","price":"0.001","priceCurrency":"USD","url":"https://apify.com/tacps126/bbb-scraper","description":"$1 per 1,000, pay per result"},"featureList":["name: Business","bbbRating: BBB Rating","isAccredited: Accredited","phone: Phone","city: City","stateCode: State","primaryCategory: Category","profileUrl: Profile URL"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Leads, events and contacts","item":"https://tacps126.github.io/tools/leads/"},{"@type":"ListItem","position":4,"name":"BBB Scraper","item":"https://tacps126.github.io/tools/bbb-scraper/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does BBB Scraper cost?","acceptedAnswer":{"@type":"Answer","text":"$1 per 1,000, charged only for results returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does BBB Scraper return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including name, bbbRating, isAccredited, phone, city, stateCode, primaryCategory, profileUrl. Download as JSON, CSV, Excel or XML."}},{"@type":"Question","name":"Can it run on a schedule and return only new results?","acceptedAnswer":{"@type":"Answer","text":"Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 163 tools</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="/tools/" aria-current="page">Tools</a>
+      <a href="/#coverage">Coverage</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/integrations.html">Integrations</a>
+      <a href="/mcp.html">AI agents</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/tools/">Tools</a><span>/</span><a href="/tools/leads/">Leads, events and contacts</a></nav>
+    <div class="th">
+      <img class="th-ico" src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-hFieNIet75LE2XuIu-TKU4jqGd51-bbb-scraper.png" alt="BBB Scraper icon" width="64" height="64" decoding="async" onerror="this.onerror=null;this.src='/icons/bbb-scraper.png'">
+      <div>
+        <h1>BBB Scraper</h1>
+        <p class="lead">Better Business Bureau (BBB) business leads, ratings, accreditation status, phone numbers, addresses, coordinates and categories by keyword and location.</p>
+      </div>
+    </div>
+    <div class="facts"><span class="pchip"><b>$1 per 1,000</b> result</span><span class="fact">updated 2026-12-14</span></div>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apify.com/tacps126/bbb-scraper" rel="noopener">Run it on Apify</a>
+      <a class="btn" href="#try">Build the input</a>
+      <a class="btn ghost" href="#output">See the output</a>
+      
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<section id="try" data-label="Try it">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Try it</span><h2>Build the input, get the call</h2><p>Change any field; the code on the right follows. Copy it, or run the same input on Apify.</p></div>
+    <div class="tool-grid">
+      <form class="tform" id="tform" data-actor="bbb-scraper" data-unit="0.001" data-what="result" data-max="maxItems" data-start="{}" autocomplete="off">
+<div class="f" data-k="searchTerms" data-kind="list" data-def="[&quot;plumber&quot;]"><label for="f-searchTerms"><span class="fl">Search terms</span></label><textarea id="f-searchTerms" rows="2" placeholder="One per line"></textarea><p class="fh">Business types, categories, or keywords to search on BBB.org.</p></div>
+<div class="f" data-k="location" data-kind="str" data-def="&quot;Los Angeles, CA&quot;"><label for="f-location"><span class="fl">Location</span></label><input id="f-location" type="text" value="" placeholder="Los Angeles, CA"><p class="fh">City, state, or ZIP/postal code to search around (e.g. &quot;Austin, TX&quot; or &quot;10001&quot;).</p></div>
+<div class="f" data-k="locations" data-kind="list"><label for="f-locations"><span class="fl">Multiple locations</span></label><textarea id="f-locations" rows="2" placeholder="One per line"></textarea><p class="fh">Optional list of locations to search across. Overrides the single Location field when provided.</p></div>
+<div class="f" data-k="country" data-kind="str" data-def="&quot;USA&quot;"><label for="f-country"><span class="fl">Country</span></label><select id="f-country"><option value="USA" selected>United States (USA)</option><option value="CAN">Canada (CAN)</option></select><p class="fh">Country filter for BBB directory searches.</p></div>
+<div class="f" data-k="sort" data-kind="str" data-def="&quot;Relevance&quot;"><label for="f-sort"><span class="fl">Sort order</span></label><select id="f-sort"><option value="Relevance" selected>Relevance</option><option value="Rating">Rating</option><option value="Distance">Distance</option></select><p class="fh">How to order BBB search results.</p></div>
+<div class="f" data-k="distance" data-kind="int"><label for="f-distance"><span class="fl">Search radius (miles)</span></label><input id="f-distance" type="number" inputmode="numeric" min="1" max="500" value="" placeholder=""><p class="fh">Optional search radius in miles around the target location.</p></div>
+<div class="f" data-k="startUrls" data-kind="list"><label for="f-startUrls"><span class="fl">Start URLs</span></label><textarea id="f-startUrls" rows="2" placeholder="One per line"></textarea><p class="fh">Direct BBB.org search URLs to scrape instead of or in addition to search terms.</p></div>
+<details class="more"><summary>Filters</summary><div class="f f-bool" data-k="accreditedOnly" data-kind="bool" data-def="false"><label class="sw" for="f-accreditedOnly"><input type="checkbox" id="f-accreditedOnly"><span class="sw-ui" aria-hidden="true"></span><span class="fl">BBB Accredited only</span></label><p class="fh">Only return BBB Accredited businesses.</p></div>
+<div class="f" data-k="bbbRatings" data-kind="list"><label for="f-bbbRatings"><span class="fl">BBB ratings</span></label><textarea id="f-bbbRatings" rows="2" placeholder="One per line"></textarea><p class="fh">Only keep businesses matching these BBB letter grades (e.g. &quot;A+&quot;, &quot;A&quot;, &quot;B+&quot;).</p></div>
+<div class="f f-bool" data-k="onlyWithPhone" data-kind="bool" data-def="false"><label class="sw" for="f-onlyWithPhone"><input type="checkbox" id="f-onlyWithPhone"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Only with phone number</span></label><p class="fh">Skip businesses that do not list a phone number.</p></div>
+<div class="f" data-k="includeKeywords" data-kind="list"><label for="f-includeKeywords"><span class="fl">Include keywords</span></label><textarea id="f-includeKeywords" rows="2" placeholder="One per line"></textarea><p class="fh">Only keep businesses whose name, category, or address matches at least one keyword.</p></div>
+<div class="f" data-k="excludeKeywords" data-kind="list"><label for="f-excludeKeywords"><span class="fl">Exclude keywords</span></label><textarea id="f-excludeKeywords" rows="2" placeholder="One per line"></textarea><p class="fh">Skip businesses whose name, category, or address contains any of these keywords.</p></div>
+<div class="f f-bool" data-k="excludeEmptyFields" data-kind="bool" data-def="false"><label class="sw" for="f-excludeEmptyFields"><input type="checkbox" id="f-excludeEmptyFields"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Omit empty fields</span></label><p class="fh">Remove null or empty fields from each output item.</p></div></details>
+<details class="more"><summary>Monitoring</summary><div class="f f-bool" data-k="onlyNew" data-kind="bool" data-def="false"><label class="sw" for="f-onlyNew"><input type="checkbox" id="f-onlyNew"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Only new businesses</span></label><p class="fh">Only output businesses not seen in earlier runs with the same monitorName.</p></div>
+<div class="f" data-k="maxItems" data-kind="int" data-def="30"><label for="f-maxItems"><span class="fl">Max items</span></label><input id="f-maxItems" type="number" inputmode="numeric" min="1" max="1000" value="30" placeholder="30"><p class="fh">Maximum number of businesses to return.</p></div></details>
+        <div class="tf-actions"><button class="btn small" type="button" id="tf-reset">Back to the example</button><button class="btn small ghost" type="button" id="tf-share">Copy link to this input</button></div>
+      </form>
+      <aside class="tcode">
+        <div class="tabs" role="tablist" data-tabs><button class="tab" role="tab" type="button" data-lang="curl" aria-selected="true">curl</button><button class="tab" role="tab" type="button" data-lang="python" aria-selected="false">Python</button><button class="tab" role="tab" type="button" data-lang="js" aria-selected="false">JavaScript</button><button class="tab" role="tab" type="button" data-lang="mcp" aria-selected="false">AI agent</button></div>
+        <div class="panel"><div class="code">
+  <div class="code-top"><span>terminal</span><button class="copy" type="button">Copy</button></div>
+  <pre>curl -X POST \
+  &quot;https://api.apify.com/v2/acts/tacps126~bbb-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{}'</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>Python · pip install apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;tacps126/bbb-scraper&quot;).call(run_input={})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>JavaScript · npm i apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+const run = await client.actor('tacps126/bbb-scraper').call({});
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>MCP</span><button class="copy" type="button">Copy</button></div>
+  <pre># Apify's hosted MCP server, with this tool only
+https://mcp.apify.com?tools=tacps126/bbb-scraper</pre>
+</div></div>
+        <p class="cost" id="tf-cost">Up to 30 results: at most $0.03, on Apify's free plan.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="output" data-label="Output">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Output</span><h2>What you get back</h2><p>The fields every row has.</p></div>
+    <div class="out-grid one">
+      
+      <div class="table-wrap fields"><table><thead><tr><th>Field</th><th>What it holds</th></tr></thead><tbody><tr><td><code>name</code></td><td>Business</td></tr><tr><td><code>bbbRating</code></td><td>BBB Rating</td></tr><tr><td><code>isAccredited</code></td><td>Accredited</td></tr><tr><td><code>phone</code></td><td>Phone</td></tr><tr><td><code>city</code></td><td>City</td></tr><tr><td><code>stateCode</code></td><td>State</td></tr><tr><td><code>primaryCategory</code></td><td>Category</td></tr><tr><td><code>profileUrl</code></td><td>Profile URL</td></tr></tbody></table></div>
+    </div>
+    <p class="note">Download as JSON, CSV, Excel or XML from the run, or have it sent to Google Sheets, Slack or a webhook.</p>
+  </div>
+</section>
+
+<section id="guide" data-label="Guide">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Guide</span><h2>How BBB Scraper works</h2><p>Inputs, options and tips, from the tool's own documentation.</p></div>
+    <article class="post guide" id="guide-body"><p>Extract verified business leads, BBB letter ratings, accreditation status, phone numbers, street addresses, coordinates, and business categories from the Better Business Bureau (BBB.org) across the United States and Canada.</p>
+<h3 id="g-what-it-extracts">What it extracts</h3>
+<p>Each dataset row represents one business listing from BBB:</p>
+<ul><li><strong>Identity</strong>: <code>businessId</code>, <code>bbbId</code>, <code>name</code>, <code>profileUrl</code>, <code>logoUrl</code></li><li><strong>Contact &amp; location</strong>: <code>phone</code>, <code>address</code>, <code>city</code>, <code>stateCode</code>, <code>zipCode</code>, <code>latitude</code>, <code>longitude</code>, <code>distance</code></li><li><strong>Trust &amp; ratings</strong>: <code>bbbRating</code> (e.g. <code>A+</code>, <code>A</code>, <code>B</code>), <code>ratingScore</code>, <code>isAccredited</code>, <code>isCharity</code>, <code>bbbOfficeName</code></li><li><strong>Categories &amp; actions</strong>: <code>primaryCategory</code>, <code>categories</code>, <code>requestQuoteUrl</code>, <code>scrapedAt</code></li></ul>
+<h3 id="g-key-features">Key features</h3>
+<ul><li><strong>Multi-term &amp; multi-location search</strong>: Run multiple <code>searchTerms</code> across one <code>location</code> or a list of <code>locations</code> in <code>USA</code> or <code>CAN</code>.</li><li><strong>Direct URL support</strong>: Pass any <code>bbb.org</code> search URL in <code>startUrls</code>.</li><li><strong>Lead quality filters</strong>: Filter by <code>accreditedOnly</code>, <code>bbbRatings</code> (e.g. <code>[&quot;A+&quot;, &quot;A&quot;]</code>), <code>onlyWithPhone</code>, <code>includeKeywords</code>, and <code>excludeKeywords</code>.</li><li><strong>Incremental monitoring</strong>: Turn on <code>onlyNew</code> with a <code>monitorName</code> to receive only newly discovered businesses on scheduled runs.</li><li><strong>Clean output</strong>: Enable <code>excludeEmptyFields</code> to omit null or empty fields, and optionally deliver results to Slack, Discord, a webhook, or Google Sheets.</li></ul></article>
+    <button class="btn small guide-more" type="button" hidden>Read the whole guide</button>
+  </div>
+</section>
+
+<section class="alt" id="faq" data-label="Questions">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="sec-num">Questions</span><h2>Questions about BBB Scraper</h2></div>
+    <div class="faq"><details open><summary>How much does BBB Scraper cost?</summary><p>$1 per 1,000, charged only for results returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying.</p></details><details><summary>Do I need to write code?</summary><p>No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript.</p></details><details><summary>What does BBB Scraper return?</summary><p>Every row has the same fields, including name, bbbRating, isAccredited, phone, city, stateCode, primaryCategory, profileUrl. Download as JSON, CSV, Excel or XML.</p></details><details><summary>Can it run on a schedule and return only new results?</summary><p>Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input.</p></details></div>
+  </div>
+</section>
+<section id="pairs" data-label="Pairs well">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2></div>
+    <div class="grid">
+
+      <a class="card link" href="/tools/exhibition-scraper/"><span class="why">Also in leads</span><h3>Trade Show Exhibitor List Scraper - Emails &amp; Booths</h3><p>Exhibitor lists from 91 trade shows (MEDICA, SEMA, NAB, IMTS, WTM, Automechanika, ISH, World Health Expo..)...</p></a>
+      <a class="card link" href="/tools/luma-events-scraper/"><span class="why">Also in leads</span><h3>Luma Events Scraper</h3><p>Upcoming Luma (lu.ma) events by city, category, keyword or calendar link: name, date, venue with coordinates,...</p></a>
+      <a class="card link" href="/tools/eventbrite-events-scraper/"><span class="why">Also in leads</span><h3>Eventbrite Scraper</h3><p>Eventbrite events by keyword and city, or from any Eventbrite search or event link: name, date, venue and...</p></a>
+    </div>
+  </div>
+</section>
+
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="34" height="34"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
+        <p>Web data tools that gather, clean and enrich public data: jobs, leads, research, markets and public records. Pay per result on Apify, or call them from an AI agent.</p>
+        <p><a href="mailto:tacps126@gmail.com">tacps126@gmail.com</a><br><a href="mailto:tacps126@gmail.com?subject=Custom%20data%20request">Ask for a custom dataset</a></p>
+      </div>
+      <nav aria-label="Topics"><p class="foot-h">Topics</p><ul>
+        <li><a href="/tools/jobs/">Jobs</a></li>
+        <li><a href="/tools/leads/">Leads</a></li>
+        <li><a href="/tools/reviews/">Reviews and research</a></li>
+        <li><a href="/tools/gov/">Government</a></li>
+        <li><a href="/tools/health/">Health</a></li>
+        <li><a href="/tools/commerce/">Commerce</a></li>
+        <li><a href="/tools/finance/">Finance</a></li>
+        <li><a href="/tools/sports/">Sports</a></li>
+        <li><a href="/tools/utilities/">Utilities</a></li>
+        <li><a href="/tools/travel/">Travel</a></li>
+      </ul></nav>
+      <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
+        <li><a href="/tools/">All tools</a></li>
+        <li><a href="/#coverage">Coverage map</a></li>
+        <li><a href="/#compose">Chain tools</a></li>
+        <li><a href="/leads/">Trade show exhibitor lists</a></li>
+        <li><a href="/pricing.html">Pricing</a></li>
+        <li><a href="/datasets.html">Free datasets</a></li>
+        <li><a href="/integrations.html">Integrations</a></li>
+        <li><a href="/clay.html">Use with Clay</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul></nav>
+      <nav aria-label="Developers"><p class="foot-h">Developers</p><ul>
+        <li><a href="https://apify.com/tacps126">Tools on Apify</a></li>
+        <li><a href="/mcp.html">MCP server</a></li>
+        <li><a href="https://github.com/tacps126/apify-data-recipes">Code recipes</a></li>
+        <li><a href="https://github.com/tacps126/webdata-tools-mcp">GitHub</a></li>
+        <li><a href="https://www.npmjs.com/package/webdata-tools-mcp">npm</a></li>
+        <li><a href="https://smithery.ai/servers/tacps126/webdata-tools-mcp">Smithery</a></li>
+        <li><a href="https://glama.ai/mcp/servers/tacps126/webdata-tools-mcp">Glama</a></li>
+      </ul></nav>
+    </div>
+    <div class="foot-base">
+      <p class="fine" id="data-use">The tools read publicly available pages. You are responsible for following each site's terms and the law that applies to you (GDPR, CAN-SPAM) when you use the data. Prices are per result on Apify and can change; each tool's Apify page is the source of truth.</p>
+      <p class="fine">&copy; 2026 Tapaswai Choudhary</p>
+    </div>
+  </div>
+</footer>
+<script src="/app.js?v=d4432e2a77" defer></script>
+<script src="/tool.js?v=a64914dde6" defer></script>
+</body>
+</html>

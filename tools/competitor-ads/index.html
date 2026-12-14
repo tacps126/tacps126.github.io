@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitor Ads Scraper: Google, Meta, LinkedIn, TikTok</title>
+<meta name="description" content="Scrape competitor ads from the Google, Meta, LinkedIn and TikTok ad libraries in one run: text, media, landing pages, dates, reach and targeting.">
+<meta name="keywords" content="Leads, events and contacts">
+<link rel="canonical" href="https://tacps126.github.io/tools/competitor-ads/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0e1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tacps126">
+<meta property="og:title" content="Competitor Ads Scraper: Google, Meta, LinkedIn, TikTok">
+<meta property="og:description" content="Scrape competitor ads from the Google, Meta, LinkedIn and TikTok ad libraries in one run: text, media, landing pages, dates, reach and targeting. By brand or domain. From $0.40/1k.">
+<meta property="og:url" content="https://tacps126.github.io/tools/competitor-ads/">
+<meta property="og:image" content="https://tacps126.github.io/og/competitor-ads.jpg?v=5e0362a5ca">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="Competitor Ads: Google, Meta, LinkedIn &amp; TikTok: Competitor ads from the Google Ads Transparency Center and the Meta Ad Library in one run: ad text, images, videos,...">
+<meta property="og:updated_time" content="2026-12-01">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Competitor Ads Scraper: Google, Meta, LinkedIn, TikTok">
+<meta name="twitter:description" content="Scrape competitor ads from the Google, Meta, LinkedIn and TikTok ad libraries in one run: text, media, landing pages, dates, reach and targeting. By brand or domain. From $0.40/1k.">
+<meta name="twitter:image" content="https://tacps126.github.io/og/competitor-ads.jpg?v=5e0362a5ca">
+<link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
+<link rel="stylesheet" href="/style.css?v=5898195aee">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Competitor Ads: Google, Meta, LinkedIn & TikTok","alternateName":"competitor-ads","applicationCategory":"DeveloperApplication","applicationSubCategory":"Leads, events and contacts","operatingSystem":"Web, API (Apify)","url":"https://tacps126.github.io/tools/competitor-ads/","sameAs":"https://apify.com/tacps126/competitor-ads","installUrl":"https://apify.com/tacps126/competitor-ads","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-CDdMdCr3q87gaLmxR-GmHDlrMyyb-competitor-ads.png","screenshot":"https://tacps126.github.io/og/competitor-ads.jpg?v=5e0362a5ca","description":"Competitor ads from the Google Ads Transparency Center and the Meta Ad Library in one run: ad text, images, videos, landing pages, dates, formats, surfaces and countries, by brand, website or keyword. Only-new monitoring.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-01","offers":{"@type":"Offer","price":"0.001","priceCurrency":"USD","url":"https://apify.com/tacps126/competitor-ads","description":"$1 per 1,000, pay per google ad"},"featureList":["source: Library","advertiserName: Advertiser","creator: Creator","format: Format","headline: Headline","text: Ad text","callToAction: Button","landingUrl: Landing page","previewImageUrl: Preview","firstShown: First shown","lastShown: Last shown","isActive: Running"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Leads, events and contacts","item":"https://tacps126.github.io/tools/leads/"},{"@type":"ListItem","position":4,"name":"Competitor Ads: Google, Meta, LinkedIn & TikTok","item":"https://tacps126.github.io/tools/competitor-ads/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What am I charged for?","acceptedAnswer":{"@type":"Answer","text":"One event per ad delivered, by library. Google ads add an event for the ad's text and landing page (only when the ad has them), one for countries and reach, and one for the video transcript (only with those options on, and only for ads that have them). LinkedIn ads add an event for the ad's own page, only when that page had dates, reach or targeting to add. Pinterest ads are one event each, all fields included. Ads an only-new monitor already delivered are not charged again. The run's start fee is charged once."}},{"@type":"Question","name":"Why do some LinkedIn ads have no dates, reach or targeting?","acceptedAnswer":{"@type":"Answer","text":"LinkedIn publishes those for ads shown in the EU. Other ads show the creative, the advertiser and who paid. Those ads are not charged the extra."}},{"@type":"Question","name":"Why does a Google text ad have no text?","acceptedAnswer":{"@type":"Answer","text":"In some countries, the US among them, Google shows text ads only as a picture of the ad. Those rows keep the picture in previewImageUrl. Image, video and shopping ads come with their headline, landing page and media."}},{"@type":"Question","name":"Do the image and video links last?","acceptedAnswer":{"@type":"Answer","text":"Meta's and TikTok's media links expire after some days; Pinterest's last. Download the files you want to keep soon after the run."}},{"@type":"Question","name":"How far back does it go?","acceptedAnswer":{"@type":"Answer","text":"As far as each library shows. Set Ads to All to include ads that stopped. Google keeps stopped ads for years. Meta keeps stopped ads for political and issue ads and for ads shown in the EU; other stopped ads leave its library. LinkedIn keeps the last year. TikTok keeps ads shown in Europe and Brazil. Pinterest keeps a year of ads shown in the EU; its dates are updated about once a week, so an ad last shown in the past two weeks counts as running."}},{"@type":"Question","name":"Why did a brand name find nothing?","acceptedAnswer":{"@type":"Answer","text":"The name must match the advertiser's verified name (Google), Page name (Meta), company name (LinkedIn) or advertiser name (TikTok, Pinterest). Try the brand's website domain, its Google advertiser ID, its Facebook Page or LinkedIn company page link, or a link copied from the library."}},{"@type":"Question","name":"Is this personal data?","acceptedAnswer":{"@type":"Answer","text":"The ad libraries are public by law and by the platforms' own transparency rules. Some advertisers are people; use the data within the law that applies to you."}},{"@type":"Question","name":"How much does Competitor Ads cost?","acceptedAnswer":{"@type":"Answer","text":"$1 per 1,000, charged only for google ads returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does Competitor Ads return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including source, advertiserName, creator, format, headline, text, callToAction, landingUrl. Download as JSON, CSV, Excel or XML."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="30" height="30"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
+    <button class="kbar" type="button" data-pal aria-label="Search tools and pages"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search 163 tools</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="/tools/" aria-current="page">Tools</a>
+      <a href="/#coverage">Coverage</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/integrations.html">Integrations</a>
+      <a href="/mcp.html">AI agents</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="tool-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/tools/">Tools</a><span>/</span><a href="/tools/leads/">Leads, events and contacts</a></nav>
+    <div class="th">
+      <img class="th-ico" src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-CDdMdCr3q87gaLmxR-GmHDlrMyyb-competitor-ads.png" alt="Competitor Ads: Google, Meta, LinkedIn &amp; TikTok icon" width="64" height="64" decoding="async" onerror="this.onerror=null;this.src='/icons/competitor-ads.png'">
+      <div>
+        <h1>Competitor Ads: Google, Meta, LinkedIn &amp; TikTok</h1>
+        <p class="lead">Competitor ads from the Google Ads Transparency Center and the Meta Ad Library in one run: ad text, images, videos, landing pages, dates, formats, surfaces and countries, by brand, website or keyword. Only-new monitoring.</p>
+      </div>
+    </div>
+    <div class="facts"><span class="pchip"><b>$1 per 1,000</b> google ad</span><span class="xchip" title="One ad from the Meta Ad Library in the dataset (text, media, call to action, landing page, dates, platforms). Ads already delivered by an only-new monitor are not charged.">+ Meta ad <b>$0.50 per 1,000</b></span><span class="fact">updated 2026-12-01</span></div>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apify.com/tacps126/competitor-ads" rel="noopener">Run it on Apify</a>
+      <a class="btn" href="#try">Build the input</a>
+      <a class="btn ghost" href="#output">See the output</a>
+      
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<section id="try" data-label="Try it">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Try it</span><h2>Build the input, get the call</h2><p>Change any field; the code on the right follows. Copy it, or run the same input on Apify.</p></div>
+    <div class="tool-grid">
+      <form class="tform" id="tform" data-actor="competitor-ads" data-unit="0.001" data-what="google ad" data-max="maxItems" data-start="{&quot;advertisers&quot;:[&quot;nike.com&quot;],&quot;sources&quot;:[&quot;google&quot;,&quot;meta&quot;,&quot;linkedin&quot;],&quot;country&quot;:&quot;US&quot;,&quot;maxAdsPerAdvertiser&quot;:10}" autocomplete="off">
+<div class="f" data-k="advertisers" data-kind="list"><label for="f-advertisers"><span class="fl">Advertisers</span></label><textarea id="f-advertisers" rows="2" placeholder="One per line">nike.com</textarea><p class="fh">Brands to watch, one per line: a website domain (nike.com), a brand name (Nike), a Google advertiser ID (AR...), a Facebook Page ID or Page link, a LinkedIn company page link, or a search link copied from the Google, Meta, LinkedIn or...</p></div>
+<div class="f" data-k="keywords" data-kind="list"><label for="f-keywords"><span class="fl">Keywords (Meta, LinkedIn, TikTok)</span></label><textarea id="f-keywords" rows="2" placeholder="One per line"></textarea><p class="fh">Words to find in ad text, from any advertiser (running shoes, black friday). Read in Meta, LinkedIn and TikTok; Google and Pinterest search by advertiser only's library has no keyword search.</p></div>
+<div class="f" data-k="sources" data-kind="multi" data-def="[&quot;google&quot;,&quot;meta&quot;,&quot;linkedin&quot;]"><label for="f-sources"><span class="fl">Ad libraries</span></label><div class="opts" role="group" aria-label="Ad libraries"><label class="opt"><input type="checkbox" value="google" checked><span>Google Ads Transparency Center (Search, YouTube,...</span></label><label class="opt"><input type="checkbox" value="meta" checked><span>Meta Ad Library (Facebook, Instagram, Messenger,...</span></label><label class="opt"><input type="checkbox" value="linkedin" checked><span>LinkedIn Ad Library</span></label><label class="opt"><input type="checkbox" value="tiktok"><span>TikTok Ad Library (ads shown in Europe, the UK, ...</span></label><label class="opt"><input type="checkbox" value="pinterest"><span>Pinterest Ads Repository (ads shown in the EU)</span></label></div><p class="fh">Which libraries to read. Google, Meta and LinkedIn by default; add TikTok or Pinterest for ads shown in Europe.</p></div>
+<details class="more"><summary>Filters</summary><div class="f" data-k="country" data-kind="str" data-def="&quot;US&quot;"><label for="f-country"><span class="fl">Country</span></label><input id="f-country" type="text" value="US" placeholder="US"><p class="fh">Where the ads ran: a two-letter country code (US, GB, DE, IN...) or ALL for every country.</p></div>
+<div class="f" data-k="activeStatus" data-kind="str" data-def="&quot;active&quot;"><label for="f-activeStatus"><span class="fl">Ads</span></label><select id="f-activeStatus"><option value="active" selected>Running now</option><option value="all">All, including ads that stopped</option></select><p class="fh">Running now, or every ad in the library. Google counts an ad as running when it was shown in the last 2 days.</p></div>
+<div class="f" data-k="dateFrom" data-kind="str"><label for="f-dateFrom"><span class="fl">Shown from</span></label><input id="f-dateFrom" type="text" value="" placeholder=""><p class="fh">Only ads shown on or after this date (2026-10-01) or within a period (30 days, 2 weeks, 3 months).</p></div>
+<div class="f" data-k="dateTo" data-kind="str"><label for="f-dateTo"><span class="fl">Shown until</span></label><input id="f-dateTo" type="text" value="" placeholder=""><p class="fh">Only ads shown on or before this date (2026-11-14).</p></div>
+<div class="f" data-k="mediaType" data-kind="str" data-def="&quot;all&quot;"><label for="f-mediaType"><span class="fl">Ad type</span></label><select id="f-mediaType"><option value="all" selected>All</option><option value="image">Image</option><option value="video">Video</option><option value="text">Text</option></select><p class="fh">Only ads of this kind. Text means text-only ads (no image or video).</p></div>
+<div class="f" data-k="googlePlatforms" data-kind="multi"><label for="f-googlePlatforms"><span class="fl">Google surfaces</span></label><div class="opts" role="group" aria-label="Google surfaces"><label class="opt"><input type="checkbox" value="search"><span>Google Search</span></label><label class="opt"><input type="checkbox" value="youtube"><span>YouTube</span></label><label class="opt"><input type="checkbox" value="maps"><span>Google Maps</span></label><label class="opt"><input type="checkbox" value="play"><span>Google Play</span></label><label class="opt"><input type="checkbox" value="shopping"><span>Google Shopping</span></label></div><p class="fh">Only Google ads shown on these surfaces. Empty = all.</p></div>
+<div class="f" data-k="metaPlatforms" data-kind="multi"><label for="f-metaPlatforms"><span class="fl">Meta surfaces</span></label><div class="opts" role="group" aria-label="Meta surfaces"><label class="opt"><input type="checkbox" value="facebook"><span>Facebook</span></label><label class="opt"><input type="checkbox" value="instagram"><span>Instagram</span></label><label class="opt"><input type="checkbox" value="messenger"><span>Messenger</span></label><label class="opt"><input type="checkbox" value="audience_network"><span>Audience Network</span></label><label class="opt"><input type="checkbox" value="threads"><span>Threads</span></label></div><p class="fh">Only Meta ads shown on these surfaces. Empty = all.</p></div></details>
+<details class="more"><summary>Google details</summary><div class="f f-bool" data-k="googleAdContent" data-kind="bool" data-def="true"><label class="sw" for="f-googleAdContent"><input type="checkbox" id="f-googleAdContent" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">Google: ad text and landing page</span></label><p class="fh">Open each Google ad for its headline, description, call to action, landing page, video and product. Charged per ad that has them (see Pricing). Some countries show text ads only as a picture of the ad; those keep the picture and are not...</p></div>
+<div class="f f-bool" data-k="googleAdDetails" data-kind="bool" data-def="false"><label class="sw" for="f-googleAdDetails"><input type="checkbox" id="f-googleAdDetails"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Google: countries, surfaces and reach</span></label><p class="fh">Add the number of versions of each Google ad and, where Google publishes them (ads that ran in the EU), each country it ran in with its own dates, times shown and surfaces, plus its topic. One more lookup per ad, charged per ad (see...</p></div>
+<div class="f f-bool" data-k="googleAdTranscripts" data-kind="bool" data-def="false"><label class="sw" for="f-googleAdTranscripts"><input type="checkbox" id="f-googleAdTranscripts"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Google: video transcripts</span></label><p class="fh">The spoken words of each Google video ad (a YouTube video), from its captions. Needs ad text and landing page on. $5 per 1,000 video ads with captions.</p></div></details>
+<details class="more"><summary>Meta details</summary><div class="f f-bool" data-k="metaAdDetails" data-kind="bool" data-def="false"><label class="sw" for="f-metaAdDetails"><input type="checkbox" id="f-metaAdDetails"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Meta: EU audience and advertiser profile</span></label><p class="fh">For each Meta ad shown in the EU (also UK and Brazil where published): people reached per country by age and gender, the audience it targeted (locations, ages, gender), payer and beneficiary. Ads also get the advertiser's profile where...</p></div></details>
+<details class="more"><summary>LinkedIn details</summary><div class="f f-bool" data-k="linkedinAdDetails" data-kind="bool" data-def="true"><label class="sw" for="f-linkedinAdDetails"><input type="checkbox" id="f-linkedinAdDetails" checked><span class="sw-ui" aria-hidden="true"></span><span class="fl">LinkedIn: full ad, dates, reach and targeting</span></label><p class="fh">Open each LinkedIn ad for its full text, call to action, landing page, the advertiser's page, who paid, the dates it ran, total impressions, the share of impressions per country and the audience it targeted. Charged per ad (see Pricing)....</p></div></details>
+<details class="more"><summary>Limits</summary><div class="f" data-k="maxAdsPerAdvertiser" data-kind="int" data-def="50"><label for="f-maxAdsPerAdvertiser"><span class="fl">Max ads per advertiser</span></label><input id="f-maxAdsPerAdvertiser" type="number" inputmode="numeric" min="1" max="50000" value="10" placeholder="50"><p class="fh">Most ads to return for each advertiser or keyword, in each library.</p></div>
+<div class="f" data-k="maxItems" data-kind="int" data-def="200"><label for="f-maxItems"><span class="fl">Max results</span></label><input id="f-maxItems" type="number" inputmode="numeric" min="1" max="100000" value="200" placeholder="200"><p class="fh">Most ads per run, both libraries together.</p></div></details>
+<details class="more"><summary>Monitoring</summary><div class="f f-bool" data-k="onlyNew" data-kind="bool" data-def="false"><label class="sw" for="f-onlyNew"><input type="checkbox" id="f-onlyNew"><span class="sw-ui" aria-hidden="true"></span><span class="fl">Only new ads</span></label><p class="fh">Schedule the Actor and each run returns only ads that earlier runs did not deliver, tracked per advertiser: adding a brand later does not reset the others.</p></div></details>
+        <div class="tf-actions"><button class="btn small" type="button" id="tf-reset">Back to the example</button><button class="btn small ghost" type="button" id="tf-share">Copy link to this input</button></div>
+      </form>
+      <aside class="tcode">
+        <div class="tabs" role="tablist" data-tabs><button class="tab" role="tab" type="button" data-lang="curl" aria-selected="true">curl</button><button class="tab" role="tab" type="button" data-lang="python" aria-selected="false">Python</button><button class="tab" role="tab" type="button" data-lang="js" aria-selected="false">JavaScript</button><button class="tab" role="tab" type="button" data-lang="mcp" aria-selected="false">AI agent</button></div>
+        <div class="panel"><div class="code">
+  <div class="code-top"><span>terminal</span><button class="copy" type="button">Copy</button></div>
+  <pre>curl -X POST \
+  &quot;https://api.apify.com/v2/acts/tacps126~competitor-ads/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;advertisers&quot;:[&quot;nike.com&quot;],&quot;sources&quot;:[&quot;google&quot;,&quot;meta&quot;,&quot;linkedin&quot;],&quot;country&quot;:&quot;US&quot;,&quot;maxAdsPerAdvertiser&quot;:10}'</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>Python · pip install apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;tacps126/competitor-ads&quot;).call(run_input={
+    &quot;advertisers&quot;: [&quot;nike.com&quot;],
+    &quot;sources&quot;: [&quot;google&quot;, &quot;meta&quot;, &quot;linkedin&quot;],
+    &quot;country&quot;: &quot;US&quot;,
+    &quot;maxAdsPerAdvertiser&quot;: 10,
+})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>JavaScript · npm i apify-client</span><button class="copy" type="button">Copy</button></div>
+  <pre>import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+const run = await client.actor('tacps126/competitor-ads').call({
+  &quot;advertisers&quot;: [
+    &quot;nike.com&quot;
+  ],
+  &quot;sources&quot;: [
+    &quot;google&quot;,
+    &quot;meta&quot;,
+    &quot;linkedin&quot;
+  ],
+  &quot;country&quot;: &quot;US&quot;,
+  &quot;maxAdsPerAdvertiser&quot;: 10
+});
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);</pre>
+</div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>MCP</span><button class="copy" type="button">Copy</button></div>
+  <pre># Apify's hosted MCP server, with this tool only
+https://mcp.apify.com?tools=tacps126/competitor-ads</pre>
+</div></div>
+        <p class="cost" id="tf-cost">Up to 200 google ads: at most $0.20, on Apify's free plan.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="output" data-label="Output">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Output</span><h2>What you get back</h2><p>A real row from the README, and the fields every row has.</p></div>
+    <div class="out-grid">
+      <div class="sample-box">
+        <div class="tabs" role="tablist" data-tabs><button class="tab" role="tab" type="button" aria-selected="true">Row</button><button class="tab" role="tab" type="button" aria-selected="false">JSON</button></div>
+        <div class="panel"><div class="table-wrap"><table class="kv"><tbody><tr><th>source</th><td>meta</td></tr><tr><th>query</th><td>Allbirds</td></tr><tr><th>advertiserName</th><td>Allbirds</td></tr><tr><th>advertiserId</th><td>778794852137593</td></tr><tr><th>advertiserUrl</th><td><span class="url">https://www.facebook.com/weareallbirds/</span></td></tr><tr><th>adId</th><td>1427624875595700</td></tr><tr><th>adUrl</th><td><span class="url">https://www.facebook.com/ads/library/?id=1427624875595700</span></td></tr><tr><th>format</th><td>video</td></tr><tr><th>firstShown</th><td>2026-10-30</td></tr><tr><th>lastShown</th><td>2026-11-13</td></tr><tr><th>isActive</th><td>true</td></tr><tr><th>daysRunning</th><td>16</td></tr><tr><th>headline</th><td>Men's Cruiser Dark Navy</td></tr><tr><th>text</th><td>Super fuzzy on the inside, lightweight, and sharp enough for work or date night. The Men's Cruiser in Dark Navy.</td></tr><tr><th>callToAction</th><td>Shop now</td></tr><tr><th>callToActionType</th><td>SHOP_NOW</td></tr><tr><th>displayUrl</th><td>www.allbirds.com</td></tr><tr><th>landingUrl</th><td><span class="url">https://www.allbirds.com/products/mens-cruiser-dark-navy</span></td></tr></tbody></table></div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>one row</span><button class="copy" type="button">Copy</button></div>
+  <pre>{
+  &quot;source&quot;: &quot;meta&quot;,
+  &quot;query&quot;: &quot;Allbirds&quot;,
+  &quot;advertiserName&quot;: &quot;Allbirds&quot;,
+  &quot;advertiserId&quot;: &quot;778794852137593&quot;,
+  &quot;advertiserUrl&quot;: &quot;https://www.facebook.com/weareallbirds/&quot;,
+  &quot;adId&quot;: &quot;1427624875595700&quot;,
+  &quot;adUrl&quot;: &quot;https://www.facebook.com/ads/library/?id=1427624875595700&quot;,
+  &quot;format&quot;: &quot;video&quot;,
+  &quot;firstShown&quot;: &quot;2026-10-30&quot;,
+  &quot;lastShown&quot;: &quot;2026-11-13&quot;,
+  &quot;isActive&quot;: true,
+  &quot;daysRunning&quot;: 16,
+  &quot;headline&quot;: &quot;Men's Cruiser Dark Navy&quot;,
+  &quot;text&quot;: &quot;Super fuzzy on the inside, lightweight, and sharp enough for work or date night. The Men's Cruiser in Dark Navy.&quot;,
+  &quot;callToAction&quot;: &quot;Shop now&quot;,
+  &quot;callToActionType&quot;: &quot;SHOP_NOW&quot;,
+  &quot;displayUrl&quot;: &quot;www.allbirds.com&quot;,
+  &quot;landingUrl&quot;: &quot;https://www.allbirds.com/products/mens-cruiser-dark-navy&quot;,
+  &quot;videoUrls&quot;: [
+    &quot;https://video.fbcdn.net/...&quot;
+  ],
+  &quot;previewImageUrl&quot;: &quot;https://scontent.fbcdn.net/...&quot;,
+  &quot;platforms&quot;: [
+    &quot;Facebook&quot;,
+    &quot;Instagram&quot;,
+    &quot;Audience Network&quot;,
+    &quot;Threads&quot;
+  ],
+  &quot;regions&quot;: [
+    &quot;US&quot;
+  ],
+  &quot;versions&quot;: 1,
+  &quot;categories&quot;: [
+    &quot;Product/service&quot;
+  ],
+  &quot;pageLikes&quot;: 267024,
+  &quot;advertiserImageUrl&quot;: &quot;https://scontent.fbcdn.net/...&quot;,
+  &quot;aiGenerated&quot;: false,
+  &quot;groupId&quot;: &quot;1870954476965935&quot;
+}</pre>
+</div></div>
+      </div>
+      <div class="table-wrap fields"><table><thead><tr><th>Field</th><th>What it holds</th></tr></thead><tbody><tr><td><code>source</code></td><td>Library</td></tr><tr><td><code>advertiserName</code></td><td>Advertiser</td></tr><tr><td><code>creator</code></td><td>Creator</td></tr><tr><td><code>format</code></td><td>Format</td></tr><tr><td><code>headline</code></td><td>Headline</td></tr><tr><td><code>text</code></td><td>Ad text</td></tr><tr><td><code>callToAction</code></td><td>Button</td></tr><tr><td><code>landingUrl</code></td><td>Landing page</td></tr><tr><td><code>previewImageUrl</code></td><td>Preview</td></tr><tr><td><code>firstShown</code></td><td>First shown</td></tr><tr><td><code>lastShown</code></td><td>Last shown</td></tr><tr><td><code>isActive</code></td><td>Running</td></tr><tr><td><code>daysRunning</code></td><td>Days</td></tr><tr><td><code>platforms</code></td><td>Surfaces</td></tr><tr><td><code>adUrl</code></td><td>Ad</td></tr></tbody></table></div>
+    </div>
+    <p class="note">Download as JSON, CSV, Excel or XML from the run, or have it sent to Google Sheets, Slack or a webhook.</p>
+  </div>
+</section>
+
+<section id="guide" data-label="Guide">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Guide</span><h2>How Competitor Ads works</h2><p>Inputs, options and tips, from the tool's own documentation.</p></div>
+    <article class="post guide" id="guide-body"><p>See the ads your competitors run on Google, Facebook and Instagram, LinkedIn, TikTok and Pinterest, in one run and one table. Paste a brand name or website and get every ad from the Google Ads Transparency Center, the Meta Ad Library, the LinkedIn Ad Library, the TikTok Ad Library and the Pinterest Ads Repository: the ad text, headline, images, videos, call to action, landing page, first and last date shown, format, surfaces, countries, reach and targeting. No Google, Facebook, LinkedIn, TikTok or Pinterest account needed.</p>
+<h3 id="g-at-a-glance">At a glance</h3>
+<ul><li><strong>Five libraries, one row shape:</strong> Google (Search, YouTube, Display, Maps, Play, Shopping), Meta (Facebook, Instagram, Messenger, Audience Network, Threads), LinkedIn, TikTok and Pinterest. The <code>source</code> field says which.</li><li><strong>Ad creative:</strong> headline, ad text, description, call to action, display URL, landing page, image and video links, a preview image, and the cards of carousel and product ads. Google video ads can come with their transcript: the spoken words of the ad.</li><li><strong>Timing:</strong> first and last date shown, running now or stopped, and how many days the ad has run, so long-running ads (the ones that work) stand out.</li><li><strong>Reach and targeting:</strong> for Google ads that ran in the EU, each country with its own dates, times shown and surfaces; for Meta ads in the EU, people reached, and with Meta details on, reach per country by age and gender, the targeted locations, ages and gender, payer and beneficiary; for Meta political and issue ads, spend and reach. LinkedIn ads come with impressions, the share of impressions per country and the targeting used (language, location, company, job, audiences). TikTok ads come with a reach range and topic, Pinterest ads with an EU reach range.</li><li><strong>Who is behind the ad:</strong> advertiser name, ID, page and logo, and who paid; with Meta details on, the advertiser's Instagram handle and followers, verified badge and about text; Pinterest ads come with the advertiser's Pinterest profile, followers and verified badge. Meta partnership ads and LinkedIn thought-leader ads name both the brand and the person or creator whose post it is. Meta ads flagged as AI-made or digitally altered say so.</li><li><strong>Find advertisers your way:</strong> brand name, website domain, Google advertiser ID, Facebook Page link or ID, LinkedIn company page, a link copied from the Google, Meta, LinkedIn or TikTok library, or keywords that appear in ad text.</li><li><strong>Monitoring:</strong> turn on <em>Only new ads</em> and schedule the run to get each new ad once, per advertiser.</li><li><strong>Price, part by part, each below the usual Store price:</strong> you pay for the parts you use, per 1,000 ads. See the table below. A small start fee per run; lower prices on higher Apify plans. On the Apify free plan a run returns up to 100 ads.</li></ul>
+<div class="table-wrap"><table><thead><tr><th>Library</th><th>Per 1,000 ads</th><th>Extra, per 1,000 ads that have it</th></tr></thead><tbody><tr><td>Google</td><td>$0.40</td><td>$0.40 ad text and landing page (on by default), $0.40 countries and reach (off by default), $5 video ad transcript (off by default)</td></tr><tr><td>Meta</td><td>$0.50</td><td>$0.20 EU audience: reach per country by age and gender, targeting, payer and beneficiary (off by default; advertiser profile included)</td></tr><tr><td>LinkedIn</td><td>$0.50</td><td>$1.30 full ad, dates, impressions, countries and targeting (on by default)</td></tr><tr><td>TikTok</td><td>$0.40, caption, video, dates and reach range</td><td></td></tr><tr><td>Pinterest</td><td>$0.50, title, description, image or video, landing page, dates, reach range, advertiser profile</td><td></td></tr></tbody></table></div>
+<h3 id="g-who-uses-it">Who uses it</h3>
+<ul><li>Marketers and agencies studying competitors' offers, hooks, landing pages and creative formats.</li><li>Media buyers looking for ads that have run for months, a strong sign the ad pays off.</li><li>B2B teams reading which job titles, companies and countries a competitor targets on LinkedIn.</li><li>Brand and compliance teams checking who runs ads with their name or domain, including resellers.</li><li>Researchers following political, issue and industry advertising over time.</li></ul>
+<h3 id="g-input">Input</h3>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>What it does</th></tr></thead><tbody><tr><td>Advertisers</td><td>One per line: <code>nike.com</code>, <code>Nike</code>, a Google advertiser ID (<code>AR...</code>), a Facebook Page link or ID, a LinkedIn company page, or a link from any of the libraries</td></tr><tr><td>Keywords</td><td>Words in ad text, from any advertiser (<code>running shoes</code>); used in Meta, LinkedIn and TikTok</td></tr><tr><td>Ad libraries</td><td>Google, Meta, LinkedIn, TikTok, Pinterest; Google, Meta and LinkedIn by default</td></tr><tr><td>Country</td><td>Where the ads ran: <code>US</code>, <code>GB</code>, <code>DE</code>... or <code>ALL</code></td></tr><tr><td>Ads</td><td>Running now (default) or all, including ads that stopped</td></tr><tr><td>Shown from / until</td><td>A date (<code>2026-10-01</code>) or a period (<code>30 days</code>, <code>3 months</code>)</td></tr><tr><td>Ad type</td><td>All, image, video or text</td></tr><tr><td>Google surfaces / Meta surfaces</td><td>Only ads shown on these (Search, YouTube...; Facebook, Instagram...)</td></tr><tr><td>Google: ad text and landing page</td><td>Headline, description, call to action, landing page, video and product of each Google ad (on by default)</td></tr><tr><td>Google: countries, surfaces and reach</td><td>Versions of each Google ad, plus per country dates, times shown and surfaces where Google publishes them (ads that ran in the EU)</td></tr><tr><td>Google: video transcripts</td><td>The spoken words of each Google video ad, from its YouTube captions (off by default)</td></tr><tr><td>Meta: EU audience and advertiser profile</td><td>For Meta ads shown in the EU (also UK and Brazil where published): reach per country by age and gender, targeted locations, ages and gender, payer and beneficiary; plus the advertiser's Instagram, followers, badge and about text (off by default)</td></tr><tr><td>LinkedIn: full ad, dates, reach and targeting</td><td>Reads each LinkedIn ad's own page (on by default)</td></tr><tr><td>Max ads per advertiser / Max results</td><td>Limits per advertiser (in each library) and per run</td></tr></tbody></table></div>
+<p>A website domain finds the brand in every library. In Google it returns every ad that shows that domain, which also brings up resellers and partners advertising the brand. A brand name is matched to the advertiser's verified name in Google, its Facebook Page in Meta, its company name in LinkedIn and its advertiser name in TikTok and Pinterest.</p>
+<p>The TikTok Ad Library covers ads shown in Europe: the EU and EEA countries, Switzerland, the UK, Turkey and Brazil. Pick one of those countries, or <code>ALL</code> for all of them. The LinkedIn Ad Library keeps ads from the last year.</p>
+<p>The Pinterest Ads Repository covers ads shown in EU countries, one country at a time, for the last year. Pick an EU country; <code>ALL</code> or a country outside the EU reads Germany. Pinterest has no keyword search: it finds ads by advertiser name.</p>
+<p>Example: two competitors, running ads in the US, in Google, Meta and LinkedIn.</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;advertisers&quot;: [&quot;nike.com&quot;, &quot;Allbirds&quot;],
+  &quot;country&quot;: &quot;US&quot;,
+  &quot;maxAdsPerAdvertiser&quot;: 100
+}</pre></div>
+<p>Example: a B2B competitor's LinkedIn ads with targeting, from the last 3 months.</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;advertisers&quot;: [&quot;hubspot.com&quot;],
+  &quot;sources&quot;: [&quot;linkedin&quot;],
+  &quot;country&quot;: &quot;ALL&quot;,
+  &quot;activeStatus&quot;: &quot;all&quot;,
+  &quot;dateFrom&quot;: &quot;3 months&quot;
+}</pre></div>
+<p>Example: TikTok video ads in Germany that mention a brand.</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;keywords&quot;: [&quot;adidas&quot;],
+  &quot;sources&quot;: [&quot;tiktok&quot;],
+  &quot;country&quot;: &quot;DE&quot;,
+  &quot;mediaType&quot;: &quot;video&quot;
+}</pre></div>
+<p>Example: a year of Pinterest ads from two retailers, shown in France.</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;advertisers&quot;: [&quot;Zalando&quot;, &quot;Sephora&quot;],
+  &quot;sources&quot;: [&quot;pinterest&quot;],
+  &quot;country&quot;: &quot;FR&quot;,
+  &quot;activeStatus&quot;: &quot;all&quot;
+}</pre></div>
+<p>Example: weekly monitor of every new Google ad a brand runs in Germany, with countries and reach.</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;advertisers&quot;: [&quot;AR16735076323512287233&quot;],
+  &quot;sources&quot;: [&quot;google&quot;],
+  &quot;country&quot;: &quot;DE&quot;,
+  &quot;activeStatus&quot;: &quot;all&quot;,
+  &quot;googleAdDetails&quot;: true,
+  &quot;onlyNew&quot;: true,
+  &quot;monitorName&quot;: &quot;nike-de&quot;
+}</pre></div></article>
+    <button class="btn small guide-more" type="button" hidden>Read the whole guide</button>
+  </div>
+</section>
+
+<section class="alt" id="faq" data-label="Questions">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="sec-num">Questions</span><h2>Questions about Competitor Ads</h2></div>
+    <div class="faq"><details open><summary>What am I charged for?</summary><p>One event per ad delivered, by library. Google ads add an event for the ad's text and landing page (only when the ad has them), one for countries and reach, and one for the video transcript (only with those options on, and only for ads that have them). LinkedIn ads add an event for the ad's own page, only when that page had dates, reach or targeting to add. Pinterest ads are one event each, all fields included. Ads an only-new monitor already delivered are not charged again. The run's start fee is charged once.</p></details><details><summary>Why do some LinkedIn ads have no dates, reach or targeting?</summary><p>LinkedIn publishes those for ads shown in the EU. Other ads show the creative, the advertiser and who paid. Those ads are not charged the extra.</p></details><details><summary>Why does a Google text ad have no text?</summary><p>In some countries, the US among them, Google shows text ads only as a picture of the ad. Those rows keep the picture in <code>previewImageUrl</code>. Image, video and shopping ads come with their headline, landing page and media.</p></details><details><summary>Do the image and video links last?</summary><p>Meta's and TikTok's media links expire after some days; Pinterest's last. Download the files you want to keep soon after the run.</p></details><details><summary>How far back does it go?</summary><p>As far as each library shows. Set <em>Ads</em> to <em>All</em> to include ads that stopped. Google keeps stopped ads for years. Meta keeps stopped ads for political and issue ads and for ads shown in the EU; other stopped ads leave its library. LinkedIn keeps the last year. TikTok keeps ads shown in Europe and Brazil. Pinterest keeps a year of ads shown in the EU; its dates are updated about once a week, so an ad last shown in the past two weeks counts as running.</p></details><details><summary>Why did a brand name find nothing?</summary><p>The name must match the advertiser's verified name (Google), Page name (Meta), company name (LinkedIn) or advertiser name (TikTok, Pinterest). Try the brand's website domain, its Google advertiser ID, its Facebook Page or LinkedIn company page link, or a link copied from the library.</p></details><details><summary>Is this personal data?</summary><p>The ad libraries are public by law and by the platforms' own transparency rules. Some advertisers are people; use the data within the law that applies to you.</p></details><details><summary>How much does Competitor Ads cost?</summary><p>$1 per 1,000, charged only for google ads returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying.</p></details><details><summary>Do I need to write code?</summary><p>No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript.</p></details><details><summary>What does Competitor Ads return?</summary><p>Every row has the same fields, including source, advertiserName, creator, format, headline, text, callToAction, landingUrl. Download as JSON, CSV, Excel or XML.</p></details></div>
+  </div>
+</section>
+<section id="pairs" data-label="Pairs well">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">Pairs well</span><h2>Pairs well with</h2></div>
+    <div class="grid">
+
+      <a class="card link" href="/tools/exhibition-scraper/"><span class="why">Also in leads</span><h3>Trade Show Exhibitor List Scraper - Emails &amp; Booths</h3><p>Exhibitor lists from 91 trade shows (MEDICA, SEMA, NAB, IMTS, WTM, Automechanika, ISH, World Health Expo..)...</p></a>
+      <a class="card link" href="/tools/luma-events-scraper/"><span class="why">Also in leads</span><h3>Luma Events Scraper</h3><p>Upcoming Luma (lu.ma) events by city, category, keyword or calendar link: name, date, venue with coordinates,...</p></a>
+      <a class="card link" href="/tools/eventbrite-events-scraper/"><span class="why">Also in leads</span><h3>Eventbrite Scraper</h3><p>Eventbrite events by keyword and city, or from any Eventbrite search or event link: name, date, venue and...</p></a>
+    </div>
+  </div>
+</section>
+
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img src="/favicon.svg" alt="tacps126 logo" width="34" height="34"><span>Tapaswai Choudhary <span class="handle">(tacps126)</span></span></a>
+        <p>Web data tools that gather, clean and enrich public data: jobs, leads, research, markets and public records. Pay per result on Apify, or call them from an AI agent.</p>
+        <p><a href="mailto:tacps126@gmail.com">tacps126@gmail.com</a><br><a href="mailto:tacps126@gmail.com?subject=Custom%20data%20request">Ask for a custom dataset</a></p>
+      </div>
+      <nav aria-label="Topics"><p class="foot-h">Topics</p><ul>
+        <li><a href="/tools/jobs/">Jobs</a></li>
+        <li><a href="/tools/leads/">Leads</a></li>
+        <li><a href="/tools/reviews/">Reviews and research</a></li>
+        <li><a href="/tools/gov/">Government</a></li>
+        <li><a href="/tools/health/">Health</a></li>
+        <li><a href="/tools/commerce/">Commerce</a></li>
+        <li><a href="/tools/finance/">Finance</a></li>
+        <li><a href="/tools/sports/">Sports</a></li>
+        <li><a href="/tools/utilities/">Utilities</a></li>
+        <li><a href="/tools/travel/">Travel</a></li>
+      </ul></nav>
+      <nav aria-label="Explore"><p class="foot-h">Explore</p><ul>
+        <li><a href="/tools/">All tools</a></li>
+        <li><a href="/#coverage">Coverage map</a></li>
+        <li><a href="/#compose">Chain tools</a></li>
+        <li><a href="/leads/">Trade show exhibitor lists</a></li>
+        <li><a href="/pricing.html">Pricing</a></li>
+        <li><a href="/datasets.html">Free datasets</a></li>
+        <li><a href="/integrations.html">Integrations</a></li>
+        <li><a href="/clay.html">Use with Clay</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul></nav>
+      <nav aria-label="Developers"><p class="foot-h">Developers</p><ul>
+        <li><a href="https://apify.com/tacps126">Tools on Apify</a></li>
+        <li><a href="/mcp.html">MCP server</a></li>
+        <li><a href="https://github.com/tacps126/apify-data-recipes">Code recipes</a></li>
+        <li><a href="https://github.com/tacps126/webdata-tools-mcp">GitHub</a></li>
+        <li><a href="https://www.npmjs.com/package/webdata-tools-mcp">npm</a></li>
+        <li><a href="https://smithery.ai/servers/tacps126/webdata-tools-mcp">Smithery</a></li>
+        <li><a href="https://glama.ai/mcp/servers/tacps126/webdata-tools-mcp">Glama</a></li>
+      </ul></nav>
+    </div>
+    <div class="foot-base">
+      <p class="fine" id="data-use">The tools read publicly available pages. You are responsible for following each site's terms and the law that applies to you (GDPR, CAN-SPAM) when you use the data. Prices are per result on Apify and can change; each tool's Apify page is the source of truth.</p>
+      <p class="fine">&copy; 2026 Tapaswai Choudhary</p>
+    </div>
+  </div>
+</footer>
+<script src="/app.js?v=d4432e2a77" defer></script>
+<script src="/tool.js?v=a64914dde6" defer></script>
+</body>
+</html>

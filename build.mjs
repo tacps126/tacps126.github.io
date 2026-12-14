@@ -9,7 +9,7 @@ const SITE = 'https://tacps126.github.io';
 const EMAIL = 'tacps126@gmail.com';
 const OWNER = 'Tapaswai Choudhary';
 // Listings added in the last few weeks get a "New" badge.
-const NEW = new Set(['home-depot-products', 'mercadolibre-scraper', 'coles-products', 'china-sourcing', 'meta-ad-library-scraper', 'x-trends-scraper', 'twitter-profile-scraper', 'asia-pacific-jobs-scraper', 'government-job-boards-scraper', 'eures-jobs-scraper', 'jobs-ch-scraper', 'pracuj-jobs-scraper', 'reed-jobs-scraper', 'infojobs-scraper', 'hellowork-jobs-scraper', 'arbeitsagentur-jobs-scraper', 'europe-jobs-scraper', 'market-data', 'stock-analyzer', 'market-pulse', 'smart-money', 'brand-monitor']);
+const NEW = new Set(['energy-plans', 'grid-capacity-finder', 'lead-pipes-tap-water', 'drug-prices', 'medical-procedure-costs', 'broadband-isp-comparator', 'india-telecom-tariffs', 'indiamart-scraper', 'vinted-scraper', 'map-stock-monitor', 'code-violations-radar', 'bbb-scraper', 'github-scraper', 'hacker-news-scraper', 'quora-scraper', 'substack-scraper', 'patreon-scraper', 'twitch-scraper', 'kick-scraper', 'bilibili-scraper', 'tabelog-scraper', 'sponsor-intelligence', 'saas-pricing-changelog', 'trust-center-monitor', 'competitor-ads', 'home-depot-products', 'mercadolibre-scraper', 'coles-products', 'china-sourcing', 'meta-ad-library-scraper', 'x-trends-scraper', 'twitter-profile-scraper', 'asia-pacific-jobs-scraper', 'government-job-boards-scraper', 'eures-jobs-scraper', 'jobs-ch-scraper', 'pracuj-jobs-scraper', 'reed-jobs-scraper', 'infojobs-scraper', 'hellowork-jobs-scraper', 'arbeitsagentur-jobs-scraper', 'europe-jobs-scraper', 'market-data', 'stock-analyzer', 'market-pulse', 'smart-money', 'brand-monitor']);
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Plain typing in everything the site writes (Store text included): no em or en dashes, ellipsis
@@ -106,15 +106,18 @@ const ALL_CATS = [
     'map-your-show-exhibitor-scraper', 'messe-frankfurt-exhibitor-scraper', 'messe-duesseldorf-exhibitor-scraper', 'rx-exhibitor-scraper',
     'a2z-exhibitor-scraper', 'koelnmesse-exhibitor-scraper', 'nuernbergmesse-exhibitor-scraper', 'swapcard-exhibitor-scraper', 'expoplatform-exhibitor-scraper',
     'us-import-records', 'google-maps-places', 'linkedin-companies', 'google-ads-transparency-scraper', 'meta-ad-library-scraper', 'linkedin-ad-library-scraper',
-    'tiktok-ad-library-scraper', 'pinterest-ad-library-scraper', 'events-scraper', 'luma-events-scraper', 'eventbrite-events-scraper', 'meetup-events-scraper']],
+    'tiktok-ad-library-scraper', 'pinterest-ad-library-scraper', 'competitor-ads', 'events-scraper', 'luma-events-scraper', 'eventbrite-events-scraper', 'meetup-events-scraper',
+    'bbb-scraper', 'sponsor-intelligence', 'saas-pricing-changelog', 'trust-center-monitor']],
   ['reviews', 'Reviews, news, research and social', ['trustpilot-reviews', 'app-reviews', 'app-stores', 'google-news', 'youtube-transcripts', 'youtube-comments', 'podcasts', 'research-radar', 'innovation-radar', 'facebook-pages', 'instagram-scraper', 'threads-scraper', 'pinterest-scraper',
-    'brand-monitor', 'youtube-scraper', 'tiktok-scraper', 'creator-finder', 'media-profiles', 'spotify-scraper', 'soundcloud-scraper', 'vimeo-scraper', 'bluesky-scraper', 'twitter-profile-scraper', 'x-trends-scraper', 'telegram-scraper', 'google-trends', 'scholarly-papers-search', 'arxiv-scraper', 'pubmed-scraper', 'website-markdown', 'rag-web-search']],
+    'brand-monitor', 'youtube-scraper', 'tiktok-scraper', 'creator-finder', 'media-profiles', 'spotify-scraper', 'soundcloud-scraper', 'vimeo-scraper', 'bluesky-scraper', 'twitter-profile-scraper', 'x-trends-scraper', 'telegram-scraper', 'google-trends', 'scholarly-papers-search', 'arxiv-scraper', 'pubmed-scraper', 'website-markdown', 'rag-web-search',
+    'github-scraper', 'hacker-news-scraper', 'quora-scraper', 'substack-scraper', 'patreon-scraper', 'twitch-scraper', 'kick-scraper', 'bilibili-scraper', 'tabelog-scraper']],
   ['gov', 'Government, compliance, tenders, grants, regulation and alerts', ['sanctions-screener', 'recalls-radar', 'tenders-radar', 'grants-radar', 'legislation-radar', 'gov-radar', 'india-district-notices', 'alerts-radar', 'cve-feed',
-    'building-permits', 'business-licenses-scraper', 'restaurant-inspections-scraper', 'liquor-licenses-scraper']],
-  ['health', 'Health and life sciences', ['clinical-trials', 'clinical-trials-scraper', 'fda-device-clearances', 'npi-providers']],
-  ['commerce', 'E-commerce, vehicles and real estate', ['shopify-products', 'walmart-products', 'home-depot-products', 'amazon-products', 'mercadolibre-scraper', 'coles-products', 'china-sourcing', 'copart-auctions', 'auctions-radar', 'property-listings', 'zillow-scraper', 'realtor-scraper', 'immobilienscout24-scraper', 'rightmove-scraper', 'propertyfinder-scraper']],
+    'building-permits', 'business-licenses-scraper', 'restaurant-inspections-scraper', 'liquor-licenses-scraper', 'code-violations-radar']],
+  ['health', 'Health and life sciences', ['clinical-trials', 'clinical-trials-scraper', 'fda-device-clearances', 'npi-providers', 'drug-prices', 'medical-procedure-costs']],
+  ['commerce', 'E-commerce, vehicles and real estate', ['shopify-products', 'walmart-products', 'home-depot-products', 'amazon-products', 'mercadolibre-scraper', 'coles-products', 'china-sourcing', 'indiamart-scraper', 'vinted-scraper', 'map-stock-monitor', 'copart-auctions', 'auctions-radar', 'property-listings', 'zillow-scraper', 'realtor-scraper', 'immobilienscout24-scraper', 'rightmove-scraper', 'propertyfinder-scraper']],
   ['finance', 'Finance and markets', ['market-data', 'stock-analyzer', 'market-pulse', 'smart-money', 'short-interest', 'sec-filings', 'prediction-markets', 'polymarket-markets', 'kalshi-markets', 'startup-funding']],
   ['sports', 'Sports, odds and lotteries', ['sports-data', 'nba-scores-stats', 'nfl-scores-stats', 'football-scores-stats', 'tennis-scores-rankings', 'sports-betting-odds', 'lottery-results']],
+  ['utilities', 'Energy, telecom and utilities', ['energy-plans', 'grid-capacity-finder', 'lead-pipes-tap-water', 'broadband-isp-comparator', 'india-telecom-tariffs']],
   ['travel', 'Travel and transit', ['google-hotels', 'google-flights', 'airbnb-listings', 'transit-timetables']],
 ];
 // Local preview of the private listings through the signed-in Apify CLI:
@@ -464,7 +467,7 @@ const runs30 = items.reduce((a, i) => {
 const okShare = runs30.total >= 50 ? Math.floor((100 * runs30.ok) / runs30.total) : null;
 const users30 = [...DETAIL.values()].reduce((s, d) => s + (d.act?.stats?.totalUsers30Days || 0), 0);
 
-const CAT_SHORT = { jobs: 'Jobs', leads: 'Leads', reviews: 'Reviews and research', gov: 'Government', health: 'Health', commerce: 'Commerce', finance: 'Finance', sports: 'Sports', travel: 'Travel' };
+const CAT_SHORT = { jobs: 'Jobs', leads: 'Leads', reviews: 'Reviews and research', gov: 'Government', health: 'Health', commerce: 'Commerce', finance: 'Finance', sports: 'Sports', utilities: 'Utilities', travel: 'Travel' };
 const toolsOf = (names) => names.map((n) => byName.get(n)).filter(Boolean);
 const runsOf = (a) => a.stats?.totalRuns || 0;
 const runs30Of = (a) => a.stats?.publicActorRunStats30Days?.TOTAL || 0;
@@ -478,15 +481,17 @@ const labelOf = Object.fromEntries(CATS.map(([k, l]) => [k, l]));
 // appears only once its listing is public, so cards never name an unreleased tool.
 const USES = [
   ['jobs', 'briefcase', 'Recruiting and job boards', 'Every open role from company career pages (13 ATS systems, or just type a company name), LinkedIn, Indeed, Glassdoor, Wellfound, Dice, Naukri, Europe and Asia-Pacific boards, with pay benchmarks and only-new mode.'],
-  ['leads', 'target', 'Sales, leads and ads', 'Hiring signals, company registries, Google Maps places, website emails and phones, Shopify Store Analyzer, trade-show exhibitors, US customs import records and competitor ads across Google, Meta, LinkedIn, TikTok and Pinterest.'],
-  ['reviews', 'star', 'Reviews, research, social and news', 'Google News, Trustpilot and app reviews, scholarly papers and patents, field trends, brand monitoring, YouTube, X, Instagram, TikTok, Threads, Bluesky, Telegram, creator discovery and RAG Markdown crawlers.'],
-  ['gov', 'shield', 'Government, tenders and compliance', 'Public tenders and contract awards (US, EU, UK, India, Brazil and more), grants, new laws, regulator updates, Indian district notices, sanctions screening, product recalls, weather alerts, CVEs, building permits and business licenses.'],
+  ['leads', 'target', 'Sales, leads and ads', 'Hiring signals, company registries, Google Maps places, website emails and phones, Shopify Store Analyzer, trade-show exhibitors, US customs import records, BBB business profiles, competitor ads across Google, Meta, LinkedIn, TikTok and Pinterest, podcast sponsor deals, SaaS pricing and changelog changes, and vendor trust-center checks.'],
+  ['reviews', 'star', 'Reviews, research, social and news', 'Google News, Trustpilot and app reviews, scholarly papers and patents, field trends, brand monitoring, YouTube, X, Instagram, TikTok, Threads, Bluesky, Telegram, Twitch, Kick, Bilibili, Substack, Patreon, Quora, GitHub, Hacker News, Tabelog restaurants, creator discovery and RAG Markdown crawlers.'],
+  ['gov', 'shield', 'Government, tenders and compliance', 'Public tenders and contract awards (US, EU, UK, India, Brazil and more), grants, new laws, regulator updates, Indian district notices, sanctions screening, product recalls, weather alerts, CVEs, building permits, business licenses and city code violations.'],
   ['health', 'pulse', 'Health and life sciences', [
     ['clinical-trials', 'Clinical trials by condition, drug, sponsor and phase with sites and contacts'],
     ['fda-device-clearances', 'FDA 510(k) and PMA device clearances with the applicant and review time'],
     ['npi-providers', 'US doctors, dentists and clinics from the NPI Registry by specialty and place'],
+    ['drug-prices', 'drug prices across pharmacies and countries (US, India, UK) with the cheapest same-ingredient option'],
+    ['medical-procedure-costs', 'surgery costs abroad by country with clinics, wait times and the full trip cost'],
   ]],
-  ['commerce', 'chart', 'E-commerce, sourcing and property', 'Amazon, Walmart, Home Depot, MercadoLibre, Coles, Shopify and China wholesale (Alibaba, 1688, AliExpress), Copart vehicle auctions, property auctions in Germany, Spain, Italy and India, plus US, UK, DACH and Gulf real estate.'],
+  ['commerce', 'chart', 'E-commerce, sourcing and property', 'Amazon, Walmart, Home Depot, MercadoLibre, Coles, Shopify, Vinted resale, China wholesale (Alibaba, 1688, AliExpress) and IndiaMART suppliers, MAP and stock-out checks on D2C stores, Copart vehicle auctions, property auctions in Germany, Spain, Italy and India, plus US, UK, DACH and Gulf real estate.'],
   ['finance', 'trend', 'Stocks, smart money and markets', [
     ['stock-analyzer', 'Stock technical verdicts, indicators, support/resistance and watchlist pulse'],
     ['smart-money', '13F fund holdings, insider clusters, US Congress trades, options, COT and India FII/DII'],
@@ -499,6 +504,13 @@ const USES = [
     ['tennis-scores-rankings', 'ATP and WTA results and rankings'],
     ['sports-betting-odds', 'opening, closing and settled betting lines'],
     ['lottery-results', 'Powerball, Mega Millions and state lotto results with jackpots and hot and cold numbers'],
+  ]],
+  ['utilities', 'bolt', 'Energy, telecom and utilities', [
+    ['energy-plans', 'US electricity and gas plans by ZIP code with the true monthly cost against the default rate'],
+    ['grid-capacity-finder', 'grid interconnection queues by county and substation, with capacity in line per area'],
+    ['lead-pipes-tap-water', 'lead service lines and tap-water results for a US address'],
+    ['broadband-isp-comparator', 'internet providers, speeds and plan prices by postal code in eight countries'],
+    ['india-telecom-tariffs', 'every Indian mobile and broadband plan by circle and operator'],
   ]],
   ['travel', 'train', 'Travel, stays and transit', 'Google Flights airfares, Google Hotels rates and deals, Airbnb stays with nightly totals and ratings, plus official GTFS public transit timetables and journey planning for ~2,900 cities.'],
 ];
@@ -1436,6 +1448,9 @@ const CHAINS = [
   ['business-licenses-scraper', 'company-registry', 'business names', 'names', 'r.get("businessName")'],
   ['china-sourcing', 'us-import-records', 'supplier names', 'suppliers', 'r.get("supplierName")'],
   ['china-sourcing', 'sanctions-screener', 'supplier names', 'names', 'r.get("supplierName")'],
+  ['code-violations-radar', 'company-registry', 'cited owners and businesses', 'names', 'r.get("respondent")'],
+  ['sponsor-intelligence', 'contact-details', 'sponsor websites', 'startUrls', 'r.get("sponsorDomain")'],
+  ['indiamart-scraper', 'sanctions-screener', 'supplier names', 'names', 'r.get("companyName")'],
 ].filter(([a, b]) => byName.has(a) && byName.has(b));
 
 // Icons: the Store's own image (it changes when the Actor's icon does), with a small local copy
@@ -1798,6 +1813,19 @@ const COVERAGE = {
   'lottery-results': ['US'],
   'nba-scores-stats': ['US', 'CA'],
   'nfl-scores-stats': ['US'],
+  'bbb-scraper': ['US', 'CA'],
+  'code-violations-radar': ['US'],
+  'indiamart-scraper': ['IN'],
+  'india-telecom-tariffs': ['IN'],
+  'broadband-isp-comparator': ['US', 'IN', 'GB', 'CA', 'AU', 'DE', 'SG', 'AE'],
+  'vinted-scraper': ['GB', 'US', 'FR', 'DE', 'IT', 'ES', 'NL', 'PL'],
+  'tabelog-scraper': ['JP'],
+  'bilibili-scraper': ['CN'],
+  'energy-plans': ['US'],
+  'grid-capacity-finder': ['US'],
+  'lead-pipes-tap-water': ['US'],
+  'drug-prices': ['US', 'IN', 'GB'],
+  'medical-procedure-costs': ['IN', 'TR', 'TH', 'MX', 'KR', 'AE', 'IL', 'DE', 'ES', 'PL', 'CZ', 'HU', 'LT', 'GR', 'IT', 'FR', 'AT', 'CH', 'CN', 'CR', 'EG', 'RO', 'UA', 'AZ', 'GB', 'US'],
 };
 const WORLDWIDE = [
   'jobs-harvester', 'hiring-signals', 'remote-jobs-scraper', 'startup-jobs-scraper', 'salary-data-jobs-scraper',
@@ -1821,6 +1849,9 @@ const WORLDWIDE = [
   'market-data', 'stock-analyzer', 'market-pulse', 'prediction-markets', 'polymarket-markets',
   'sports-data', 'football-scores-stats', 'tennis-scores-rankings', 'sports-betting-odds',
   'google-hotels', 'google-flights', 'airbnb-listings', 'transit-timetables',
+  'competitor-ads', 'sponsor-intelligence', 'saas-pricing-changelog', 'trust-center-monitor', 'github-scraper',
+  'hacker-news-scraper', 'quora-scraper', 'substack-scraper', 'patreon-scraper', 'twitch-scraper', 'kick-scraper',
+  'map-stock-monitor',
 ].filter((n) => byName.has(n));
 const WORLD = JSON.parse(readFileSync(new URL('./data/world.json', import.meta.url), 'utf8'));
 // Small countries the simplified outline leaves out get a dot instead: [lon, lat].
