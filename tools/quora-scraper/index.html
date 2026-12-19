@@ -24,7 +24,7 @@
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
 <meta property="og:image:alt" content="Quora Scraper: Quora questions, answers, profiles, spaces and topics: full answer text, upvotes, views, author credentials, related...">
-<meta property="og:updated_time" content="2026-12-14">
+<meta property="og:updated_time" content="2026-12-18">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Quora Scraper: Questions, Answers, Profiles, Spaces | tacps126">
 <meta name="twitter:description" content="Scrape Quora questions, paginated answers, author credentials, profiles, spaces and topics. Filters, related-question discovery and only-new alerts. $2 per 1,000 results.">
@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
 <link rel="stylesheet" href="/style.css?v=10d76aabde">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Quora Scraper","alternateName":"quora-scraper","applicationCategory":"DeveloperApplication","applicationSubCategory":"Reviews, news, research and social","operatingSystem":"Web, API (Apify)","keywords":"Quora scraper, Quora answers, Quora questions export, Quora spaces","url":"https://tacps126.github.io/tools/quora-scraper/","sameAs":"https://apify.com/tacps126/quora-scraper","installUrl":"https://apify.com/tacps126/quora-scraper","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-XRM2fYdCyhycnUWOk-Ys3jmuxlkN-quora-scraper.png","screenshot":"https://tacps126.github.io/og/quora-scraper.jpg?v=ac7ee510d5","description":"Quora questions, answers, profiles, spaces and topics: full answer text, upvotes, views, author credentials, related questions, filters and only-new monitoring.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-14","offers":{"@type":"Offer","price":"0.002","priceCurrency":"USD","url":"https://apify.com/tacps126/quora-scraper","description":"$2 per 1,000, pay per result"},"featureList":["itemType: Type","questionTitle: Question","authorName: Author","numUpvotes: Upvotes","numViews: Views","content: Content","createdAt: Created","url: URL"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Quora Scraper","alternateName":"quora-scraper","applicationCategory":"DeveloperApplication","applicationSubCategory":"Reviews, news, research and social","operatingSystem":"Web, API (Apify)","keywords":"Quora scraper, Quora answers, Quora questions export, Quora spaces","url":"https://tacps126.github.io/tools/quora-scraper/","sameAs":"https://apify.com/tacps126/quora-scraper","installUrl":"https://apify.com/tacps126/quora-scraper","image":"https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-XRM2fYdCyhycnUWOk-Ys3jmuxlkN-quora-scraper.png","screenshot":"https://tacps126.github.io/og/quora-scraper.jpg?v=ac7ee510d5","description":"Quora questions, answers, profiles, spaces and topics: full answer text, upvotes, views, author credentials, related questions, filters and only-new monitoring.","author":{"@type":"Person","name":"Tapaswai Choudhary","url":"https://tacps126.github.io/about.html"},"dateModified":"2026-12-18","offers":{"@type":"Offer","price":"0.002","priceCurrency":"USD","url":"https://apify.com/tacps126/quora-scraper","description":"$2 per 1,000, pay per result"},"featureList":["itemType: Type","questionTitle: Question","authorName: Author","numUpvotes: Upvotes","numViews: Views","content: Content","createdAt: Created","url: URL"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Reviews, news, research and social","item":"https://tacps126.github.io/tools/reviews/"},{"@type":"ListItem","position":4,"name":"Quora Scraper","item":"https://tacps126.github.io/tools/quora-scraper/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are keyword search queries supported?","acceptedAnswer":{"@type":"Answer","text":"Yes, when you provide your own Quora cookies in sessionCookies (Quora requires a signed-in session for keyword search). Question, profile, space and topic URLs in startUrls, plus expandRelatedQuestions, work without any cookies or login."}},{"@type":"Question","name":"How do I get sessionCookies for keyword search?","acceptedAnswer":{"@type":"Answer","text":"1. Log in to quora.com in Chrome or Firefox. 2. Open DevTools (F12 or Cmd+Option+I) > Application (Chrome) or Storage (Firefox) > Cookies > https://www.quora.com. 3. Copy the value of m-b and paste m-b=\u003cyour_value> into sessionCookies (or export all cookies for quora.com as JSON using a browser cookie extension and paste the JSON array)."}},{"@type":"Question","name":"How do I avoid duplicate items across runs?","acceptedAnswer":{"@type":"Answer","text":"Turn on onlyNew and set a monitorName. Only items not seen in previous runs with that name are returned."}},{"@type":"Question","name":"How much does Quora Scraper cost?","acceptedAnswer":{"@type":"Answer","text":"$2 per 1,000, charged only for results returned; a run that finds nothing costs nothing. It runs on Apify, whose free plan includes monthly credit, so you can try it without paying."}},{"@type":"Question","name":"Do I need to write code?","acceptedAnswer":{"@type":"Answer","text":"No. Fill in the form on Apify and press Start, schedule it, or send the results to Google Sheets, Slack or a webhook. For code, the input builder on this page writes the API call in curl, Python or JavaScript."}},{"@type":"Question","name":"What does Quora Scraper return?","acceptedAnswer":{"@type":"Answer","text":"Every row has the same fields, including itemType, questionTitle, authorName, numUpvotes, numViews, content, createdAt, url. Download as JSON, CSV, Excel or XML."}},{"@type":"Question","name":"Can an AI agent use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. The webdata-tools-mcp server exposes it to Claude, Cursor and other MCP clients as get_quora_answers."}},{"@type":"Question","name":"Can it run on a schedule and return only new results?","acceptedAnswer":{"@type":"Answer","text":"Yes. Schedule it on Apify (hourly, daily, weekly) and turn on the only-new option: each run then returns only what appeared since the last run with the same input."}}]}</script>
 </head>
@@ -69,7 +69,7 @@
         <p class="lead">Quora questions, answers, profiles, spaces and topics: full answer text, upvotes, views, author credentials, related questions, filters and only-new monitoring.</p>
       </div>
     </div>
-    <div class="facts"><span class="pchip"><b>$2 per 1,000</b> result</span><span class="fact">updated 2026-12-14</span></div>
+    <div class="facts"><span class="pchip"><b>$2 per 1,000</b> result</span><span class="fact">updated 2026-12-18</span></div>
     <div class="cta-row">
       <a class="btn primary" href="https://apify.com/tacps126/quora-scraper" rel="noopener">Run it on Apify</a>
       <a class="btn" href="#try">Build the input</a>
@@ -158,9 +158,38 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
 
 <section class="alt" id="output" data-label="Output">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">Output</span><h2>What you get back</h2><p>The fields every row has.</p></div>
-    <div class="out-grid one">
-      
+    <div class="sec-head"><span class="sec-num">Output</span><h2>What you get back</h2><p>A real row from the README, and the fields every row has.</p></div>
+    <div class="out-grid">
+      <div class="sample-box">
+        <div class="tabs" role="tablist" data-tabs><button class="tab" role="tab" type="button" aria-selected="true">Row</button><button class="tab" role="tab" type="button" aria-selected="false">JSON</button></div>
+        <div class="panel"><div class="table-wrap"><table class="kv"><tbody><tr><th>answerId</th><td>133425545</td></tr><tr><th>authorCredential</th><td>Stargazer, Learner.</td></tr><tr><th>authorId</th><td>239669543</td></tr><tr><th>authorName</th><td>Rishi Munipalli</td></tr><tr><th>authorUrl</th><td><span class="url">https://www.quora.com/profile/Rishi-Munipalli</span></td></tr><tr><th>authorVerified</th><td>false</td></tr><tr><th>content</th><td>Black holes are formed when super massive stars die. To understand how a black hole is formed we first need to unders...</td></tr><tr><th>contentMarkdown</th><td>![](https://qph.cf2.quoracdn.net/main-qimg-ca4b93518089ac33f140ed3afbad5279) Black holes are formed when super massi...</td></tr><tr><th>createdAt</th><td>2019-04-12T03:37:41Z</td></tr><tr><th>images</th><td><code>[&quot;https://qph.cf2.quoracdn.net/main-qimg-ca4b93518089ac33f14...</code></td></tr><tr><th>isMachineAnswer</th><td>false</td></tr><tr><th>isRelatedAnswer</th><td>false</td></tr><tr><th>itemType</th><td>answer</td></tr><tr><th>numComments</th><td>8</td></tr><tr><th>numShares</th><td>8</td></tr><tr><th>numUpvotes</th><td>53</td></tr><tr><th>numViews</th><td>7365</td></tr><tr><th>questionId</th><td>5479984</td></tr></tbody></table></div></div>
+        <div class="panel" hidden><div class="code">
+  <div class="code-top"><span>one row</span><button class="copy" type="button">Copy</button></div>
+  <pre>{
+  &quot;answerId&quot;: 133425545,
+  &quot;authorCredential&quot;: &quot;Stargazer, Learner.&quot;,
+  &quot;authorId&quot;: 239669543,
+  &quot;authorName&quot;: &quot;Rishi Munipalli&quot;,
+  &quot;authorUrl&quot;: &quot;https://www.quora.com/profile/Rishi-Munipalli&quot;,
+  &quot;authorVerified&quot;: false,
+  &quot;content&quot;: &quot;Black holes are formed when super massive stars die. To understand how a black hole is formed we first need to unders...&quot;,
+  &quot;contentMarkdown&quot;: &quot;![](https://qph.cf2.quoracdn.net/main-qimg-ca4b93518089ac33f140ed3afbad5279)\n\nBlack holes are formed when super massi...&quot;,
+  &quot;createdAt&quot;: &quot;2019-04-12T03:37:41Z&quot;,
+  &quot;images&quot;: [
+    &quot;https://qph.cf2.quoracdn.net/main-qimg-ca4b93518089ac33f140ed3afbad5279&quot;,
+    &quot;https://qph.cf2.quoracdn.net/main-qimg-2e8fbd5540845ac8b0e13019de755fdd-lq&quot;
+  ],
+  &quot;isMachineAnswer&quot;: false,
+  &quot;isRelatedAnswer&quot;: false,
+  &quot;itemType&quot;: &quot;answer&quot;,
+  &quot;numComments&quot;: 8,
+  &quot;numShares&quot;: 8,
+  &quot;numUpvotes&quot;: 53,
+  &quot;numViews&quot;: 7365,
+  &quot;questionId&quot;: 5479984
+}</pre>
+</div></div>
+      </div>
       <div class="table-wrap fields"><table><thead><tr><th>Field</th><th>What it holds</th></tr></thead><tbody><tr><td><code>itemType</code></td><td>Type</td></tr><tr><td><code>questionTitle</code></td><td>Question</td></tr><tr><td><code>authorName</code></td><td>Author</td></tr><tr><td><code>numUpvotes</code></td><td>Upvotes</td></tr><tr><td><code>numViews</code></td><td>Views</td></tr><tr><td><code>content</code></td><td>Content</td></tr><tr><td><code>createdAt</code></td><td>Created</td></tr><tr><td><code>url</code></td><td>URL</td></tr></tbody></table></div>
     </div>
     <p class="note">Download as JSON, CSV, Excel or XML from the run, or have it sent to Google Sheets, Slack or a webhook.</p>
@@ -173,8 +202,26 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     <article class="post guide" id="guide-body"><p>Extract Quora questions, answers, author credentials, profiles, spaces and topics in clean JSON, CSV or Excel. Filter by upvotes, views, date or AI-generated answers, follow related questions, and track only new items across scheduled runs.</p>
 <h3 id="g-input">Input</h3>
 <div class="table-wrap"><table><thead><tr><th>Field</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td><code>startUrls</code></td><td>array</td><td><code>[&quot;https://www.quora.com/How-do-black-holes-form&quot;]</code></td><td>Question, profile, space or topic URLs.</td></tr><tr><td><code>includeAnswers</code></td><td>boolean</td><td><code>true</code></td><td>Extract answers on question pages.</td></tr><tr><td><code>maxAnswersPerQuestion</code></td><td>integer</td><td><code>15</code></td><td>Maximum answers per question (0-200).</td></tr><tr><td><code>includeRelatedAnswers</code></td><td>boolean</td><td><code>false</code></td><td>Keep answers to related questions mixed into feeds.</td></tr><tr><td><code>expandRelatedQuestions</code></td><td>integer</td><td><code>0</code></td><td>Related question pages to follow per seed question (0-25).</td></tr><tr><td><code>maxItemsPerTarget</code></td><td>integer</td><td><code>25</code></td><td>Maximum items per profile, space or topic URL (1-500).</td></tr><tr><td><code>maxItems</code></td><td>integer</td><td><code>50</code></td><td>Global item cap per run (1-2000).</td></tr><tr><td><code>minUpvotes</code></td><td>integer</td><td>-</td><td>Minimum upvotes filter.</td></tr><tr><td><code>minViews</code></td><td>integer</td><td>-</td><td>Minimum views filter.</td></tr><tr><td><code>postedAfter</code></td><td>string</td><td>-</td><td>Keep items created on or after <code>YYYY-MM-DD</code>.</td></tr><tr><td><code>excludeMachineAnswers</code></td><td>boolean</td><td><code>false</code></td><td>Skip AI / bot answers.</td></tr><tr><td><code>sortBy</code></td><td>string</td><td><code>&quot;relevance&quot;</code></td><td><code>relevance</code>, <code>upvotes</code>, <code>views</code> or <code>recent</code>.</td></tr><tr><td><code>excludeEmptyFields</code></td><td>boolean</td><td><code>false</code></td><td>Omit null and empty fields.</td></tr><tr><td><code>onlyNew</code></td><td>boolean</td><td><code>false</code></td><td>Only emit unseen items across runs.</td></tr><tr><td><code>monitorName</code></td><td>string</td><td>-</td><td>Monitoring bucket name for <code>onlyNew</code>.</td></tr></tbody></table></div>
+<h3 id="g-input">Input</h3>
+<p>Example input:</p>
+<div class="code"><div class="code-top"><span>json</span><button class="copy" type="button">Copy</button></div><pre>{
+  &quot;startUrls&quot;: [
+    &quot;https://www.quora.com/How-do-black-holes-form&quot;
+  ],
+  &quot;searchType&quot;: &quot;all_types&quot;,
+  &quot;searchSort&quot;: &quot;relevance&quot;,
+  &quot;searchTime&quot;: &quot;all_times&quot;,
+  &quot;includeAnswers&quot;: true,
+  &quot;maxAnswersPerQuestion&quot;: 15,
+  &quot;includeRelatedAnswers&quot;: false,
+  &quot;expandRelatedQuestions&quot;: 0
+}</pre></div>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Use</th></tr></thead><tbody><tr><td><code>startUrls</code></td><td>Quora question, profile, space or topic URLs (one per item or newline-separated).</td></tr><tr><td><code>queries</code></td><td>Optional keywords to search on Quora. Quora requires a signed-in session for keyword search, so also paste your Quora cookies in...</td></tr><tr><td><code>searchType</code></td><td>Result type filter when using queries.</td></tr><tr><td><code>searchSort</code></td><td>Sort order when using queries.</td></tr><tr><td><code>searchTime</code></td><td>Time filter when using queries.</td></tr><tr><td><code>sessionCookies</code></td><td>Required only when using queries. How to get it: 1) Log in to quora.com in your browser. 2) Open DevTools (F12) &gt; Application &gt; Cookies...</td></tr><tr><td><code>includeAnswers</code></td><td>Extract answers on question pages. Uncheck to collect question metadata only.</td></tr><tr><td><code>maxAnswersPerQuestion</code></td><td>Maximum answers to collect per question (0 = question metadata only).</td></tr><tr><td><code>includeRelatedAnswers</code></td><td>Include answers to related questions that Quora mixes into question feeds.</td></tr><tr><td><code>expandRelatedQuestions</code></td><td>Number of related question pages to follow per seed question (0 = off).</td></tr><tr><td><code>maxItemsPerTarget</code></td><td>Maximum items to extract from each profile, space or topic URL.</td></tr><tr><td><code>maxItems</code></td><td>Global maximum number of items to return.</td></tr></tbody></table></div>
 <h3 id="g-free-plan">Free plan</h3>
-<p>Free-plan runs are capped per month to keep usage predictable. Paid plans run up to your <code>maxItems</code> and budget settings.</p></article>
+<p>Free-plan runs are capped per month to keep usage predictable. Paid plans run up to your <code>maxItems</code> and budget settings.</p>
+<h3 id="g-pricing">Pricing</h3>
+<p>Pay per event plus a small fee per run. You are never charged for empty or failed runs. See the <strong>Pricing</strong> tab for current tier rates.</p>
+<div class="table-wrap"><table><thead><tr><th>Event</th><th>What it covers</th></tr></thead><tbody><tr><td><strong>Result</strong></td><td>One extracted Quora question, answer, profile, space, post or topic item.</td></tr><tr><td><strong>Server request</strong></td><td>Charged once for each request to the Actor's server interface (its API URL) that returns results. Runs started with an input are not charged it.</td></tr></tbody></table></div></article>
     <button class="btn small guide-more" type="button" hidden>Read the whole guide</button>
   </div>
 </section>
@@ -260,7 +307,7 @@ claude mcp add webdata -e APIFY_TOKEN=&lt;your Apify token&gt; -- npx -y webdata
     </div>
   </div>
 </footer>
-<script src="/app.js?v=7dd55b6eb4" data-idx="1a36ae6313" defer></script>
+<script src="/app.js?v=7dd55b6eb4" data-idx="f55ccd34ec" defer></script>
 <script src="/tool.js?v=a64914dde6" defer></script>
 </body>
 </html>
