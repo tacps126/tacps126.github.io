@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Health data tools and APIs (6): health and life sciences</title>
 <meta name="description" content="Clinical trials by condition, drug, sponsor and phase with sites and contacts; FDA 510(k) and PMA device clearances with the applicant and review time.">
-<meta name="keywords" content="ClinicalTrials.gov scraper, clinical trial search API, ClinicalTrials.gov scraper, clinical trials export, FDA 510k database, 510(k) clearance search, NPI Registry scraper, NPPES lookup, surgery cost abroad, medical tourism prices, drug price comparison, medicine prices">
+<meta name="keywords" content="ClinicalTrials.gov scraper, clinical trials export, surgery cost abroad, medical tourism prices, ClinicalTrials.gov scraper, clinical trial search API, FDA 510k database, 510(k) clearance search, NPI Registry scraper, NPPES lookup, drug price comparison, medicine prices">
 <link rel="canonical" href="https://tacps126.github.io/tools/health/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="color-scheme" content="light dark">
@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com">
 <link rel="stylesheet" href="/style.css?v=10d76aabde">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Health and life sciences","url":"https://tacps126.github.io/tools/health/","description":"Clinical trials by condition, drug, sponsor and phase with sites and contacts; FDA 510(k) and PMA device clearances with the applicant and review time; US doctors, dentists and clinics from the NPI Registry by specialty and place; drug prices across pharmacies and countries (US, India, UK) with the cheapest same-ingredient option; and surgery costs abroad by country with clinics, wait times and the full trip cost.","mainEntity":{"@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://tacps126.github.io/tools/clinical-trials/","name":"Clinical Trials Scraper: ClinicalTrials.gov Studies & Sites"},{"@type":"ListItem","position":2,"url":"https://tacps126.github.io/tools/clinical-trials-scraper/","name":"Clinical Trials Scraper: ClinicalTrials.gov Studies"},{"@type":"ListItem","position":3,"url":"https://tacps126.github.io/tools/fda-device-clearances/","name":"FDA 510(k) & PMA Device Clearances: Medical Device Approvals"},{"@type":"ListItem","position":4,"url":"https://tacps126.github.io/tools/npi-providers/","name":"NPI Registry Scraper: US Doctors, Dentists & Clinics"},{"@type":"ListItem","position":5,"url":"https://tacps126.github.io/tools/medical-procedure-costs/","name":"Medical Procedure Costs Abroad & Trip Planner"},{"@type":"ListItem","position":6,"url":"https://tacps126.github.io/tools/drug-prices/","name":"Drug Price Comparison: Pharmacies & Countries"}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Health and life sciences","url":"https://tacps126.github.io/tools/health/","description":"Clinical trials by condition, drug, sponsor and phase with sites and contacts; FDA 510(k) and PMA device clearances with the applicant and review time; US doctors, dentists and clinics from the NPI Registry by specialty and place; drug prices across pharmacies and countries (US, India, UK) with the cheapest same-ingredient option; and surgery costs abroad by country with clinics, wait times and the full trip cost.","mainEntity":{"@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://tacps126.github.io/tools/clinical-trials-scraper/","name":"Clinical Trials Scraper: ClinicalTrials.gov Studies"},{"@type":"ListItem","position":2,"url":"https://tacps126.github.io/tools/medical-procedure-costs/","name":"Medical Procedure Costs Abroad & Trip Planner"},{"@type":"ListItem","position":3,"url":"https://tacps126.github.io/tools/clinical-trials/","name":"Clinical Trials Scraper: ClinicalTrials.gov Studies & Sites"},{"@type":"ListItem","position":4,"url":"https://tacps126.github.io/tools/fda-device-clearances/","name":"FDA 510(k) & PMA Device Clearances: Medical Device Approvals"},{"@type":"ListItem","position":5,"url":"https://tacps126.github.io/tools/npi-providers/","name":"NPI Registry Scraper: US Doctors, Dentists & Clinics"},{"@type":"ListItem","position":6,"url":"https://tacps126.github.io/tools/drug-prices/","name":"Drug Price Comparison: Pharmacies & Countries"}]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tacps126.github.io/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tacps126.github.io/tools/"},{"@type":"ListItem","position":3,"name":"Health and life sciences","item":"https://tacps126.github.io/tools/health/"}]}</script>
 </head>
 <body>
@@ -68,30 +68,30 @@
   <div class="wrap">
     <div class="sec-head"><span class="sec-num">6 tools: health and...</span><h2>6 tools: health and life sciences</h2><p>Most used first. Each page has the price, an input builder that writes the API call, and sample output.</p></div>
     <div class="grid">
-<a class="card tool" data-tool data-cat="health" data-price="999" data-runs="13" href="/tools/clinical-trials/">
-  <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-3A3RCwBmHP5byFVHZ-6tj8RZ2QbU-clinical-trials.png" alt="Clinical Trials Scraper: ClinicalTrials.gov Studies &amp; Sites icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/clinical-trials.png'"><h3>Clinical Trials Scraper: ClinicalTrials.gov Studies &amp; Sites</h3></div>
-  <p>Clinical trials from ClinicalTrials.gov by condition, drug, sponsor, location, status, phase and sponsor type: dates, enrollment, design,...</p>
-  <div class="meta"><span class="tag" data-k="health">Health</span></div>
-</a>
 <a class="card tool" data-tool data-cat="health" data-price="3" data-runs="13" href="/tools/clinical-trials-scraper/">
   <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-PxOO7YYg3idYVglns-oWUkB1Q3gQ-clinical-trials-scraper.png" alt="Clinical Trials Scraper: ClinicalTrials.gov Studies icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/clinical-trials-scraper.png'"><h3>Clinical Trials Scraper: ClinicalTrials.gov Studies</h3></div>
   <p>Search ClinicalTrials.gov by condition, drug or sponsor: status, phase, conditions, interventions, sponsor, enrollment, dates, countries...</p>
   <div class="meta"><span class="tag" data-k="health">Health</span><span class="price">$3 per 1,000 trials</span></div>
 </a>
-<a class="card tool" data-tool data-cat="health" data-price="999" data-runs="13" href="/tools/fda-device-clearances/">
-  <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-NLcQYxbR8qgiPFdVw-kK4z1KXFp8-fda-device-clearances.png" alt="FDA 510(k) &amp; PMA Device Clearances: Medical Device Approvals icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/fda-device-clearances.png'"><h3>FDA 510(k) &amp; PMA Device Clearances: Medical Device Approvals</h3></div>
-  <p>FDA medical device 510(k) clearances and PMA approvals: applicant, contact person, address, device and generic name, product code,...</p>
-  <div class="meta"><span class="tag" data-k="health">Health</span></div>
-</a>
-<a class="card tool" data-tool data-cat="health" data-price="999" data-runs="13" href="/tools/npi-providers/">
-  <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-COsT6KbR22irsaWbe-fRgqvdJgVc-npi-providers.png" alt="NPI Registry Scraper: US Doctors, Dentists &amp; Clinics icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/npi-providers.png'"><h3>NPI Registry Scraper: US Doctors, Dentists &amp; Clinics</h3></div>
-  <p>US healthcare providers from the official NPI Registry: doctors, dentists, therapists, clinics and hospitals with specialty, license,...</p>
-  <div class="meta"><span class="tag" data-k="health">Health</span></div>
-</a>
 <a class="card tool" data-tool data-cat="health" data-price="999" data-runs="4" href="/tools/medical-procedure-costs/">
   <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-mHRbrfpBwBLZtadHu-LhHMGGhhST-medical-procedure-costs.png" alt="Medical Procedure Costs Abroad &amp; Trip Planner icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/medical-procedure-costs.png'"><h3>Medical Procedure Costs Abroad &amp; Trip Planner <span class="new">New</span></h3></div>
   <p>Compare surgery and treatment prices across 26 countries and their top hospitals, see public wait times, and get the full trip cost...</p>
   <div class="meta"><span class="tag" data-k="health">Health</span><span class="rbadge" title="Each run also writes a visual report page">Report</span></div>
+</a>
+<a class="card tool" data-tool data-cat="health" data-price="999" data-runs="1" href="/tools/clinical-trials/">
+  <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-3A3RCwBmHP5byFVHZ-6tj8RZ2QbU-clinical-trials.png" alt="Clinical Trials Scraper: ClinicalTrials.gov Studies &amp; Sites icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/clinical-trials.png'"><h3>Clinical Trials Scraper: ClinicalTrials.gov Studies &amp; Sites</h3></div>
+  <p>Clinical trials from ClinicalTrials.gov by condition, drug, sponsor, location, status, phase and sponsor type: dates, enrollment, design,...</p>
+  <div class="meta"><span class="tag" data-k="health">Health</span></div>
+</a>
+<a class="card tool" data-tool data-cat="health" data-price="999" data-runs="1" href="/tools/fda-device-clearances/">
+  <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-NLcQYxbR8qgiPFdVw-kK4z1KXFp8-fda-device-clearances.png" alt="FDA 510(k) &amp; PMA Device Clearances: Medical Device Approvals icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/fda-device-clearances.png'"><h3>FDA 510(k) &amp; PMA Device Clearances: Medical Device Approvals</h3></div>
+  <p>FDA medical device 510(k) clearances and PMA approvals: applicant, contact person, address, device and generic name, product code,...</p>
+  <div class="meta"><span class="tag" data-k="health">Health</span></div>
+</a>
+<a class="card tool" data-tool data-cat="health" data-price="999" data-runs="1" href="/tools/npi-providers/">
+  <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-COsT6KbR22irsaWbe-fRgqvdJgVc-npi-providers.png" alt="NPI Registry Scraper: US Doctors, Dentists &amp; Clinics icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/npi-providers.png'"><h3>NPI Registry Scraper: US Doctors, Dentists &amp; Clinics</h3></div>
+  <p>US healthcare providers from the official NPI Registry: doctors, dentists, therapists, clinics and hospitals with specialty, license,...</p>
+  <div class="meta"><span class="tag" data-k="health">Health</span></div>
 </a>
 <a class="card tool" data-tool data-cat="health" data-price="999" data-runs="0" href="/tools/drug-prices/">
   <div class="tool-top"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/z0I2xfouLd7PIinCT-actor-tZmG1Qx5wUE9dDxQv-JaBKuSma5D-drug-prices.png" alt="Drug Price Comparison: Pharmacies &amp; Countries icon" width="36" height="36" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/icons/drug-prices.png'"><h3>Drug Price Comparison: Pharmacies &amp; Countries <span class="new">New</span></h3></div>
@@ -100,7 +100,7 @@
 </a>
     </div>
     <h3 class="terms-h">Popular searches</h3>
-    <p class="terms"><a class="xchip" href="/tools/clinical-trials/">ClinicalTrials.gov scraper</a> <a class="xchip" href="/tools/clinical-trials/">clinical trial search API</a> <a class="xchip" href="/tools/clinical-trials/">recruiting trials by condition</a> <a class="xchip" href="/tools/clinical-trials-scraper/">ClinicalTrials.gov scraper</a> <a class="xchip" href="/tools/clinical-trials-scraper/">clinical trials export</a> <a class="xchip" href="/tools/clinical-trials-scraper/">trial sites list</a> <a class="xchip" href="/tools/fda-device-clearances/">FDA 510k database</a> <a class="xchip" href="/tools/fda-device-clearances/">510(k) clearance search</a> <a class="xchip" href="/tools/fda-device-clearances/">PMA approvals list</a> <a class="xchip" href="/tools/npi-providers/">NPI Registry scraper</a> <a class="xchip" href="/tools/npi-providers/">NPPES lookup</a> <a class="xchip" href="/tools/npi-providers/">doctor list by specialty</a> <a class="xchip" href="/tools/medical-procedure-costs/">surgery cost abroad</a> <a class="xchip" href="/tools/medical-procedure-costs/">medical tourism prices</a> <a class="xchip" href="/tools/medical-procedure-costs/">knee replacement cost</a> <a class="xchip" href="/tools/drug-prices/">drug price comparison</a> <a class="xchip" href="/tools/drug-prices/">medicine prices</a> <a class="xchip" href="/tools/drug-prices/">pharmacy prices</a></p>
+    <p class="terms"><a class="xchip" href="/tools/clinical-trials-scraper/">ClinicalTrials.gov scraper</a> <a class="xchip" href="/tools/clinical-trials-scraper/">clinical trials export</a> <a class="xchip" href="/tools/clinical-trials-scraper/">trial sites list</a> <a class="xchip" href="/tools/medical-procedure-costs/">surgery cost abroad</a> <a class="xchip" href="/tools/medical-procedure-costs/">medical tourism prices</a> <a class="xchip" href="/tools/medical-procedure-costs/">knee replacement cost</a> <a class="xchip" href="/tools/clinical-trials/">ClinicalTrials.gov scraper</a> <a class="xchip" href="/tools/clinical-trials/">clinical trial search API</a> <a class="xchip" href="/tools/clinical-trials/">recruiting trials by condition</a> <a class="xchip" href="/tools/fda-device-clearances/">FDA 510k database</a> <a class="xchip" href="/tools/fda-device-clearances/">510(k) clearance search</a> <a class="xchip" href="/tools/fda-device-clearances/">PMA approvals list</a> <a class="xchip" href="/tools/npi-providers/">NPI Registry scraper</a> <a class="xchip" href="/tools/npi-providers/">NPPES lookup</a> <a class="xchip" href="/tools/npi-providers/">doctor list by specialty</a> <a class="xchip" href="/tools/drug-prices/">drug price comparison</a> <a class="xchip" href="/tools/drug-prices/">medicine prices</a> <a class="xchip" href="/tools/drug-prices/">pharmacy prices</a></p>
     <p class="note">Other topics: <a href="/tools/jobs/">Jobs and hiring</a> · <a href="/tools/leads/">Leads, events and contacts</a> · <a href="/tools/reviews/">Reviews, news, research and social</a> · <a href="/tools/gov/">Government, compliance, tenders, grants, regulation and alerts</a> · <a href="/tools/commerce/">E-commerce, vehicles and real estate</a> · <a href="/tools/finance/">Finance and markets</a> · <a href="/tools/sports/">Sports, odds and lotteries</a> · <a href="/tools/utilities/">Energy, telecom and utilities</a> · <a href="/tools/travel/">Travel and transit</a></p>
   </div>
 </section>
@@ -154,7 +154,7 @@
     </div>
   </div>
 </footer>
-<script src="/app.js?v=7dd55b6eb4" data-idx="e53b387604" defer></script>
+<script src="/app.js?v=7dd55b6eb4" data-idx="757da7188b" defer></script>
 
 </body>
 </html>
